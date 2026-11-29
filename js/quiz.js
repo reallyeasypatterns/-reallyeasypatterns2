@@ -94,10 +94,16 @@ const wordRetryButton = document.getElementById(
 
 async function loadQuizData() {
 
+    console.log("1. 퀴즈 데이터 로딩 시작");
+
     const params = new URLSearchParams(window.location.search);
 
     const dataPath = params.get("data");
     const patternIndex = Number(params.get("pattern"));
+
+    console.log("2. URL:", window.location.href);
+    console.log("3. dataPath:", dataPath);
+    console.log("4. patternIndex:", patternIndex);
 
     if (!dataPath) {
         throw new Error("퀴즈 데이터 주소가 전달되지 않았습니다.");
@@ -111,15 +117,23 @@ async function loadQuizData() {
         throw new Error("패턴 번호가 올바르지 않습니다.");
     }
 
-    const response = await fetch(`./${dataPath}`, {
+    const requestPath = new URL(dataPath, window.location.href);
+
+    console.log("5. 실제 JSON 요청 주소:", requestPath.href);
+
+    const response = await fetch(requestPath, {
         cache: "no-store"
     });
-    
+
+    console.log("6. JSON 응답 상태:", response.status);
+
     if (!response.ok) {
         throw new Error("퀴즈 JSON 파일을 불러오지 못했습니다.");
     }
 
     const data = await response.json();
+
+    console.log("7. JSON 데이터:", data);
 
     if (!Array.isArray(data.patterns)) {
         throw new Error("JSON에 patterns 배열이 없습니다.");
@@ -137,6 +151,8 @@ async function loadQuizData() {
 
     quizData = data;
     currentPattern = pattern;
+
+    console.log("8. 패턴 데이터 로딩 성공:", currentPattern);
 
 }
 
@@ -167,6 +183,48 @@ function shuffleArray(array) {
 function normalizeText(value) {
 
     return String(value || "").trim().toLowerCase();
+
+}
+
+
+// 기존 문자열 형식과 객체 형식 모두 지원
+function normalizeKeyword(keyword) {
+
+    // 객체 형식
+    if (
+        keyword &&
+        typeof keyword === "object" &&
+        !Array.isArray(keyword)
+    ) {
+
+        const en = String(keyword.en || "").trim();
+        const kr = String(keyword.kr || "").trim();
+
+        if (!en || !kr) return null;
+
+        return {
+            en,
+            kr
+        };
+
+    }
+
+    // 문자열 형식
+    // 예: "learn 배우다"
+    if (typeof keyword === "string") {
+
+        const parts = keyword.trim().split(/\s+/);
+
+        if (parts.length < 2) return null;
+
+        return {
+            en: parts[0],
+            kr: parts.slice(1).join(" ")
+        };
+
+    }
+
+    return null;
 
 }
 
@@ -253,11 +311,24 @@ function createQuestions(pattern) {
 
     const questions = [];
 
-    const koreanPool = sentences.map(item => item.kr);
-    const englishPool = sentences.map(item => item.en);
+    const koreanPool = sentences
+        .map(item => item.kr)
+        .filter(Boolean);
 
-    const keywordPool = sentences.flatMap(item =>
-        (item.keywords || []).map(keyword => keyword.en)
+    const englishPool = sentences
+        .map(item => item.en)
+        .filter(Boolean);
+
+
+    // 키워드 문자열과 객체를 모두 정규화
+    const normalizedKeywords = sentences.flatMap(sentence =>
+        (sentence.keywords || [])
+            .map(normalizeKeyword)
+            .filter(Boolean)
+    );
+
+    const keywordPool = normalizedKeywords.map(
+        keyword => keyword.en
     );
 
 
@@ -272,6 +343,8 @@ function createQuestions(pattern) {
     for (const sentence of type1Candidates) {
 
         if (type1Sentences.length >= 2) break;
+
+        if (!sentence.en || !sentence.kr) continue;
 
         const wrongAnswers = getWrongChoices(
             koreanPool,
@@ -321,7 +394,11 @@ function createQuestions(pattern) {
     const usedSentences = type1Sentences.map(item => item.en);
 
     const type2Candidates = shuffleArray(
-        sentences.filter(item => !usedSentences.includes(item.en))
+        sentences.filter(item =>
+            item.en &&
+            item.kr &&
+            !usedSentences.includes(item.en)
+        )
     );
 
     let type2Count = 0;
@@ -376,20 +453,39 @@ function createQuestions(pattern) {
     // -----------------------------------------------------
 
     const blankCandidates = shuffleArray(
-        sentences.flatMap(sentence =>
-            (sentence.keywords || [])
+        sentences.flatMap(sentence => {
+
+            const keywords = (sentence.keywords || [])
+                .map(normalizeKeyword)
                 .filter(keyword =>
+                    keyword &&
                     keyword.en &&
-                    sentence.en.toLowerCase().includes(
-                        keyword.en.toLowerCase()
-                    )
-                )
+                    keyword.kr
+                );
+
+            return keywords
+                .filter(keyword => {
+
+                    const regex = new RegExp(
+                        `\\b${keyword.en.replace(
+                            /[.*+?^${}()|[\]\\]/g,
+                            "\\$&"
+                        )}\\b`,
+                        "i"
+                    );
+
+                    return regex.test(sentence.en || "");
+
+                })
                 .map(keyword => ({
                     sentence,
                     keyword
-                }))
-        )
+                }));
+
+        })
     );
+
+    console.log("빈칸 문제 후보:", blankCandidates);
 
     let blankCreated = false;
 
@@ -405,12 +501,18 @@ function createQuestions(pattern) {
 
         if (wrongAnswers.length < 3) continue;
 
-        const blankSentence = makeBlankSentence(
-            sentence.en,
-            keyword.en
+        const regex = new RegExp(
+            `\\b${keyword.en.replace(
+                /[.*+?^${}()|[\]\\]/g,
+                "\\$&"
+            )}\\b`,
+            "i"
         );
 
-        if (blankSentence === sentence.en) continue;
+        const blankSentence = sentence.en.replace(
+            regex,
+            "_____"
+        );
 
         questions.push({
 
@@ -440,13 +542,24 @@ function createQuestions(pattern) {
 
     }
 
+    console.log("전체 문장 수:", sentences.length);
+    console.log("키워드 풀:", keywordPool);
+    console.log("키워드 풀 개수:", keywordPool.length);
+    console.log("빈칸 후보 개수:", blankCandidates.length);
+    console.log("빈칸 생성 여부:", blankCreated);
+
 
     if (!blankCreated) {
+        alert(
+            "문장 수: " + sentences.length +
+            "\n키워드 수: " + keywordPool.length +
+            "\n빈칸 후보 수: " + blankCandidates.length
+        );
+
         throw new Error(
             "빈칸 문제를 만들 수 없습니다. JSON의 keywords를 확인해 주세요."
         );
     }
-
 
     if (questions.length !== TOTAL_QUESTIONS) {
         throw new Error(
@@ -459,47 +572,9 @@ function createQuestions(pattern) {
 }
 
 
-
 /* =========================================================
    6. 단어 데이터 만들기
 ========================================================= */
-
-// 기존 문자열 형식과 객체 형식 모두 지원
-function normalizeKeyword(keyword) {
-
-    // 기존 객체 형식
-    if (
-        keyword &&
-        typeof keyword === "object" &&
-        !Array.isArray(keyword)
-    ) {
-
-        return {
-            en: String(keyword.en || "").trim(),
-            kr: String(keyword.kr || "").trim()
-        };
-
-    }
-
-    // 기존 문자열 형식
-    // 예: "learn 배우다"
-    if (typeof keyword === "string") {
-
-        const parts = keyword.trim().split(/\s+/);
-
-        if (parts.length < 2) return null;
-
-        return {
-            en: parts[0],
-            kr: parts.slice(1).join(" ")
-        };
-
-    }
-
-    return null;
-
-}
-
 
 // 키워드 데이터 수집 및 중복 제거
 function createWordPool(pattern) {
@@ -528,149 +603,6 @@ function createWordPool(pattern) {
     });
 
     return wordPool;
-
-}
-
-
-/* =========================================================
-   7. 단어 퀴즈 문제 생성
-========================================================= */
-
-function createWordQuestions(pattern) {
-
-    const wordPool = createWordPool(pattern);
-
-    if (wordPool.length < 5) {
-        throw new Error(
-            "단어 퀴즈를 만들려면 서로 다른 키워드가 최소 5개 필요합니다."
-        );
-    }
-
-    const englishPool = wordPool.map(word => word.en);
-    const koreanPool = wordPool.map(word => word.kr);
-
-    const selectedWords = shuffleArray(wordPool).slice(0, 5);
-
-    const questions = [];
-
-
-    // -----------------------------------------------------
-    // 유형 1: 한글 뜻 → 영어 단어 (2문제)
-    // -----------------------------------------------------
-
-    selectedWords.slice(0, 2).forEach(word => {
-
-        const wrongAnswers = getWrongChoices(
-            englishPool,
-            word.en
-        );
-
-        if (wrongAnswers.length < 3) {
-            throw new Error(
-                "한글에서 영어 단어를 고르는 선택지를 만들 수 없습니다."
-            );
-        }
-
-        questions.push({
-
-            kind: "choice",
-
-            type: "한글 뜻 → 영어 단어",
-
-            question: word.kr,
-
-            guide: "이 뜻에 맞는 영어 단어를 골라보세요.",
-
-            options: makeOptions(
-                word.en,
-                wrongAnswers
-            ),
-
-            answer: word.en,
-
-            explanation:
-                `"${word.kr}"는 영어로 "${word.en}"입니다.`
-
-        });
-
-    });
-
-
-    // -----------------------------------------------------
-    // 유형 2: 영어 단어 → 한글 뜻 (2문제)
-    // -----------------------------------------------------
-
-    selectedWords.slice(2, 4).forEach(word => {
-
-        const wrongAnswers = getWrongChoices(
-            koreanPool,
-            word.kr
-        );
-
-        if (wrongAnswers.length < 3) {
-            throw new Error(
-                "영어 단어에서 한글 뜻을 고르는 선택지를 만들 수 없습니다."
-            );
-        }
-
-        questions.push({
-
-            kind: "choice",
-
-            type: "영어 단어 → 한글 뜻",
-
-            question: word.en,
-
-            guide: "이 영어 단어의 뜻으로 알맞은 것을 골라보세요.",
-
-            options: makeOptions(
-                word.kr,
-                wrongAnswers
-            ),
-
-            answer: word.kr,
-
-            explanation:
-                `"${word.en}"은(는) "${word.kr}"라는 뜻입니다.`
-
-        });
-
-    });
-
-
-    // -----------------------------------------------------
-    // 유형 3: 스펠링 직접 입력 (1문제)
-    // -----------------------------------------------------
-
-    const spellingWord = selectedWords[4];
-
-    questions.push({
-
-        kind: "spelling",
-
-        type: "스펠링 완성하기",
-
-        question: spellingWord.kr,
-
-        guide: "영어 단어의 나머지 철자를 입력해 보세요.",
-
-        answer: spellingWord.en,
-
-        firstLetter: spellingWord.en.charAt(0),
-
-        explanation:
-            `"${spellingWord.kr}"의 영어 단어는 "${spellingWord.en}"입니다.`
-
-    });
-
-
-    if (questions.length !== TOTAL_QUESTIONS) {
-        throw new Error(
-            "단어 퀴즈 문제를 5개 만들지 못했습니다."
-        );
-    }
-
-    return shuffleArray(questions);
 
 }
 

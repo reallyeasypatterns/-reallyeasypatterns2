@@ -136,10 +136,6 @@ function renderPatterns() {
 
         <div class="card-topline">
 
-          <span class="level-tag ${levelClass}">
-            ${escapeHtml(pattern.level)}
-          </span>
-
           <span class="lesson-number">
             ${escapeHtml(pattern.lesson)}
           </span>
@@ -153,10 +149,6 @@ function renderPatterns() {
         </p>
 
         <div class="card-bottom">
-
-          <span class="sentence-count">
-            문장 ${pattern.count}개 · 단어 학습
-          </span>
 
           <button
             class="start-button"
