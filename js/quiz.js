@@ -111,10 +111,10 @@ async function loadQuizData() {
         throw new Error("패턴 번호가 올바르지 않습니다.");
     }
 
-    const response = await fetch(dataPath, {
+    const response = await fetch(`./${dataPath}`, {
         cache: "no-store"
     });
-
+    
     if (!response.ok) {
         throw new Error("퀴즈 JSON 파일을 불러오지 못했습니다.");
     }
