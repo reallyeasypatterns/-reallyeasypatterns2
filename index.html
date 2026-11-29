@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>정말쉬운패턴영어</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main class="app-shell">
+
+    <header class="site-header">
+      <h1>정말쉬운패턴영어</h1>
+      <p>매일 조금씩, 쉬운 영어 패턴 공부</p>
+    </header>
+
+    <!-- 검색 -->
+    <section class="search-section">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="배우고 싶은 패턴을 검색하세요"
+        aria-label="패턴 검색"
+      >
+    </section>
+
+    <!-- 퀴즈 목록 -->
+    <section class="quiz-section">
+      <h2>퀴즈 목록</h2>
+
+      <p class="list-count">
+        전체 <strong id="patternCount">0</strong>개
+        · 검색 결과 <strong id="resultCount">0</strong>개
+      </p>
+
+      <div id="patternList" class="pattern-list"></div>
+
+      <p id="emptyState" class="empty-state" hidden>
+        등록된 학습 자료가 없거나 검색 결과가 없습니다.
+      </p>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>하고 싶은 일을 말할 때 사용</color>하는 \n<color>I want to</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  
+  "patterns": [
+    {
+      "pattern_en": "I want to ~",
+      "pattern_kr": "~하고 싶어요",
+      "pattern_highlight": "I want to",
+      "sentences": [
+        {
+          "en": "I want to eat.",
+          "kr": "먹고 싶어요.",
+          "pron": "아이 원트 투 이트",
+          "keywords": ["eat 먹다"]
+        },
+        {
+          "en": "I want to sleep.",
+          "kr": "자고 싶어요.",
+          "pron": "아이 원트 투 슬립",
+          "keywords": ["sleep 자다"]
+        },
+        {
+          "en": "I want to walk.",
+          "kr": "걷고 싶어요.",
+          "pron": "아이 원트 투 워크",
+          "keywords": ["walk 걷다"]
+        },
+        {
+          "en": "I want to swim.",
+          "kr": "수영하고 싶어요.",
+          "pron": "아이 원트 투 스윔",
+          "keywords": ["swim 수영하다"]
+        },
+        {
+          "en": "I want to sing.",
+          "kr": "노래하고 싶어요.",
+          "pron": "아이 원트 투 싱",
+          "keywords": ["sing 노래하다"]
+        },
+        {
+          "en": "I want to dance.",
+          "kr": "춤추고 싶어요.",
+          "pron": "아이 원트 투 댄스",
+          "keywords": ["dance 춤추다"]
+        },
+        {
+          "en": "I want to sit.",
+          "kr": "앉고 싶어요.",
+          "pron": "아이 원트 투 싯",
+          "keywords": ["sit 앉다"]
+        },
+        {
+          "en": "I want to stand.",
+          "kr": "서고 싶어요.",
+          "pron": "아이 원트 투 스탠드",
+          "keywords": ["stand 서다"]
+        },
+        {
+          "en": "I want to laugh.",
+          "kr": "웃고 싶어요.",
+          "pron": "아이 원트 투 래프",
+          "keywords": ["laugh 웃다"]
+        },
+        {
+          "en": "I want to smile.",
+          "kr": "미소 짓고 싶어요.",
+          "pron": "아이 원트 투 스마일",
+          "keywords": ["smile 미소 짓다"]
+        },
+        {
+          "en": "I want to drink juice.",
+          "kr": "주스를 마시고 싶어요.",
+          "pron": "아이 원트 투 드링크 주스",
+          "keywords": ["drink 마시다", "juice 주스"]
+        },
+        {
+          "en": "I want to read books.",
+          "kr": "책을 읽고 싶어요.",
+          "pron": "아이 원트 투 리드 북스",
+          "keywords": ["read 읽다", "books 책"]
+        },
+        {
+          "en": "I want to watch TV.",
+          "kr": "TV를 보고 싶어요.",
+          "pron": "아이 원트 투 워치 티비",
+          "keywords": ["watch 보다"]
+        },
+        {
+          "en": "I want to buy shoes.",
+          "kr": "신발을 사고 싶어요.",
+          "pron": "아이 원트 투 바이 슈즈",
+          "keywords": ["buy 사다", "shoes 신발"]
+        },
+        {
+          "en": "I want to cook dinner.",
+          "kr": "저녁을 요리하고 싶어요.",
+          "pron": "아이 원트 투 쿡 디너",
+          "keywords": ["cook 요리하다", "dinner 저녁 식사"]
+        },
+        {
+          "en": "I want to clean my room.",
+          "kr": "제 방을 청소하고 싶어요.",
+          "pron": "아이 원트 투 클린 마이 룸",
+          "keywords": ["clean 청소하다", "room 방"]
+        },
+        {
+          "en": "I want to learn English.",
+          "kr": "영어를 배우고 싶어요.",
+          "pron": "아이 원트 투 런 잉글리시",
+          "keywords": ["learn 배우다", "English 영어"]
+        },
+        {
+          "en": "I want to visit Seoul.",
+          "kr": "서울을 방문하고 싶어요.",
+          "pron": "아이 원트 투 비짓 서울",
+          "keywords": ["visit 방문하다"]
+        },
+        {
+          "en": "I want to choose a gift.",
+          "kr": "선물을 고르고 싶어요.",
+          "pron": "아이 원트 투 추즈 어 기프트",
+          "keywords": ["choose 고르다", "gift 선물"]
+        },
+        {
+          "en": "I want to open the window.",
+          "kr": "창문을 열고 싶어요.",
+          "pron": "아이 원트 투 오픈 더 윈도우",
+          "keywords": ["open 열다", "window 창문"]
+        },
+        {
+          "en": "I want to write a letter.",
+          "kr": "편지를 쓰고 싶어요.",
+          "pron": "아이 원트 투 라이트 어 레터",
+          "keywords": ["write 쓰다", "letter 편지"]
+        },
+        {
+          "en": "I want to draw a picture.",
+          "kr": "그림을 그리고 싶어요.",
+          "pron": "아이 원트 투 드로 어 픽처",
+          "keywords": ["draw 그리다", "picture 그림"]
+        },
+        {
+          "en": "I want to drive a car.",
+          "kr": "자동차를 운전하고 싶어요.",
+          "pron": "아이 원트 투 드라이브 어 카",
+          "keywords": ["drive 운전하다", "car 자동차"]
+        },
+        {
+          "en": "I want to wash the dishes.",
+          "kr": "설거지를 하고 싶어요.",
+          "pron": "아이 원트 투 워시 더 디시즈",
+          "keywords": ["wash 씻다", "dishes 설거지"]
+        },
+        {
+          "en": "I want to build a house.",
+          "kr": "집을 짓고 싶어요.",
+          "pron": "아이 원트 투 빌드 어 하우스",
+          "keywords": ["build 짓다", "house 집"]
+        },
+        {
+          "en": "I want to pack my suitcase \nfor the trip.",
+          "kr": "여행을 위해 여행 가방을 싸고 싶어요.",
+          "pron": "아이 원트 투 팩 마이 수트케이스 포 더 트립",
+          "keywords": ["pack 짐을 싸다", "suitcase 여행 가방", "trip 여행"]
+        },
+        {
+          "en": "I want to send a birthday card \nto my friend.",
+          "kr": "친구에게 생일 카드를 보내고 싶어요.",
+          "pron": "아이 원트 투 센드 어 벌스데이 카드 투 마이 프렌드",
+          "keywords": ["send 보내다", "birthday card 생일 카드", "friend 친구"]
+        },
+        {
+          "en": "I want to plan a small family party.",
+          "kr": "작은 가족 파티를 계획하고 싶어요.",
+          "pron": "아이 원트 투 플랜 어 스몰 패밀리 파티",
+          "keywords": ["plan 계획하다", "family party 가족 파티"]
+        },
+        {
+          "en": "I want to plant colorful flowers \nin the garden.",
+          "kr": "정원에 알록달록한 꽃을 심고 싶어요.",
+          "pron": "아이 원트 투 플랜트 컬러풀 플라워즈 인 더 가든",
+          "keywords": ["plant 심다", "colorful 알록달록한", "flowers 꽃", "garden 정원"]
+        },
+        {
+          "en": "I want to find a comfortable chair.",
+          "kr": "편안한 의자를 찾고 싶어요.",
+          "pron": "아이 원트 투 파인드 어 컴포터블 체어",
+          "keywords": ["find 찾다", "comfortable 편안한", "chair 의자"]
+        }
+      ]
+    }
+  ]
+}

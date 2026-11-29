@@ -1,0 +1,298 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+
+/* ========================================
+   1. 기본 설정
+======================================== */
+
+:root {
+  --background: #f6f7f9;
+  --surface: #ffffff;
+  --text: #202b3c;
+  --subtext: #687586;
+  --primary: #2859d6;
+  --primary-hover: #1d49b9;
+  --border: #e6e9ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: 'DM Sans', 'Noto Sans KR', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========================================
+   2. 전체 화면
+======================================== */
+
+.app-shell {
+  width: 100%;
+  max-width: 620px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 46px 30px;
+  background: var(--surface);
+}
+
+/* ========================================
+   3. 사이트 이름
+======================================== */
+
+.site-header {
+  margin-bottom: 40px;
+}
+
+.site-header h1 {
+  margin: 0;
+  color: var(--text);
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1.8px;
+  line-height: 1.4;
+}
+
+.site-header p {
+  margin: 10px 0 0;
+  color: var(--subtext);
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   4. 검색창
+======================================== */
+
+.search-section {
+  margin-bottom: 46px;
+}
+
+.search-section input {
+  display: block;
+  width: 100%;
+  height: 64px;
+  padding: 0 22px;
+  border: 1px solid #dce2eb;
+  border-radius: 13px;
+  outline: none;
+  background: #f7f8fa;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.search-section input::placeholder {
+  color: #8b95a3;
+}
+
+.search-section input:focus {
+  border-color: var(--primary);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(40, 89, 214, 0.09);
+}
+
+/* ========================================
+   5. 퀴즈 목록 제목
+======================================== */
+
+.quiz-section h2 {
+  margin: 0 0 22px;
+  color: var(--text);
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+/* ========================================
+   6. 퀴즈 목록
+======================================== */
+
+.pattern-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.pattern-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+  padding: 25px 4px;
+  border-top: 1px solid var(--border);
+  background: transparent;
+}
+
+.pattern-card:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.pattern-info {
+  width: 100%;
+  min-width: 0;
+}
+
+.pattern-title {
+  margin: 0;
+  color: var(--text);
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.pattern-meaning {
+  margin: 8px 0 0;
+  color: var(--subtext);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 1.5;
+}
+
+/* ========================================
+   7. 학습하기 버튼
+======================================== */
+
+.pattern-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 52px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.pattern-button:hover {
+  background: var(--primary-hover);
+}
+
+.pattern-button:active {
+  transform: scale(0.99);
+}
+
+/* ========================================
+   8. 검색 결과 없음
+======================================== */
+
+.empty-state {
+  padding: 48px 12px;
+  color: var(--subtext);
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* ========================================
+   9. 모바일 화면
+======================================== */
+
+@media (max-width: 480px) {
+
+  .app-shell {
+    padding: 34px 22px;
+  }
+
+  .site-header {
+    margin-bottom: 34px;
+  }
+
+  .site-header h1 {
+    font-size: 30px;
+    letter-spacing: -1.4px;
+  }
+
+  .site-header p {
+    font-size: 16px;
+  }
+
+  .search-section {
+    margin-bottom: 40px;
+  }
+
+  .search-section input {
+    height: 62px;
+    padding: 0 18px;
+    font-size: 17px;
+  }
+
+  .quiz-section h2 {
+    margin-bottom: 18px;
+    font-size: 24px;
+  }
+
+  .pattern-card {
+    gap: 15px;
+    padding: 23px 2px;
+  }
+
+  .pattern-title {
+    font-size: 23px;
+  }
+
+  .pattern-meaning {
+    font-size: 17px;
+  }
+
+  .pattern-button {
+    height: 50px;
+    font-size: 16px;
+  }
+}
+
+/* ========================================
+   10. 작은 스마트폰
+======================================== */
+
+@media (max-width: 360px) {
+
+  .app-shell {
+    padding: 28px 18px;
+  }
+
+  .site-header h1 {
+    font-size: 27px;
+  }
+
+  .pattern-title {
+    font-size: 21px;
+  }
+}
+
+/* ========================================
+   11. PC 화면
+======================================== */
+
+@media (min-width: 700px) {
+
+  body {
+    padding: 36px 0;
+  }
+
+  .app-shell {
+    min-height: calc(100vh - 72px);
+    border-radius: 18px;
+    box-shadow: 0 8px 40px rgba(28, 39, 58, 0.06);
+  }
+}

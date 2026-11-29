@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>정말쉬운패턴영어 - 퀴즈</title>
+
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <!-- 상단 영역 -->
+        <header class="quiz-header">
+
+            <a href="index.html" class="logo">
+                정말쉬운패턴영어
+            </a>
+
+            <div class="quiz-label" id="quiz-label">
+                PATTERN QUIZ
+            </div>
+
+        </header>
+
+
+        <!-- 퀴즈 영역 -->
+        <main class="quiz-main">
+
+            <!-- 패턴 정보 -->
+            <section class="pattern-info">
+
+                <p class="pattern-label">
+                    오늘의 영어 패턴
+                </p>
+
+                <h1 id="pattern-title">
+                    I want to ~
+                </h1>
+
+                <p id="pattern-meaning">
+                    ~하고 싶어요
+                </p>
+
+            </section>
+
+
+            <!-- 진행 상황 -->
+            <section class="progress-section">
+
+                <div class="progress-info">
+
+                    <span id="question-number">
+                        QUESTION 1
+                    </span>
+
+                    <span id="progress-count">
+                        1 / 5
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        id="progress-fill"
+                        class="progress-fill"
+                        style="width: 20%;">
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 문제 영역 -->
+            <section class="question-section">
+
+                <div class="question-type" id="question-type">
+                    문장 뜻 고르기
+                </div>
+
+                <h2 id="question-text">
+                    I want to drink water.
+                </h2>
+
+                <p id="question-guide">
+                    이 문장의 뜻으로 알맞은 것을 골라보세요.
+                </p>
+
+            </section>
+
+
+            <!-- 4지선다 선택지 -->
+            <section
+                id="answer-list"
+                class="answer-list">
+
+            </section>
+
+
+            <!-- 스펠링 입력 영역 -->
+            <section
+                id="spelling-section"
+                class="spelling-section"
+                hidden>
+
+                <div class="spelling-count">
+                    <span id="spelling-length">5</span>글자
+                </div>
+
+                <div class="spelling-input-wrap">
+
+                    <span
+                        id="spelling-prefix"
+                        class="spelling-prefix">
+                        W
+                    </span>
+
+                    <input
+                        type="text"
+                        id="spelling-input"
+                        class="spelling-input"
+                        autocomplete="off"
+                        autocapitalize="none"
+                        spellcheck="false"
+                        placeholder="나머지 철자 입력">
+
+                </div>
+
+                <button
+                    type="button"
+                    id="spelling-submit-button"
+                    class="spelling-submit-button">
+
+                    정답 확인
+
+                </button>
+
+            </section>
+
+
+            <!-- 정답 확인 영역 -->
+            <section
+                id="feedback-section"
+                class="feedback-section"
+                hidden>
+
+                <div id="feedback-title">
+                    정답입니다!
+                </div>
+
+                <p id="feedback-description">
+                    정답 설명
+                </p>
+
+            </section>
+
+
+            <!-- 다음 문제 버튼 -->
+            <div class="quiz-controls">
+
+                <button
+                    id="next-button"
+                    class="next-button"
+                    disabled>
+
+                    다음 문제
+
+                </button>
+
+            </div>
+
+        </main>
+
+
+        <!-- 기본 퀴즈 결과 화면 -->
+        <section
+            id="result-section"
+            class="result-section"
+            hidden>
+
+            <div class="result-icon">
+                ★
+            </div>
+
+            <h2>문장 퀴즈 완료!</h2>
+
+            <p class="result-message">
+                정말 잘하셨어요!
+            </p>
+
+            <div class="score-box">
+
+                <p>나의 점수</p>
+
+                <div class="score-number">
+                    <span id="final-score">0</span>
+                    <span class="score-unit">점</span>
+                </div>
+
+                <p id="correct-count">
+                    5문제 중 0문제 정답
+                </p>
+
+            </div>
+
+            <button
+                id="retry-button"
+                class="next-button">
+
+                문장 퀴즈 다시 풀기
+
+            </button>
+
+            <button
+                id="word-quiz-button"
+                class="next-button word-quiz-button">
+
+                단어 퀴즈 풀기
+
+            </button>
+
+            <a href="index.html" class="home-button">
+                패턴 목록으로 돌아가기
+            </a>
+
+        </section>
+
+
+        <!-- 단어 퀴즈 결과 화면 -->
+        <section
+            id="word-result-section"
+            class="result-section"
+            hidden>
+
+            <div class="result-icon">
+                ★
+            </div>
+
+            <h2>단어 퀴즈 완료!</h2>
+
+            <p class="result-message">
+                단어 공부도 정말 잘하셨어요!
+            </p>
+
+            <div class="score-box">
+
+                <p>나의 점수</p>
+
+                <div class="score-number">
+                    <span id="word-final-score">0</span>
+                    <span class="score-unit">점</span>
+                </div>
+
+                <p id="word-correct-count">
+                    5문제 중 0문제 정답
+                </p>
+
+            </div>
+
+            <button
+                id="word-retry-button"
+                class="next-button">
+
+                단어 퀴즈 다시 풀기
+
+            </button>
+
+            <a href="index.html" class="home-button">
+                패턴 목록으로 돌아가기
+            </a>
+
+        </section>
+
+
+        <!-- 하단 -->
+        <footer class="quiz-footer">
+
+            <p>
+                REALLY EASY PATTERNS
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="js/quiz.js"></script>
+
+</body>
+</html>
