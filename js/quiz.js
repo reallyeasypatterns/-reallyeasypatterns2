@@ -1,4 +1,3 @@
-
 /* =========================================================
    1. 기본 설정 및 상태
 ========================================================= */
@@ -295,6 +294,50 @@ function makeBlankSentence(sentence, word) {
 }
 
 
+// ---------------------------------------------------------
+// 선택한 오답에 대응하는 뜻 찾기
+// ---------------------------------------------------------
+
+function findTranslation(pool, selectedValue, sourceKey, targetKey) {
+
+    const selected = normalizeText(selectedValue);
+
+    const matchedItem = pool.find(item =>
+        normalizeText(item[sourceKey]) === selected
+    );
+
+    return matchedItem
+        ? matchedItem[targetKey]
+        : "";
+
+}
+
+
+// 오답 해설 내용 만들기
+function createWrongAnswerExplanation(question, selectedOption) {
+
+    const selectedMeaning =
+        question.wrongAnswerMeanings?.[selectedOption];
+
+    let explanation = "";
+
+    explanation += `내가 선택한 답: ${selectedOption}`;
+
+    if (selectedMeaning) {
+
+        explanation += `\n뜻: ${selectedMeaning}`;
+
+    }
+
+    explanation += `\n\n정답: ${question.answer}`;
+
+    explanation += `\n${question.explanation}`;
+
+    return explanation;
+
+}
+
+
 /* =========================================================
    5. 기본 문장 퀴즈 문제 생성
 ========================================================= */
@@ -355,6 +398,20 @@ function createQuestions(pattern) {
 
         type1Sentences.push(sentence);
 
+        // 선택한 한국어 오답에 대응하는 영어 문장 저장
+        const wrongAnswerMeanings = {};
+
+        wrongAnswers.forEach(wrong => {
+
+            wrongAnswerMeanings[wrong] = findTranslation(
+                sentences,
+                wrong,
+                "kr",
+                "en"
+            );
+
+        });
+
         questions.push({
 
             kind: "choice",
@@ -371,6 +428,8 @@ function createQuestions(pattern) {
             ),
 
             answer: sentence.kr,
+
+            wrongAnswerMeanings,
 
             explanation:
                 `"${sentence.en}"의 뜻은 "${sentence.kr}"입니다.`
@@ -414,6 +473,20 @@ function createQuestions(pattern) {
 
         if (wrongAnswers.length < 3) continue;
 
+        // 선택한 영어 오답에 대응하는 한국어 뜻 저장
+        const wrongAnswerMeanings = {};
+
+        wrongAnswers.forEach(wrong => {
+
+            wrongAnswerMeanings[wrong] = findTranslation(
+                sentences,
+                wrong,
+                "en",
+                "kr"
+            );
+
+        });
+
         questions.push({
 
             kind: "choice",
@@ -430,6 +503,8 @@ function createQuestions(pattern) {
             ),
 
             answer: sentence.en,
+
+            wrongAnswerMeanings,
 
             explanation:
                 `"${sentence.kr}"는 "${sentence.en}"라고 표현합니다.`
@@ -514,6 +589,21 @@ function createQuestions(pattern) {
             "_____"
         );
 
+        // 선택한 영어 단어에 대응하는 한국어 뜻 저장
+        const wrongAnswerMeanings = {};
+
+        wrongAnswers.forEach(wrong => {
+
+            const matchedKeyword = normalizedKeywords.find(
+                item =>
+                    normalizeText(item.en) === normalizeText(wrong)
+            );
+
+            wrongAnswerMeanings[wrong] =
+                matchedKeyword ? matchedKeyword.kr : "";
+
+        });
+
         questions.push({
 
             kind: "choice",
@@ -530,6 +620,8 @@ function createQuestions(pattern) {
             ),
 
             answer: keyword.en,
+
+            wrongAnswerMeanings,
 
             explanation:
                 `"${keyword.en}"은(는) "${keyword.kr}"라는 뜻입니다.`
@@ -646,6 +738,20 @@ function createWordQuestions(pattern) {
             );
         }
 
+        // 선택한 영어 오답에 대응하는 한국어 뜻 저장
+        const wrongAnswerMeanings = {};
+
+        wrongAnswers.forEach(wrong => {
+
+            wrongAnswerMeanings[wrong] = findTranslation(
+                wordPool,
+                wrong,
+                "en",
+                "kr"
+            );
+
+        });
+
         questions.push({
 
             kind: "choice",
@@ -662,6 +768,8 @@ function createWordQuestions(pattern) {
             ),
 
             answer: word.en,
+
+            wrongAnswerMeanings,
 
             explanation:
                 `"${word.kr}"는 영어로 "${word.en}"입니다.`
@@ -688,6 +796,20 @@ function createWordQuestions(pattern) {
             );
         }
 
+        // 선택한 한국어 오답에 대응하는 영어 단어 저장
+        const wrongAnswerMeanings = {};
+
+        wrongAnswers.forEach(wrong => {
+
+            wrongAnswerMeanings[wrong] = findTranslation(
+                wordPool,
+                wrong,
+                "kr",
+                "en"
+            );
+
+        });
+
         questions.push({
 
             kind: "choice",
@@ -704,6 +826,8 @@ function createWordQuestions(pattern) {
             ),
 
             answer: word.kr,
+
+            wrongAnswerMeanings,
 
             explanation:
                 `"${word.en}"은(는) "${word.kr}"라는 뜻입니다.`
@@ -1014,11 +1138,19 @@ function checkAnswer(button, selectedOption) {
 
     feedbackSection.hidden = false;
 
+    feedbackSection.classList.remove(
+        "correct-feedback",
+        "wrong-feedback"
+    );
+
     if (isCorrect) {
 
         feedbackSection.classList.add("correct-feedback");
 
         feedbackTitle.textContent = "정답입니다!";
+
+        feedbackDescription.textContent =
+            question.explanation;
 
     } else {
 
@@ -1026,10 +1158,29 @@ function checkAnswer(button, selectedOption) {
 
         feedbackTitle.textContent = "아쉬워요!";
 
-    }
+        // 스펠링 문제와 4지선다 문제 구분
+        if (question.kind === "spelling") {
 
-    feedbackDescription.textContent =
-        question.explanation;
+            const fullAnswer =
+                question.firstLetter + selectedOption;
+
+            feedbackDescription.textContent =
+                `내가 입력한 철자: ${fullAnswer}\n\n` +
+                `정답: ${question.answer}\n` +
+                question.explanation;
+
+        } else {
+
+            // 선택한 오답의 뜻과 정답을 함께 표시
+            feedbackDescription.textContent =
+                createWrongAnswerExplanation(
+                    question,
+                    selectedOption
+                );
+
+        }
+
+    }
 
     nextButton.disabled = false;
 

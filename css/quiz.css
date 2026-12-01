@@ -23,7 +23,9 @@ button {
     font-family: inherit;
     cursor: pointer;
 }
-
+#feedback-description {
+    white-space: pre-line;
+}
 
 /* =========================================================
    2. 전체 컨테이너
