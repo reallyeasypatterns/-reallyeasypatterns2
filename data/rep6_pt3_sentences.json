@@ -1,0 +1,216 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 \n<color>허락을 구하거나 부탁할 때 사용</color>하는 \n<color>Can I</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+
+  "patterns": [
+    {
+      "pattern_en": "Can I ~?",
+      "pattern_kr": "~해도 돼요?",
+      "pattern_highlight": "Can I",
+      "sentences": [
+        {
+          "en": "Can I sit here?",
+          "kr": "앉아도 돼요?",
+          "pron": "캔 아이 싯 히어",
+          "keywords": ["sit 앉다", "here 여기"]
+        },
+        {
+          "en": "Can I come in?",
+          "kr": "들어가도 돼요?",
+          "pron": "캔 아이 컴 인",
+          "keywords": ["come in 들어오다"]
+        },
+        {
+          "en": "Can I go now?",
+          "kr": "지금 가도 돼요?",
+          "pron": "캔 아이 고우 나우",
+          "keywords": ["go 가다", "now 지금"]
+        },
+        {
+          "en": "Can I wait here?",
+          "kr": "여기서 기다려도 돼요?",
+          "pron": "캔 아이 웨이트 히어",
+          "keywords": ["wait 기다리다", "here 여기"]
+        },
+        {
+          "en": "Can I stay here?",
+          "kr": "여기 있어도 돼요?",
+          "pron": "캔 아이 스테이 히어",
+          "keywords": ["stay 머무르다", "here 여기"]
+        },
+        {
+          "en": "Can I look?",
+          "kr": "봐도 돼요?",
+          "pron": "캔 아이 룩",
+          "keywords": ["look 보다"]
+        },
+        {
+          "en": "Can I ask?",
+          "kr": "물어봐도 돼요?",
+          "pron": "캔 아이 애스크",
+          "keywords": ["ask 묻다"]
+        },
+        {
+          "en": "Can I try?",
+          "kr": "해 봐도 돼요?",
+          "pron": "캔 아이 트라이",
+          "keywords": ["try 해 보다"]
+        },
+        {
+          "en": "Can I help?",
+          "kr": "도와드려도 돼요?",
+          "pron": "캔 아이 헬프",
+          "keywords": ["help 돕다"]
+        },
+        {
+          "en": "Can I leave now?",
+          "kr": "지금 가도 돼요?",
+          "pron": "캔 아이 리브 나우",
+          "keywords": ["leave 떠나다", "now 지금"]
+        },
+        {
+          "en": "Can I use your phone?",
+          "kr": "전화기 좀 써도 돼요?",
+          "pron": "캔 아이 유즈 유어 폰",
+          "keywords": ["use 쓰다", "phone 전화기"]
+        },
+        {
+          "en": "Can I borrow your pen?",
+          "kr": "펜 좀 빌려도 돼요?",
+          "pron": "캔 아이 바로우 유어 펜",
+          "keywords": ["borrow 빌리다", "pen 펜"]
+        },
+        {
+          "en": "Can I open the window?",
+          "kr": "창문을 열어도 돼요?",
+          "pron": "캔 아이 오픈 더 윈도우",
+          "keywords": ["open 열다", "window 창문"]
+        },
+        {
+          "en": "Can I close the door?",
+          "kr": "문을 닫아도 돼요?",
+          "pron": "캔 아이 클로우즈 더 도어",
+          "keywords": ["close 닫다", "door 문"]
+        },
+        {
+          "en": "Can I have some water?",
+          "kr": "물 좀 마셔도 돼요?",
+          "pron": "캔 아이 해브 썸 워터",
+          "keywords": ["have 마시다", "water 물"]
+        },
+        {
+          "en": "Can I see the menu?",
+          "kr": "메뉴 좀 볼 수 있을까요?",
+          "pron": "캔 아이 씨 더 메뉴",
+          "keywords": ["see 보다", "menu 메뉴"]
+        },
+        {
+          "en": "Can I take a picture?",
+          "kr": "사진 찍어도 돼요?",
+          "pron": "캔 아이 테이크 어 픽처",
+          "keywords": ["take a picture 사진 찍다"]
+        },
+        {
+          "en": "Can I turn on the TV?",
+          "kr": "TV를 켜도 돼요?",
+          "pron": "캔 아이 턴 온 더 티비",
+          "keywords": ["turn on 켜다", "TV 텔레비전"]
+        },
+        {
+          "en": "Can I turn off the lights?",
+          "kr": "불을 꺼도 돼요?",
+          "pron": "캔 아이 턴 오프 더 라이츠",
+          "keywords": ["turn off 끄다", "lights 불"]
+        },
+        {
+          "en": "Can I order some coffee?",
+          "kr": "커피를 주문해도 돼요?",
+          "pron": "캔 아이 오더 썸 커피",
+          "keywords": ["order 주문하다", "coffee 커피"]
+        },
+        {
+          "en": "Can I eat this now?",
+          "kr": "이거 지금 먹어도 돼요?",
+          "pron": "캔 아이 잇 디스 나우",
+          "keywords": ["eat 먹다", "this 이것", "now 지금"]
+        },
+        {
+          "en": "Can I play a game?",
+          "kr": "게임을 해도 돼요?",
+          "pron": "캔 아이 플레이 어 게임",
+          "keywords": ["play 하다", "game 게임"]
+        },
+        {
+          "en": "Can I bring a friend?",
+          "kr": "친구를 데려와도 돼요?",
+          "pron": "캔 아이 브링 어 프렌드",
+          "keywords": ["bring 데려오다", "friend 친구"]
+        },
+        {
+          "en": "Can I try this on?",
+          "kr": "이거 입어 봐도 돼요?",
+          "pron": "캔 아이 트라이 디스 온",
+          "keywords": ["try on 입어 보다"]
+        },
+        {
+          "en": "Can I pay by card?",
+          "kr": "카드로 결제해도 돼요?",
+          "pron": "캔 아이 페이 바이 카드",
+          "keywords": ["pay 결제하다", "by card 카드로"]
+        },
+        {
+          "en": "Can I ask you a question about this?",
+          "kr": "이것에 대해 질문해도 돼요?",
+          "pron": "캔 아이 애스크 유 어 퀘스천 어바웃 디스",
+          "keywords": ["question 질문", "about ~에 대해"]
+        },
+        {
+          "en": "Can I get a receipt for this?",
+          "kr": "이거 영수증 받을 수 있을까요?",
+          "pron": "캔 아이 겟 어 리싯 포 디스",
+          "keywords": ["get 받다", "receipt 영수증"]
+        },
+        {
+          "en": "Can I use the restroom for a minute?",
+          "kr": "잠깐 화장실 써도 돼요?",
+          "pron": "캔 아이 유즈 더 레스트룸 포 어 미닛",
+          "keywords": ["use 쓰다", "restroom 화장실", "for a minute 잠깐"]
+        },
+        {
+          "en": "Can I leave my bag here for a while?",
+          "kr": "잠시 여기에 가방을 두어도 돼요?",
+          "pron": "캔 아이 리브 마이 백 히어 포 어 와일",
+          "keywords": ["leave 두다", "bag 가방", "for a while 잠시"]
+        },
+        {
+          "en": "Can I call you back after lunch?",
+          "kr": "점심 먹고 다시 전화해도 돼요?",
+          "pron": "캔 아이 콜 유 백 애프터 런치",
+          "keywords": ["call back 다시 전화하다", "after ~후에", "lunch 점심"]
+        }
+      ]
+    }
+  ]
+}
