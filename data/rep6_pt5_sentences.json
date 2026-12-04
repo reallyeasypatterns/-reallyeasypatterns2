@@ -1,0 +1,216 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 \n<color>해야 할 일이나 의무를 표현할 때 사용</color>하는 \n<color>I have to</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+
+  "patterns": [
+    {
+      "pattern_en": "I have to ~",
+      "pattern_kr": "~해야 해요",
+      "pattern_highlight": "I have to",
+      "sentences": [
+        {
+          "en": "I have to go.",
+          "kr": "가야 해요.",
+          "pron": "아이 해브 투 고우",
+          "keywords": ["go 가다"]
+        },
+        {
+          "en": "I have to work.",
+          "kr": "일해야 해요.",
+          "pron": "아이 해브 투 워크",
+          "keywords": ["work 일하다"]
+        },
+        {
+          "en": "I have to study.",
+          "kr": "공부해야 해요.",
+          "pron": "아이 해브 투 스터디",
+          "keywords": ["study 공부하다"]
+        },
+        {
+          "en": "I have to wait.",
+          "kr": "기다려야 해요.",
+          "pron": "아이 해브 투 웨이트",
+          "keywords": ["wait 기다리다"]
+        },
+        {
+          "en": "I have to rest.",
+          "kr": "쉬어야 해요.",
+          "pron": "아이 해브 투 레스트",
+          "keywords": ["rest 쉬다"]
+        },
+        {
+          "en": "I have to hurry.",
+          "kr": "서둘러야 해요.",
+          "pron": "아이 해브 투 허리",
+          "keywords": ["hurry 서두르다"]
+        },
+        {
+          "en": "I have to exercise.",
+          "kr": "운동해야 해요.",
+          "pron": "아이 해브 투 엑서사이즈",
+          "keywords": ["exercise 운동하다"]
+        },
+        {
+          "en": "I have to practice.",
+          "kr": "연습해야 해요.",
+          "pron": "아이 해브 투 프랙티스",
+          "keywords": ["practice 연습하다"]
+        },
+        {
+          "en": "I have to apologize.",
+          "kr": "사과해야 해요.",
+          "pron": "아이 해브 투 어팔러자이즈",
+          "keywords": ["apologize 사과하다"]
+        },
+        {
+          "en": "I have to explain.",
+          "kr": "설명해야 해요.",
+          "pron": "아이 해브 투 익스플레인",
+          "keywords": ["explain 설명하다"]
+        },
+        {
+          "en": "I have to clean my room.",
+          "kr": "방을 청소해야 해요.",
+          "pron": "아이 해브 투 클린 마이 룸",
+          "keywords": ["clean 청소하다", "room 방"]
+        },
+        {
+          "en": "I have to wash my clothes.",
+          "kr": "옷을 빨아야 해요.",
+          "pron": "아이 해브 투 워시 마이 클로우즈",
+          "keywords": ["wash 씻다, 빨다", "clothes 옷"]
+        },
+        {
+          "en": "I have to buy groceries.",
+          "kr": "장을 봐야 해요.",
+          "pron": "아이 해브 투 바이 그로서리즈",
+          "keywords": ["buy 사다", "groceries 식료품"]
+        },
+        {
+          "en": "I have to cook dinner.",
+          "kr": "저녁을 요리해야 해요.",
+          "pron": "아이 해브 투 쿡 디너",
+          "keywords": ["cook 요리하다", "dinner 저녁 식사"]
+        },
+        {
+          "en": "I have to call my doctor.",
+          "kr": "의사에게 전화해야 해요.",
+          "pron": "아이 해브 투 콜 마이 닥터",
+          "keywords": ["call 전화하다", "doctor 의사"]
+        },
+        {
+          "en": "I have to pay the bills.",
+          "kr": "공과금을 내야 해요.",
+          "pron": "아이 해브 투 페이 더 빌즈",
+          "keywords": ["pay 지불하다", "bills 공과금"]
+        },
+        {
+          "en": "I have to finish this report.",
+          "kr": "이 보고서를 끝내야 해요.",
+          "pron": "아이 해브 투 피니시 디스 리포트",
+          "keywords": ["finish 끝내다", "report 보고서"]
+        },
+        {
+          "en": "I have to charge my laptop.",
+          "kr": "노트북을 충전해야 해요.",
+          "pron": "아이 해브 투 차지 마이 랩탑",
+          "keywords": ["charge 충전하다", "laptop 노트북"]
+        },
+        {
+          "en": "I have to feed my dog.",
+          "kr": "강아지에게 밥을 줘야 해요.",
+          "pron": "아이 해브 투 피드 마이 도그",
+          "keywords": ["feed 먹이를 주다", "dog 강아지"]
+        },
+        {
+          "en": "I have to water the flowers.",
+          "kr": "꽃에 물을 줘야 해요.",
+          "pron": "아이 해브 투 워터 더 플라워즈",
+          "keywords": ["water 물을 주다", "flowers 꽃"]
+        },
+        {
+          "en": "I have to check my email.",
+          "kr": "이메일을 확인해야 해요.",
+          "pron": "아이 해브 투 체크 마이 이메일",
+          "keywords": ["check 확인하다", "email 이메일"]
+        },
+        {
+          "en": "I have to make a reservation.",
+          "kr": "예약해야 해요.",
+          "pron": "아이 해브 투 메이크 어 레저베이션",
+          "keywords": ["make 만들다", "reservation 예약"]
+        },
+        {
+          "en": "I have to fix my bicycle.",
+          "kr": "자전거를 고쳐야 해요.",
+          "pron": "아이 해브 투 픽스 마이 바이시클",
+          "keywords": ["fix 고치다", "bicycle 자전거"]
+        },
+        {
+          "en": "I have to renew my passport.",
+          "kr": "여권을 갱신해야 해요.",
+          "pron": "아이 해브 투 리뉴 마이 패스포트",
+          "keywords": ["renew 갱신하다", "passport 여권"]
+        },
+        {
+          "en": "I have to return these books.",
+          "kr": "이 책들을 반납해야 해요.",
+          "pron": "아이 해브 투 리턴 디즈 북스",
+          "keywords": ["return 반납하다, 돌려주다", "books 책"]
+        },
+        {
+          "en": "I have to get up early tomorrow.",
+          "kr": "내일 일찍 일어나야 해요.",
+          "pron": "아이 해브 투 겟 업 얼리 투마로우",
+          "keywords": ["get up 일어나다", "early 일찍", "tomorrow 내일"]
+        },
+        {
+          "en": "I have to pick up my sister \n after work.",
+          "kr": "퇴근 후에 여동생을 데리러 가야 해요.",
+          "pron": "아이 해브 투 픽 업 마이 시스터 애프터 워크",
+          "keywords": ["pick up 데리러 가다", "sister 여동생", "after work 퇴근 후에"]
+        },
+        {
+          "en": "I have to prepare a presentation \n for Monday.",
+          "kr": "월요일까지 발표 자료를 준비해야 해요.",
+          "pron": "아이 해브 투 프리페어 어 프레젠테이션 포 먼데이",
+          "keywords": ["prepare 준비하다", "presentation 발표 자료", "Monday 월요일"]
+        },
+        {
+          "en": "I have to take my car \n to the repair shop.",
+          "kr": "자동차를 정비소에 맡겨야 해요.",
+          "pron": "아이 해브 투 테이크 마이 카 투 더 리페어 샵",
+          "keywords": ["take 가져가다", "car 자동차", "repair shop 정비소"]
+        },
+        {
+          "en": "I have to visit the bank \n this afternoon.",
+          "kr": "오늘 오후에 은행에 가야 해요.",
+          "pron": "아이 해브 투 비짓 더 뱅크 디스 애프터눈",
+          "keywords": ["visit 방문하다", "bank 은행", "this afternoon 오늘 오후"]
+        }
+      ]
+    }
+  ]
+}
