@@ -1,0 +1,213 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>무언가를 해야 할 필요가 있을 때 사용</color>하는 \n<color>I need to</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I need to ~",
+      "pattern_kr": "~해야 해요.",
+      "pattern_highlight": "I need to",
+      "sentences": [
+        {
+          "en": "I need to sleep.",
+          "kr": "자야 해요.",
+          "pron": "아이 니드 투 슬립",
+          "keywords": ["sleep 자다"]
+        },
+        {
+          "en": "I need to walk.",
+          "kr": "걸어야 해요.",
+          "pron": "아이 니드 투 워크",
+          "keywords": ["walk 걷다"]
+        },
+        {
+          "en": "I need to think.",
+          "kr": "생각해야 해요.",
+          "pron": "아이 니드 투 씽크",
+          "keywords": ["think 생각하다"]
+        },
+        {
+          "en": "I need to hurry.",
+          "kr": "서둘러야 해요.",
+          "pron": "아이 니드 투 허리",
+          "keywords": ["hurry 서두르다"]
+        },
+        {
+          "en": "I need to learn.",
+          "kr": "배워야 해요.",
+          "pron": "아이 니드 투 런",
+          "keywords": ["learn 배우다"]
+        },
+        {
+          "en": "I need to focus.",
+          "kr": "집중해야 해요.",
+          "pron": "아이 니드 투 포커스",
+          "keywords": ["focus 집중하다"]
+        },
+        {
+          "en": "I need to decide.",
+          "kr": "결정해야 해요.",
+          "pron": "아이 니드 투 디사이드",
+          "keywords": ["decide 결정하다"]
+        },
+        {
+          "en": "I need to change.",
+          "kr": "바꿔야 해요.",
+          "pron": "아이 니드 투 체인지",
+          "keywords": ["change 바꾸다"]
+        },
+        {
+          "en": "I need to move.",
+          "kr": "움직여야 해요.",
+          "pron": "아이 니드 투 무브",
+          "keywords": ["move 움직이다"]
+        },
+        {
+          "en": "I need to relax.",
+          "kr": "쉬어야 해요.",
+          "pron": "아이 니드 투 릴랙스",
+          "keywords": ["relax 쉬다"]
+        },
+        {
+          "en": "I need to buy a ticket.",
+          "kr": "표를 사야 해요.",
+          "pron": "아이 니드 투 바이 어 티킷",
+          "keywords": ["buy 사다", "ticket 표"]
+        },
+        {
+          "en": "I need to find my keys.",
+          "kr": "열쇠를 찾아야 해요.",
+          "pron": "아이 니드 투 파인드 마이 키즈",
+          "keywords": ["find 찾다", "keys 열쇠"]
+        },
+        {
+          "en": "I need to clean the kitchen.",
+          "kr": "주방을 청소해야 해요.",
+          "pron": "아이 니드 투 클린 더 키친",
+          "keywords": ["clean 청소하다", "kitchen 주방"]
+        },
+        {
+          "en": "I need to write a letter.",
+          "kr": "편지를 써야 해요.",
+          "pron": "아이 니드 투 라이트 어 레터",
+          "keywords": ["write 쓰다", "letter 편지"]
+        },
+        {
+          "en": "I need to read this book.",
+          "kr": "이 책을 읽어야 해요.",
+          "pron": "아이 니드 투 리드 디스 북",
+          "keywords": ["read 읽다", "book 책"]
+        },
+        {
+          "en": "I need to water the plants.",
+          "kr": "식물에 물을 줘야 해요.",
+          "pron": "아이 니드 투 워터 더 플랜츠",
+          "keywords": ["water 물을 주다", "plants 식물"]
+        },
+        {
+          "en": "I need to wash my car.",
+          "kr": "세차해야 해요.",
+          "pron": "아이 니드 투 워시 마이 카",
+          "keywords": ["wash 씻다", "car 자동차"]
+        },
+        {
+          "en": "I need to cut my hair.",
+          "kr": "머리를 잘라야 해요.",
+          "pron": "아이 니드 투 컷 마이 헤어",
+          "keywords": ["cut 자르다", "hair 머리"]
+        },
+        {
+          "en": "I need to choose a gift.",
+          "kr": "선물을 골라야 해요.",
+          "pron": "아이 니드 투 추즈 어 기프트",
+          "keywords": ["choose 고르다", "gift 선물"]
+        },
+        {
+          "en": "I need to open an account.",
+          "kr": "계좌를 개설해야 해요.",
+          "pron": "아이 니드 투 오픈 언 어카운트",
+          "keywords": ["open 열다", "account 계좌"]
+        },
+        {
+          "en": "I need to update my address.",
+          "kr": "주소를 변경해야 해요.",
+          "pron": "아이 니드 투 업데이트 마이 어드레스",
+          "keywords": ["update 변경하다", "address 주소"]
+        },
+        {
+          "en": "I need to download the file.",
+          "kr": "파일을 다운로드해야 해요.",
+          "pron": "아이 니드 투 다운로우드 더 파일",
+          "keywords": ["download 다운로드하다", "file 파일"]
+        },
+        {
+          "en": "I need to cancel my order.",
+          "kr": "주문을 취소해야 해요.",
+          "pron": "아이 니드 투 캔슬 마이 오더",
+          "keywords": ["cancel 취소하다", "order 주문"]
+        },
+        {
+          "en": "I need to pack my suitcase.",
+          "kr": "여행 가방을 싸야 해요.",
+          "pron": "아이 니드 투 팩 마이 수트케이스",
+          "keywords": ["pack 싸다", "suitcase 여행 가방"]
+        },
+        {
+          "en": "I need to check the weather.",
+          "kr": "날씨를 확인해야 해요.",
+          "pron": "아이 니드 투 체크 더 웨더",
+          "keywords": ["check 확인하다", "weather 날씨"]
+        },
+        {
+          "en": "I need to make a list before shopping.",
+          "kr": "쇼핑하기 전에 목록을 만들어야 해요.",
+          "pron": "아이 니드 투 메이크 어 리스트 비포어 쇼핑",
+          "keywords": ["make 만들다", "list 목록", "before ~전에", "shopping 쇼핑"]
+        },
+        {
+          "en": "I need to talk to my manager about this.",
+          "kr": "이 일에 대해 매니저와 이야기해야 해요.",
+          "pron": "아이 니드 투 톡 투 마이 매니저 어바웃 디스",
+          "keywords": ["talk 이야기하다", "manager 매니저", "about ~에 대해"]
+        },
+        {
+          "en": "I need to find a place to stay tonight.",
+          "kr": "오늘 밤 묵을 곳을 찾아야 해요.",
+          "pron": "아이 니드 투 파인드 어 플레이스 투 스테이 투나잇",
+          "keywords": ["find 찾다", "place 장소", "stay 머무르다", "tonight 오늘 밤"]
+        },
+        {
+          "en": "I need to book a flight for next month.",
+          "kr": "다음 달 비행기를 예약해야 해요.",
+          "pron": "아이 니드 투 북 어 플라이트 포 넥스트 먼스",
+          "keywords": ["book 예약하다", "flight 비행기", "next 다음", "month 달"]
+        },
+        {
+          "en": "I need to get some fresh air after lunch.",
+          "kr": "점심 식사 후에 신선한 공기를 좀 쐬어야 해요.",
+          "pron": "아이 니드 투 겟 섬 프레시 에어 애프터 런치",
+          "keywords": ["get 얻다", "fresh air 신선한 공기를 쐬다", "after ~후에", "lunch 점심"]
+        }
+      ]
+    }
+  ]
+}
