@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>상대방에게 원하는 것을 \n묻거나 제안할 때 사용</color>하는 \n<color>Do you want to</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Do you want to ~?",
+      "pattern_kr": "~할래요?",
+      "pattern_highlight": "Do you want to",
+      "sentences": [
+        {
+          "en": "Do you want to come?",
+          "kr": "올래요?",
+          "pron": "두 유 원트 투 컴",
+          "keywords": ["come 오다"]
+        },
+        {
+          "en": "Do you want to stay?",
+          "kr": "머무를래요?",
+          "pron": "두 유 원트 투 스테이",
+          "keywords": ["stay 머무르다"]
+        },
+        {
+          "en": "Do you want to eat?",
+          "kr": "먹을래요?",
+          "pron": "두 유 원트 투 잇",
+          "keywords": ["eat 먹다"]
+        },
+        {
+          "en": "Do you want to drink?",
+          "kr": "마실래요?",
+          "pron": "두 유 원트 투 드링크",
+          "keywords": ["drink 마시다"]
+        },
+        {
+          "en": "Do you want to play?",
+          "kr": "같이 놀래요?",
+          "pron": "두 유 원트 투 플레이",
+          "keywords": ["play 놀다"]
+        },
+        {
+          "en": "Do you want to watch a movie?",
+          "kr": "영화 볼래요?",
+          "pron": "두 유 원트 투 와치 어 무비",
+          "keywords": ["watch 보다", "movie 영화"]
+        },
+        {
+          "en": "Do you want to have some coffee?",
+          "kr": "커피 좀 마실래요?",
+          "pron": "두 유 원트 투 해브 섬 커피",
+          "keywords": ["have 마시다", "coffee 커피"]
+        },
+        {
+          "en": "Do you want to take a break?",
+          "kr": "잠깐 쉴래요?",
+          "pron": "두 유 원트 투 테이크 어 브레이크",
+          "keywords": ["take 취하다", "break 휴식"]
+        },
+        {
+          "en": "Do you want to meet my friend?",
+          "kr": "제 친구 만나볼래요?",
+          "pron": "두 유 원트 투 밋 마이 프렌드",
+          "keywords": ["meet 만나다", "friend 친구"]
+        },
+        {
+          "en": "Do you want to visit the museum?",
+          "kr": "박물관에 가볼래요?",
+          "pron": "두 유 원트 투 비짓 더 뮤지엄",
+          "keywords": ["visit 방문하다", "museum 박물관"]
+        },
+        {
+          "en": "Do you want to order pizza?",
+          "kr": "피자 주문할래요?",
+          "pron": "두 유 원트 투 오더 피자",
+          "keywords": ["order 주문하다", "pizza 피자"]
+        },
+        {
+          "en": "Do you want to make a sandwich?",
+          "kr": "샌드위치 만들어 먹을래요?",
+          "pron": "두 유 원트 투 메이크 어 샌드위치",
+          "keywords": ["make 만들다", "sandwich 샌드위치"]
+        },
+        {
+          "en": "Do you want to join our team?",
+          "kr": "우리 팀에 합류할래요?",
+          "pron": "두 유 원트 투 조인 아워 팀",
+          "keywords": ["join 합류하다", "team 팀"]
+        },
+        {
+          "en": "Do you want to sit down?",
+          "kr": "앉을래요?",
+          "pron": "두 유 원트 투 싯 다운",
+          "keywords": ["sit down 앉다"]
+        },
+        {
+          "en": "Do you want to play tennis?",
+          "kr": "테니스 칠래요?",
+          "pron": "두 유 원트 투 플레이 테니스",
+          "keywords": ["play 치다", "tennis 테니스"]
+        },
+        {
+          "en": "Do you want to hear a story?",
+          "kr": "이야기 하나 들어볼래요?",
+          "pron": "두 유 원트 투 히어 어 스토리",
+          "keywords": ["hear 듣다", "story 이야기"]
+        },
+        {
+          "en": "Do you want to grab a bite?",
+          "kr": "간단히 뭐 좀 먹을래요?",
+          "pron": "두 유 원트 투 그랩 어 바이트",
+          "keywords": ["grab 간단히 먹다", "bite 한입, 간단한 식사"]
+        },
+        {
+          "en": "Do you want to get some ice cream?",
+          "kr": "아이스크림 먹으러 갈래요?",
+          "pron": "두 유 원트 투 겟 섬 아이스크림",
+          "keywords": ["get 얻다, 받다", "ice cream 아이스크림"]
+        },
+        {
+          "en": "Do you want to use my computer?",
+          "kr": "제 컴퓨터 쓸래요?",
+          "pron": "두 유 원트 투 유즈 마이 컴퓨터",
+          "keywords": ["use 사용하다", "computer 컴퓨터"]
+        },
+        {
+          "en": "Do you want to call your parents?",
+          "kr": "부모님께 전화해 볼래요?",
+          "pron": "두 유 원트 투 콜 유어 페어런츠",
+          "keywords": ["call 전화하다", "parents 부모님"]
+        },
+        {
+          "en": "Do you want to check out this store?",
+          "kr": "이 가게 구경해 볼래요?",
+          "pron": "두 유 원트 투 체크 아웃 디스 스토어",
+          "keywords": ["check out 둘러보다", "store 가게"]
+        },
+        {
+          "en": "Do you want to help me with dinner?",
+          "kr": "저녁 준비 좀 도와줄래요?",
+          "pron": "두 유 원트 투 헬프 미 위드 디너",
+          "keywords": ["help 돕다", "dinner 저녁 식사"]
+        },
+        {
+          "en": "Do you want to pick a different color?",
+          "kr": "다른 색으로 고를래요?",
+          "pron": "두 유 원트 투 픽 어 디퍼런트 컬러",
+          "keywords": ["pick 고르다", "different 다른", "color 색깔"]
+        },
+        {
+          "en": "Do you want to share a taxi?",
+          "kr": "택시 같이 탈래요?",
+          "pron": "두 유 원트 투 쉐어 어 택시",
+          "keywords": ["share 함께 나누다", "taxi 택시"]
+        },
+        {
+          "en": "Do you want to try this cake?",
+          "kr": "이 케이크 먹어볼래요?",
+          "pron": "두 유 원트 투 트라이 디스 케이크",
+          "keywords": ["try 먹어 보다, 시도하다", "cake 케이크"]
+        },
+        {
+          "en": "Do you want to watch the fireworks tonight?",
+          "kr": "오늘 밤 불꽃놀이 볼래요?",
+          "pron": "두 유 원트 투 와치 더 파이어웍스 투나잇",
+          "keywords": ["watch 보다", "fireworks 불꽃놀이", "tonight 오늘 밤"]
+        },
+        {
+          "en": "Do you want to spend the afternoon at the beach?",
+          "kr": "오후를 해변에서 보낼래요?",
+          "pron": "두 유 원트 투 스펜드 디 애프터눈 앳 더 비치",
+          "keywords": ["spend 보내다", "afternoon 오후", "beach 해변"]
+        },
+        {
+          "en": "Do you want to take a walk around the park?",
+          "kr": "공원 한 바퀴 산책할래요?",
+          "pron": "두 유 원트 투 테이크 어 워크 어라운드 더 파크",
+          "keywords": ["take 하다", "walk 걷다", "around 주변", "park 공원"]
+        },
+        {
+          "en": "Do you want to celebrate your birthday at a restaurant?",
+          "kr": "당신의 생일을 식당에서 축하할래요?",
+          "pron": "두 유 원트 투 셀러브레이트 유어 벌스데이 앳 어 레스토랑",
+          "keywords": ["celebrate 축하하다", "birthday 생일", "restaurant 식당"]
+        },
+        {
+          "en": "Do you want to come over to my house for dinner?",
+          "kr": "저희 집에 저녁 먹으러 올래요?",
+          "pron": "두 유 원트 투 컴 오버 투 마이 하우스 포 디너",
+          "keywords": ["come over 들르다, 방문하다", "house 집", "dinner 저녁 식사"]
+        }
+      ]
+    }
+  ]
+}
