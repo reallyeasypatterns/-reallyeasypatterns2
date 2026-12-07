@@ -1,0 +1,213 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 상대방이 <color>무엇을 좋아하는지 \n물어볼 때 사용</color>하는 \n<color>Do you like</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Do you like ~?",
+      "pattern_kr": "~을 좋아하세요?",
+      "pattern_highlight": "Do you like",
+      "sentences": [
+        {
+          "en": "Do you like cats?",
+          "kr": "고양이 좋아해요?",
+          "pron": "두 유 라이크 캣츠?",
+          "keywords": ["cat 고양이"]
+        },
+        {
+          "en": "Do you like dogs?",
+          "kr": "강아지 좋아해요?",
+          "pron": "두 유 라이크 독스?",
+          "keywords": ["dog 강아지"]
+        },
+        {
+          "en": "Do you like ballet?",
+          "kr": "발레 좋아해요?",
+          "pron": "두 유 라이크 밸레이?",
+          "keywords": ["ballet 발레"]
+        },
+        {
+          "en": "Do you like tea?",
+          "kr": "차 좋아해요?",
+          "pron": "두 유 라이크 티?",
+          "keywords": ["tea (마시는)차"]
+        },
+        {
+          "en": "Do you like winter?",
+          "kr": "겨울 좋아해요?",
+          "pron": "두 유 라이크 윈터?",
+          "keywords": ["winter 겨울"]
+        },
+        {
+          "en": "Do you like going to concerts?",
+          "kr": "콘서트 가는 거 좋아해요?",
+          "pron": "두 유 라이크 고잉 투 콘서츠?",
+          "keywords": ["go 가다", "concert 콘서트"]
+        },
+        {
+          "en": "Do you like chocolate?",
+          "kr": "초콜릿 좋아해요?",
+          "pron": "두 유 라이크 초컬릿?",
+          "keywords": ["chocolate 초콜릿"]
+        },
+        {
+          "en": "Do you like seafood?",
+          "kr": "해산물 좋아해요?",
+          "pron": "두 유 라이크 씨푸드?",
+          "keywords": ["seafood 해산물"]
+        },
+        {
+          "en": "Do you like hot soup?",
+          "kr": "따뜻한 국물 요리 좋아해요?",
+          "pron": "두 유 라이크 핫 수프?",
+          "keywords": ["hot soup 따뜻한 국물 요리"]
+        },
+        {
+          "en": "Do you like fresh fruit?",
+          "kr": "신선한 과일 좋아해요?",
+          "pron": "두 유 라이크 프레시 프루트?",
+          "keywords": ["fresh 신선한", "fruit 과일"]
+        },
+        {
+          "en": "Do you like black coffee?",
+          "kr": "블랙커피 좋아해요?",
+          "pron": "두 유 라이크 블랙 커피?",
+          "keywords": ["black coffee 블랙커피"]
+        },
+        {
+          "en": "Do you like action movies?",
+          "kr": "액션 영화 좋아해요?",
+          "pron": "두 유 라이크 액션 무비즈?",
+          "keywords": ["action 액션", "movie 영화"]
+        },
+        {
+          "en": "Do you like classical music?",
+          "kr": "클래식 음악 좋아해요?",
+          "pron": "두 유 라이크 클래시컬 뮤직?",
+          "keywords": ["classical music 클래식 음악"]
+        },
+        {
+          "en": "Do you like street snacks?",
+          "kr": "길거리 간식 좋아해요?",
+          "pron": "두 유 라이크 스트리트 스낵스?",
+          "keywords": ["street 길거리", "snack 간식"]
+        },
+        {
+          "en": "Do you like Italian pasta?",
+          "kr": "이탈리아 파스타 좋아해요?",
+          "pron": "두 유 라이크 이탤리언 파스타?",
+          "keywords": ["Italian pasta 이탈리아 파스타"]
+        },
+        {
+          "en": "Do you like sweet desserts?",
+          "kr": "달콤한 디저트 좋아해요?",
+          "pron": "두 유 라이크 스윗 디저츠?",
+          "keywords": ["sweet 달콤한", "dessert 디저트"]
+        },
+        {
+          "en": "Do you like rainy days?",
+          "kr": "비 오는 날 좋아해요?",
+          "pron": "두 유 라이크 레이니 데이즈?",
+          "keywords": ["rainy 비 오는", "day 날"]
+        },
+        {
+          "en": "Do you like sunny weather?",
+          "kr": "화창한 날씨 좋아해요?",
+          "pron": "두 유 라이크 써니 웨더?",
+          "keywords": ["sunny 화창한", "weather 날씨"]
+        },
+        {
+          "en": "Do you like morning walks?",
+          "kr": "아침 산책 좋아해요?",
+          "pron": "두 유 라이크 모닝 웍스?",
+          "keywords": ["morning 아침", "walk 산책"]
+        },
+        {
+          "en": "Do you like online shopping?",
+          "kr": "온라인 쇼핑 좋아해요?",
+          "pron": "두 유 라이크 온라인 쇼핑?",
+          "keywords": ["online shopping 온라인 쇼핑"]
+        },
+        {
+          "en": "Do you like board games?",
+          "kr": "보드게임 좋아해요?",
+          "pron": "두 유 라이크 보드 게임즈?",
+          "keywords": ["board 보드", "game 게임"]
+        },
+        {
+          "en": "Do you like comic books?",
+          "kr": "만화책 좋아해요?",
+          "pron": "두 유 라이크 카믹 북스?",
+          "keywords": ["comic 만화", "book 책"]
+        },
+        {
+          "en": "Do you like outdoor activities?",
+          "kr": "야외 활동 좋아해요?",
+          "pron": "두 유 라이크 아웃도어 액티비티즈?",
+          "keywords": ["outdoor 야외의", "activity 활동"]
+        },
+        {
+          "en": "Do you like family gatherings?",
+          "kr": "가족 모임 좋아해요?",
+          "pron": "두 유 라이크 패밀리 개더링즈?",
+          "keywords": ["family 가족", "gathering 모임"]
+        },
+        {
+          "en": "Do you like playing the guitar?",
+          "kr": "기타 치는 거 좋아해요?",
+          "pron": "두 유 라이크 플레이잉 더 기타?",
+          "keywords": ["play 연주하다", "guitar 기타"]
+        },
+        {
+          "en": "Do you like swimming in the lake?",
+          "kr": "호수에서 수영하는 거 좋아해요?",
+          "pron": "두 유 라이크 스위밍 인 더 레이크?",
+          "keywords": ["swim 수영하다", "lake 호수"]
+        },
+        {
+          "en": "Do you like learning foreign languages?",
+          "kr": "외국어 배우는 거 좋아해요?",
+          "pron": "두 유 라이크 러닝 포린 랭귀지즈?",
+          "keywords": ["learn 배우다", "foreign language 외국어"]
+        },
+        {
+          "en": "Do you like listening to jazz in the evening?",
+          "kr": "저녁에 재즈를 즐겨 들어요?",
+          "pron": "두 유 라이크 리스닝 투 재즈 인 디 이브닝?",
+          "keywords": ["listen to 듣다", "jazz 재즈"]
+        },
+        {
+          "en": "Do you like watching documentaries about nature?",
+          "kr": "자연 다큐멘터리 보는 거 좋아해요?",
+          "pron": "두 유 라이크 와칭 다큐멘터리즈 어바웃 네이처?",
+          "keywords": ["watch 보다", "documentary 다큐멘터리"]
+        },
+        {
+          "en": "Do you like spending time in quiet libraries?",
+          "kr": "조용한 도서관에서 시간 보내는 거 좋아해요?",
+          "pron": "두 유 라이크 스펜딩 타임 인 콰이엇 라이브러리즈?",
+          "keywords": ["spend 보내다", "time 시간", "library 도서관"]
+        }
+      ]
+    }
+  ]
+}
