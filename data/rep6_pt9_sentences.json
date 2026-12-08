@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>자신이 좋아하는 행동이나 \n취미를 말할 때 사용</color>하는 \n<color>I like to</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I like to ~",
+      "pattern_kr": "~하는 걸 좋아해요",
+      "pattern_highlight": "I like to",
+      "sentences": [
+        {
+          "en": "I like to swim.",
+          "kr": "수영하는 걸 좋아해요.",
+          "pron": "아이 라이크 투 스윔.",
+          "keywords": ["swim 수영하다"]
+        },
+        {
+          "en": "I like to sing.",
+          "kr": "노래하는 걸 좋아해요.",
+          "pron": "아이 라이크 투 싱.",
+          "keywords": ["sing 노래하다"]
+        },
+        {
+          "en": "I like to cook.",
+          "kr": "요리하는 걸 좋아해요.",
+          "pron": "아이 라이크 투 쿡.",
+          "keywords": ["cook 요리하다"]
+        },
+        {
+          "en": "I like to draw.",
+          "kr": "그림 그리는 걸 좋아해요.",
+          "pron": "아이 라이크 투 드로.",
+          "keywords": ["draw 그리다"]
+        },
+        {
+          "en": "I like to run.",
+          "kr": "달리는 걸 좋아해요.",
+          "pron": "아이 라이크 투 런.",
+          "keywords": ["run 달리다"]
+        },
+        {
+          "en": "I like to write in my diary.",
+          "kr": "일기 쓰는 걸 좋아해요.",
+          "pron": "아이 라이크 투 라이트 인 마이 다이어리.",
+          "keywords": ["write 쓰다", "diary 일기"]
+        },
+        {
+          "en": "I like to sit by the window.",
+          "kr": "창가에 앉는 걸 좋아해요.",
+          "pron": "아이 라이크 투 싯 바이 더 윈도우.",
+          "keywords": ["sit 앉다", "window 창문"]
+        },
+        {
+          "en": "I like to wear colorful clothes.",
+          "kr": "화려한 색의 옷을 입는 걸 좋아해요.",
+          "pron": "아이 라이크 투 웨어 컬러풀 클로즈.",
+          "keywords": ["wear 입다", "colorful 화려한", "clothes 옷"]
+        },
+        {
+          "en": "I like to watch horror movies alone.",
+          "kr": "혼자 공포 영화 보는 걸 좋아해요.",
+          "pron": "아이 라이크 투 와치 호러 무비즈 얼론.",
+          "keywords": ["horror movie 공포 영화", "alone 혼자"]
+        },
+        {
+          "en": "I like to take a nap on the sofa.",
+          "kr": "소파에서 낮잠 자는 걸 좋아해요.",
+          "pron": "아이 라이크 투 테이크 어 냅 온 더 소파.",
+          "keywords": ["nap 낮잠", "sofa 소파"]
+        },
+        {
+          "en": "I like to stretch before bed.",
+          "kr": "자기 전에 스트레칭하는 걸 좋아해요.",
+          "pron": "아이 라이크 투 스트레치 비포어 베드.",
+          "keywords": ["stretch 스트레칭하다", "before bed 자기 전에"]
+        },
+        {
+          "en": "I like to meet friends for coffee.",
+          "kr": "친구들을 만나 커피 마시는 걸 좋아해요.",
+          "pron": "아이 라이크 투 밋 프렌즈 포어 커피.",
+          "keywords": ["meet 만나다", "friend 친구", "coffee 커피"]
+        },
+        {
+          "en": "I like to take pictures of flowers.",
+          "kr": "꽃 사진 찍는 걸 좋아해요.",
+          "pron": "아이 라이크 투 테이크 픽처즈 어브 플라워즈.",
+          "keywords": ["take pictures 사진 찍다", "flower 꽃"]
+        },
+        {
+          "en": "I like to play soccer with my dad.",
+          "kr": "아빠와 축구하는 걸 좋아해요.",
+          "pron": "아이 라이크 투 플레이 사커 위드 마이 대드.",
+          "keywords": ["play soccer 축구하다", "dad 아빠"]
+        },
+        {
+          "en": "I like to have dessert after lunch.",
+          "kr": "점심 먹고 디저트 먹는 걸 좋아해요.",
+          "pron": "아이 라이크 투 해브 디저트 애프터 런치.",
+          "keywords": ["dessert 디저트", "after lunch 점심 후에"]
+        },
+        {
+          "en": "I like to shop at the local market.",
+          "kr": "동네 시장에서 장 보는 걸 좋아해요.",
+          "pron": "아이 라이크 투 샵 앳 더 로컬 마켓.",
+          "keywords": ["shop 쇼핑하다, 물건을 사다", "local market 동네 시장"]
+        },
+        {
+          "en": "I like to go for a walk after dinner.",
+          "kr": "저녁 먹고 산책하는 걸 좋아해요.",
+          "pron": "아이 라이크 투 고 포어 어 워크 애프터 디너.",
+          "keywords": ["go for a walk 산책하다", "after dinner 저녁 후에"]
+        },
+        {
+          "en": "I like to ride my bike by the river.",
+          "kr": "강가에서 자전거 타는 걸 좋아해요.",
+          "pron": "아이 라이크 투 라이드 마이 바이크 바이 더 리버.",
+          "keywords": ["ride a bike 자전거 타다", "river 강"]
+        },
+        {
+          "en": "I like to sleep late on Sundays.",
+          "kr": "일요일엔 늦잠 자는 걸 좋아해요.",
+          "pron": "아이 라이크 투 슬립 레이트 온 선데이즈.",
+          "keywords": ["sleep late 늦잠 자다", "Sunday 일요일"]
+        },
+        {
+          "en": "I like to clean my room on weekends.",
+          "kr": "주말에 방 청소하는 걸 좋아해요.",
+          "pron": "아이 라이크 투 클린 마이 룸 온 위켄즈.",
+          "keywords": ["clean 청소하다", "weekend 주말"]
+        },
+        {
+          "en": "I like to go to the beach in summer.",
+          "kr": "여름에 바다에 가는 걸 좋아해요.",
+          "pron": "아이 라이크 투 고 투 더 비치 인 서머.",
+          "keywords": ["go to the beach 해변에 가다", "summer 여름"]
+        },
+        {
+          "en": "I like to water my plants in the morning.",
+          "kr": "아침에 식물에 물 주는 걸 좋아해요.",
+          "pron": "아이 라이크 투 워터 마이 플랜츠 인 더 모닝.",
+          "keywords": ["water 물을 주다", "plant 식물", "in the morning 아침에"]
+        },
+        {
+          "en": "I like to drink warm tea in winter.",
+          "kr": "겨울에 따뜻한 차를 마시는 걸 좋아해요.",
+          "pron": "아이 라이크 투 드링크 웜 티 인 윈터.",
+          "keywords": ["warm tea 따뜻한 차", "winter 겨울"]
+        },
+        {
+          "en": "I like to make ramen when it rains.",
+          "kr": "비 오는 날 라면 끓여 먹는 걸 좋아해요.",
+          "pron": "아이 라이크 투 메이크 라멘 웬 잇 레인즈.",
+          "keywords": ["make ramen 라면을 끓이다", "rain 비"]
+        },
+        {
+          "en": "I like to read books when I have free time.",
+          "kr": "시간 날 때 책 읽는 걸 좋아해요.",
+          "pron": "아이 라이크 투 리드 북스 웬 아이 해브 프리 타임.",
+          "keywords": ["read books 책을 읽다", "free time 여유 시간"]
+        },
+        {
+          "en": "I like to learn something new every year.",
+          "kr": "매년 새로운 걸 배우는 걸 좋아해요.",
+          "pron": "아이 라이크 투 런 썸씽 뉴 에브리 이어.",
+          "keywords": ["learn 배우다", "something new 새로운 것", "every year 매년"]
+        },
+        {
+          "en": "I like to try new foods when I travel.",
+          "kr": "여행할 때 새로운 음식을 먹어 보는 걸 좋아해요.",
+          "pron": "아이 라이크 투 트라이 뉴 푸즈 웬 아이 트래블.",
+          "keywords": ["try 시도하다, 먹어 보다", "new food 새로운 음식", "travel 여행하다"]
+        },
+        {
+          "en": "I like to spend time with my family on holidays.",
+          "kr": "휴일에 가족과 시간을 보내는 걸 좋아해요.",
+          "pron": "아이 라이크 투 스펜드 타임 위드 마이 패밀리 온 할리데이즈.",
+          "keywords": ["spend time 시간을 보내다", "holiday 휴일"]
+        },
+        {
+          "en": "I like to listen to music while I wash the dishes.",
+          "kr": "설거지할 때 음악 듣는 걸 좋아해요.",
+          "pron": "아이 라이크 투 리슨 투 뮤직 와일 아이 워시 더 디시즈.",
+          "keywords": ["listen to music 음악을 듣다", "wash the dishes 설거지하다"]
+        },
+        {
+          "en": "I like to wake up early and watch the sunrise.",
+          "kr": "일찍 일어나서 일출 보는 걸 좋아해요.",
+          "pron": "아이 라이크 투 웨이크 업 얼리 앤 워치 더 선라이즈.",
+          "keywords": ["wake up early 일찍 일어나다", "sunrise 일출"]
+        }
+      ]
+    }
+  ]
+}
