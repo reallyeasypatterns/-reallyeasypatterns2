@@ -1,0 +1,213 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>어떤 일을 할 시간이라는 것을 표현할 때 사용</color>하는 \n<color>It's time to</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "It's time to ~",
+      "pattern_kr": "~할 시간이에요",
+      "pattern_highlight": "time to",
+      "sentences": [
+        {
+          "en": "It's time to go.",
+          "kr": "이제 갈 시간이에요.",
+          "pron": "잇츠 타임 투 고우",
+          "keywords": ["go 가다"]
+        },
+        {
+          "en": "It's time to eat.",
+          "kr": "먹을 시간이에요.",
+          "pron": "잇츠 타임 투 잇",
+          "keywords": ["eat 먹다"]
+        },
+        {
+          "en": "It's time to sleep.",
+          "kr": "잘 시간이에요.",
+          "pron": "잇츠 타임 투 슬립",
+          "keywords": ["sleep 자다"]
+        },
+        {
+          "en": "It's time to start.",
+          "kr": "이제 시작할 때예요.",
+          "pron": "잇츠 타임 투 스타트",
+          "keywords": ["start 시작하다"]
+        },
+        {
+          "en": "It's time to wake up.",
+          "kr": "일어날 시간이에요.",
+          "pron": "잇츠 타임 투 웨이크 업",
+          "keywords": ["wake up 일어나다"]
+        },
+        {
+          "en": "It's time to go home.",
+          "kr": "집에 갈 시간이에요.",
+          "pron": "잇츠 타임 투 고우 홈",
+          "keywords": ["go home 집에 가다"]
+        },
+        {
+          "en": "It's time to study English.",
+          "kr": "영어를 공부할 시간이에요.",
+          "pron": "잇츠 타임 투 스터디 잉글리시",
+          "keywords": ["study English 영어를 공부하다"]
+        },
+        {
+          "en": "It's time to have lunch.",
+          "kr": "점심을 먹을 시간이에요.",
+          "pron": "잇츠 타임 투 해브 런치",
+          "keywords": ["have lunch 점심을 먹다"]
+        },
+        {
+          "en": "It's time to say goodbye.",
+          "kr": "이제는 작별 인사를 할 시간이에요.",
+          "pron": "잇츠 타임 투 세이 굿바이",
+          "keywords": ["say goodbye 작별 인사를 하다"]
+        },
+        {
+          "en": "It's time to clean the room.",
+          "kr": "방을 청소할 시간이에요.",
+          "pron": "잇츠 타임 투 클린 더 룸",
+          "keywords": ["clean the room 청소하다"]
+        },
+        {
+          "en": "It's time to take a break.",
+          "kr": "잠깐 쉴 시간이에요.",
+          "pron": "잇츠 타임 투 테이크 어 브레이크",
+          "keywords": ["take a break 휴식하다"]
+        },
+        {
+          "en": "It's time to get ready.",
+          "kr": "준비할 시간이에요.",
+          "pron": "잇츠 타임 투 겟 레디",
+          "keywords": ["get ready 준비하다"]
+        },
+        {
+          "en": "It's time to go to school.",
+          "kr": "학교에 갈 시간이에요.",
+          "pron": "잇츠 타임 투 고우 투 스쿨",
+          "keywords": ["go to school 학교에 가다"]
+        },
+        {
+          "en": "It's time to brush your teeth.",
+          "kr": "이를 닦을 시간이에요.",
+          "pron": "잇츠 타임 투 브러시 유어 티스",
+          "keywords": ["brush your teeth 이를 닦다"]
+        },
+        {
+          "en": "It's time to make a decision.",
+          "kr": "이제는 결정을 내릴 시간이에요.",
+          "pron": "잇츠 타임 투 메이크 어 디시전",
+          "keywords": ["make a decision 결정을 내리다"]
+        },
+        {
+          "en": "It's time to leave for work.",
+          "kr": "출근할 시간이에요.",
+          "pron": "잇츠 타임 투 리브 포 워크",
+          "keywords": ["leave for work 출근하다"]
+        },
+        {
+          "en": "It's time to turn off the TV.",
+          "kr": "TV를 끌 시간이에요.",
+          "pron": "잇츠 타임 투 턴 오프 더 티비",
+          "keywords": ["turn off the TV 끄다"]
+        },
+        {
+          "en": "It's time to take your medicine.",
+          "kr": "약 먹을 시간이에요.",
+          "pron": "잇츠 타임 투 테이크 유어 메디슨",
+          "keywords": ["take your medicine 약을 먹다"]
+        },
+        {
+          "en": "It's time to start a new life.",
+          "kr": "이제는 새로운 삶을 시작할 때예요.",
+          "pron": "잇츠 타임 투 스타트 어 뉴 라이프",
+          "keywords": ["new life 새로운 삶"]
+        },
+        {
+          "en": "It's time to take care of yourself.",
+          "kr": "이제는 자신을 돌볼 때예요.",
+          "pron": "잇츠 타임 투 테이크 케어 어브 유어셀프",
+          "keywords": ["take care of 돌보다", "yourself 자신"]
+        },
+        {
+          "en": "It's time to think about the future.",
+          "kr": "이제는 미래를 생각할 때예요.",
+          "pron": "잇츠 타임 투 씽크 어바웃 더 퓨처",
+          "keywords": ["think about 생각하다", "future 미래"]
+        },
+        {
+          "en": "It's time to finish our homework.",
+          "kr": "숙제를 끝낼 시간이에요.",
+          "pron": "잇츠 타임 투 피니시 아워 홈워크",
+          "keywords": ["finish 끝내다", "homework 숙제"]
+        },
+        {
+          "en": "It's time to take a walk.",
+          "kr": "산책할 시간이에요.",
+          "pron": "잇츠 타임 투 테이크 어 워크",
+          "keywords": ["take a walk 산책하다"]
+        },
+        {
+          "en": "It's time to move on and try again.",
+          "kr": "이제는 털어 내고 다시 시작할 때예요.",
+          "pron": "잇츠 타임 투 무브 온 앤 트라이 어겐",
+          "keywords": ["move on 앞으로 나아가다", "try again 다시 시도하다"]
+        },
+        {
+          "en": "It's time to turn off your phone.",
+          "kr": "휴대폰을 끌 시간이에요.",
+          "pron": "잇츠 타임 투 턴 오프 유어 폰",
+          "keywords": ["turn off 끄다", "phone 휴대폰"]
+        },
+        {
+          "en": "It's time to tell the truth.",
+          "kr": "이제 진실을 말할 시간이에요.",
+          "pron": "잇츠 타임 투 텔 더 트루스",
+          "keywords": ["tell the truth 진실을 말하다"]
+        },
+        {
+          "en": "It's time to focus on what really matters.",
+          "kr": "이제 정말 중요한 일에 집중할 때예요.",
+          "pron": "잇츠 타임 투 포커스 온 왓 리얼리 매터스",
+          "keywords": ["focus on 집중하다", "really matters 정말 중요한 것"]
+        },
+        {
+          "en": "It's time to set some goals for next year.",
+          "kr": "이제 내년 목표를 세울 시간이에요.",
+          "pron": "잇츠 타임 투 셋 썸 골즈 포 넥스트 이어",
+          "keywords": ["set goals 목표를 세우다", "next year 내년"]
+        },
+        {
+          "en": "It's time to learn from our mistakes.",
+          "kr": "이제 우리의 실수에서 배울 때입니다.",
+          "pron": "잇츠 타임 투 런 프럼 아워 미스테이크스",
+          "keywords": ["learn from 배우다", "mistakes 실수"]
+        },
+        {
+          "en": "It's time to believe in yourself and take action.",
+          "kr": "이제 자신을 믿고 행동으로 옮길 때입니다.",
+          "pron": "잇츠 타임 투 빌리브 인 유어셀프 앤 테이크 액션",
+          "keywords": ["believe in yourself 자신을 믿다", "take action 행동으로 옮기다"]
+        }
+      ]
+    }
+  ]
+}
