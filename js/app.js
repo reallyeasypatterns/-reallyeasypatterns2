@@ -113,19 +113,18 @@ function renderPatterns() {
 
   const filtered = patterns.filter(pattern => {
 
-    const searchText =
-      `${pattern.title} ${pattern.meaning}`
-      .toLowerCase();
+    const searchText = `
+      ${pattern.title}
+      ${pattern.meaning}
+      ${pattern.lesson}
+    `.toLowerCase();
 
     return searchText.includes(keyword);
 
   });
 
 
-  list.innerHTML = filtered.map((pattern, index) => {
-
-    const levelClass =
-      pattern.level === "기초" ? "basic" : "beginner";
+  list.innerHTML = filtered.map(pattern => {
 
     const highlightedTitle = escapeHtml(pattern.title)
       .replace("~", "<em>~</em>");
