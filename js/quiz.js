@@ -1,3 +1,4 @@
+
 /* =========================================================
    1. 기본 설정 및 상태
 ========================================================= */
@@ -210,15 +211,18 @@ function normalizeKeyword(keyword) {
 
     // 문자열 형식
     // 예: "learn 배우다"
+    // 예: "take a break 잠깐 쉬다"
     if (typeof keyword === "string") {
 
-        const parts = keyword.trim().split(/\s+/);
+        const match = keyword.trim().match(
+            /^(.+?)\s+([가-힣].*)$/
+        );
 
-        if (parts.length < 2) return null;
+        if (!match) return null;
 
         return {
-            en: parts[0],
-            kr: parts.slice(1).join(" ")
+            en: match[1].trim(),
+            kr: match[2].trim()
         };
 
     }
@@ -244,7 +248,8 @@ function getWrongChoices(pool, correctAnswer, count = 3) {
         if (!value) return;
 
         const alreadyExists = uniqueItems.some(
-            existing => normalizeText(existing) === normalizeText(value)
+            existing =>
+                normalizeText(existing) === normalizeText(value)
         );
 
         if (
@@ -285,7 +290,7 @@ function makeBlankSentence(sentence, word) {
     );
 
     const regex = new RegExp(
-        escapedWord,
+        `\\b${escapedWord}\\b`,
         "i"
     );
 
@@ -294,10 +299,7 @@ function makeBlankSentence(sentence, word) {
 }
 
 
-// ---------------------------------------------------------
-// 선택한 오답에 대응하는 뜻 찾기
-// ---------------------------------------------------------
-
+// 선택지에 대응하는 뜻 또는 문장 찾기
 function findTranslation(pool, selectedValue, sourceKey, targetKey) {
 
     const selected = normalizeText(selectedValue);
@@ -313,25 +315,127 @@ function findTranslation(pool, selectedValue, sourceKey, targetKey) {
 }
 
 
-// 오답 해설 내용 만들기
-function createWrongAnswerExplanation(question, selectedOption) {
+// 보기 전체의 관련 내용 저장
+function createOptionMeanings(
+    options,
+    pool,
+    sourceKey,
+    targetKey
+) {
 
-    const selectedMeaning =
-        question.wrongAnswerMeanings?.[selectedOption];
+    const meanings = {};
+
+    options.forEach(option => {
+
+        meanings[option] = findTranslation(
+            pool,
+            option,
+            sourceKey,
+            targetKey
+        );
+
+    });
+
+    return meanings;
+
+}
+
+
+/* =========================================================
+   5. 문제 해설 생성
+========================================================= */
+
+function createQuestionExplanation(
+    question,
+    selectedOption = null,
+    isCorrect = false
+) {
 
     let explanation = "";
 
-    explanation += `내가 선택한 답: ${selectedOption}`;
 
-    if (selectedMeaning) {
+    // -----------------------------------------------------
+    // 오답을 선택한 경우
+    // -----------------------------------------------------
 
-        explanation += `\n뜻: ${selectedMeaning}`;
+    if (!isCorrect && selectedOption !== null) {
+
+        explanation += `내가 선택한 답: ${selectedOption}`;
+
+        const selectedMeaning =
+            question.optionMeanings?.[selectedOption];
+
+        if (selectedMeaning) {
+
+            explanation += `\n관련 내용: ${selectedMeaning}`;
+
+        }
+
+        explanation += "\n\n";
 
     }
 
-    explanation += `\n\n정답: ${question.answer}`;
 
-    explanation += `\n${question.explanation}`;
+    // -----------------------------------------------------
+    // 빈칸 문제 해설
+    // -----------------------------------------------------
+
+    if (question.kind === "blank") {
+
+        explanation += "완성된 영어 문장\n";
+        explanation += question.completedSentence;
+
+        explanation += "\n\n문장 뜻\n";
+        explanation += question.sentenceMeaning;
+
+        explanation += "\n\n빈칸 단어\n";
+        explanation += `${question.answer} = ${question.keywordMeaning}`;
+
+        explanation += "\n\n";
+
+    }
+
+
+    // -----------------------------------------------------
+    // 보기 전체 해설
+    // -----------------------------------------------------
+
+    explanation += "보기 전체 해설\n";
+
+    question.options.forEach((option, index) => {
+
+        const meaning =
+            question.optionMeanings?.[option] || "";
+
+        const isAnswer = option === question.answer;
+
+        explanation += `\n${index + 1}. ${option}`;
+
+        if (isAnswer) {
+            explanation += " (정답)";
+        }
+
+        if (meaning) {
+            explanation += `\n   ${question.optionMeaningLabel || "관련 내용"}: ${meaning}`;
+        }
+
+        explanation += "\n";
+
+    });
+
+
+    // -----------------------------------------------------
+    // 최종 정답
+    // -----------------------------------------------------
+
+    explanation += `\n정답: ${question.answer}`;
+
+    if (
+        question.kind !== "blank" &&
+        question.explanation
+    ) {
+        explanation += `\n${question.explanation}`;
+    }
 
     return explanation;
 
@@ -339,7 +443,7 @@ function createWrongAnswerExplanation(question, selectedOption) {
 
 
 /* =========================================================
-   5. 기본 문장 퀴즈 문제 생성
+   6. 기본 문장 퀴즈 문제 생성
 ========================================================= */
 
 function createQuestions(pattern) {
@@ -398,19 +502,18 @@ function createQuestions(pattern) {
 
         type1Sentences.push(sentence);
 
-        // 선택한 한국어 오답에 대응하는 영어 문장 저장
-        const wrongAnswerMeanings = {};
+        const options = makeOptions(
+            sentence.kr,
+            wrongAnswers
+        );
 
-        wrongAnswers.forEach(wrong => {
-
-            wrongAnswerMeanings[wrong] = findTranslation(
-                sentences,
-                wrong,
-                "kr",
-                "en"
-            );
-
-        });
+        // 모든 한국어 보기의 영어 문장 저장
+        const optionMeanings = createOptionMeanings(
+            options,
+            sentences,
+            "kr",
+            "en"
+        );
 
         questions.push({
 
@@ -422,14 +525,13 @@ function createQuestions(pattern) {
 
             guide: "이 문장의 뜻으로 알맞은 것을 골라보세요.",
 
-            options: makeOptions(
-                sentence.kr,
-                wrongAnswers
-            ),
+            options,
 
             answer: sentence.kr,
 
-            wrongAnswerMeanings,
+            optionMeanings,
+
+            optionMeaningLabel: "영어 문장",
 
             explanation:
                 `"${sentence.en}"의 뜻은 "${sentence.kr}"입니다.`
@@ -473,19 +575,18 @@ function createQuestions(pattern) {
 
         if (wrongAnswers.length < 3) continue;
 
-        // 선택한 영어 오답에 대응하는 한국어 뜻 저장
-        const wrongAnswerMeanings = {};
+        const options = makeOptions(
+            sentence.en,
+            wrongAnswers
+        );
 
-        wrongAnswers.forEach(wrong => {
-
-            wrongAnswerMeanings[wrong] = findTranslation(
-                sentences,
-                wrong,
-                "en",
-                "kr"
-            );
-
-        });
+        // 모든 영어 보기의 한국어 뜻 저장
+        const optionMeanings = createOptionMeanings(
+            options,
+            sentences,
+            "en",
+            "kr"
+        );
 
         questions.push({
 
@@ -497,14 +598,13 @@ function createQuestions(pattern) {
 
             guide: "이 뜻에 맞는 영어 문장을 골라보세요.",
 
-            options: makeOptions(
-                sentence.en,
-                wrongAnswers
-            ),
+            options,
 
             answer: sentence.en,
 
-            wrongAnswerMeanings,
+            optionMeanings,
+
+            optionMeaningLabel: "뜻",
 
             explanation:
                 `"${sentence.kr}"는 "${sentence.en}"라고 표현합니다.`
@@ -541,11 +641,13 @@ function createQuestions(pattern) {
             return keywords
                 .filter(keyword => {
 
+                    const escapedWord = keyword.en.replace(
+                        /[.*+?^${}()|[\]\\]/g,
+                        "\\$&"
+                    );
+
                     const regex = new RegExp(
-                        `\\b${keyword.en.replace(
-                            /[.*+?^${}()|[\]\\]/g,
-                            "\\$&"
-                        )}\\b`,
+                        `\\b${escapedWord}\\b`,
                         "i"
                     );
 
@@ -576,52 +678,54 @@ function createQuestions(pattern) {
 
         if (wrongAnswers.length < 3) continue;
 
-        const regex = new RegExp(
-            `\\b${keyword.en.replace(
-                /[.*+?^${}()|[\]\\]/g,
-                "\\$&"
-            )}\\b`,
-            "i"
+        const options = makeOptions(
+            keyword.en,
+            wrongAnswers
         );
 
-        const blankSentence = sentence.en.replace(
-            regex,
-            "_____"
+        // 빈칸이 포함된 영어 문장
+        const blankSentence = makeBlankSentence(
+            sentence.en,
+            keyword.en
         );
 
-        // 선택한 영어 단어에 대응하는 한국어 뜻 저장
-        const wrongAnswerMeanings = {};
-
-        wrongAnswers.forEach(wrong => {
-
-            const matchedKeyword = normalizedKeywords.find(
-                item =>
-                    normalizeText(item.en) === normalizeText(wrong)
-            );
-
-            wrongAnswerMeanings[wrong] =
-                matchedKeyword ? matchedKeyword.kr : "";
-
-        });
+        // 모든 보기의 한국어 뜻 저장
+        const optionMeanings = createOptionMeanings(
+            options,
+            normalizedKeywords,
+            "en",
+            "kr"
+        );
 
         questions.push({
 
-            kind: "choice",
+            kind: "blank",
 
             type: "빈칸에 들어갈 단어",
 
             question: blankSentence,
 
-            guide: "빈칸에 들어갈 알맞은 단어를 골라보세요.",
+            // 문제 화면에 표시할 한국어 뜻
+            guide:
+                `문장 뜻: ${sentence.kr}\n\n` +
+                "빈칸에 들어갈 알맞은 단어를 골라보세요.",
 
-            options: makeOptions(
-                keyword.en,
-                wrongAnswers
-            ),
+            options,
 
             answer: keyword.en,
 
-            wrongAnswerMeanings,
+            optionMeanings,
+
+            optionMeaningLabel: "뜻",
+
+            // 정답을 선택한 후 보여줄 완성 문장
+            completedSentence: sentence.en,
+
+            // 완성 문장의 한국어 뜻
+            sentenceMeaning: sentence.kr,
+
+            // 빈칸 단어의 뜻
+            keywordMeaning: keyword.kr,
 
             explanation:
                 `"${keyword.en}"은(는) "${keyword.kr}"라는 뜻입니다.`
@@ -634,6 +738,7 @@ function createQuestions(pattern) {
 
     }
 
+
     console.log("전체 문장 수:", sentences.length);
     console.log("키워드 풀:", keywordPool);
     console.log("키워드 풀 개수:", keywordPool.length);
@@ -642,6 +747,7 @@ function createQuestions(pattern) {
 
 
     if (!blankCreated) {
+
         alert(
             "문장 수: " + sentences.length +
             "\n키워드 수: " + keywordPool.length +
@@ -651,7 +757,9 @@ function createQuestions(pattern) {
         throw new Error(
             "빈칸 문제를 만들 수 없습니다. JSON의 keywords를 확인해 주세요."
         );
+
     }
+
 
     if (questions.length !== TOTAL_QUESTIONS) {
         throw new Error(
@@ -665,7 +773,7 @@ function createQuestions(pattern) {
 
 
 /* =========================================================
-   6. 단어 데이터 만들기
+   7. 단어 데이터 만들기
 ========================================================= */
 
 // 키워드 데이터 수집 및 중복 제거
@@ -700,7 +808,7 @@ function createWordPool(pattern) {
 
 
 /* =========================================================
-   7. 단어 퀴즈 문제 생성
+   8. 단어 퀴즈 문제 생성
 ========================================================= */
 
 function createWordQuestions(pattern) {
@@ -738,19 +846,18 @@ function createWordQuestions(pattern) {
             );
         }
 
-        // 선택한 영어 오답에 대응하는 한국어 뜻 저장
-        const wrongAnswerMeanings = {};
+        const options = makeOptions(
+            word.en,
+            wrongAnswers
+        );
 
-        wrongAnswers.forEach(wrong => {
-
-            wrongAnswerMeanings[wrong] = findTranslation(
-                wordPool,
-                wrong,
-                "en",
-                "kr"
-            );
-
-        });
+        // 모든 영어 보기의 한국어 뜻 저장
+        const optionMeanings = createOptionMeanings(
+            options,
+            wordPool,
+            "en",
+            "kr"
+        );
 
         questions.push({
 
@@ -762,14 +869,13 @@ function createWordQuestions(pattern) {
 
             guide: "이 뜻에 맞는 영어 단어를 골라보세요.",
 
-            options: makeOptions(
-                word.en,
-                wrongAnswers
-            ),
+            options,
 
             answer: word.en,
 
-            wrongAnswerMeanings,
+            optionMeanings,
+
+            optionMeaningLabel: "뜻",
 
             explanation:
                 `"${word.kr}"는 영어로 "${word.en}"입니다.`
@@ -796,19 +902,18 @@ function createWordQuestions(pattern) {
             );
         }
 
-        // 선택한 한국어 오답에 대응하는 영어 단어 저장
-        const wrongAnswerMeanings = {};
+        const options = makeOptions(
+            word.kr,
+            wrongAnswers
+        );
 
-        wrongAnswers.forEach(wrong => {
-
-            wrongAnswerMeanings[wrong] = findTranslation(
-                wordPool,
-                wrong,
-                "kr",
-                "en"
-            );
-
-        });
+        // 모든 한국어 보기의 영어 단어 저장
+        const optionMeanings = createOptionMeanings(
+            options,
+            wordPool,
+            "kr",
+            "en"
+        );
 
         questions.push({
 
@@ -820,14 +925,13 @@ function createWordQuestions(pattern) {
 
             guide: "이 영어 단어의 뜻으로 알맞은 것을 골라보세요.",
 
-            options: makeOptions(
-                word.kr,
-                wrongAnswers
-            ),
+            options,
 
             answer: word.kr,
 
-            wrongAnswerMeanings,
+            optionMeanings,
+
+            optionMeaningLabel: "영어 단어",
 
             explanation:
                 `"${word.en}"은(는) "${word.kr}"라는 뜻입니다.`
@@ -875,7 +979,7 @@ function createWordQuestions(pattern) {
 
 
 /* =========================================================
-   8. 퀴즈 시작
+   9. 퀴즈 시작
 ========================================================= */
 
 function startQuiz(mode = "pattern") {
@@ -937,7 +1041,7 @@ function startQuiz(mode = "pattern") {
 
 
 /* =========================================================
-   9. 문제 화면 표시
+   10. 문제 화면 표시
 ========================================================= */
 
 function showQuestion() {
@@ -962,6 +1066,9 @@ function showQuestion() {
     questionText.textContent = question.question;
 
     questionGuide.textContent = question.guide;
+
+    // 문장 뜻과 안내 문구의 줄바꿈 표시
+    questionGuide.style.whiteSpace = "pre-line";
 
 
     // 피드백 초기화
@@ -1060,7 +1167,7 @@ function showQuestion() {
 
 
 /* =========================================================
-   10. 정답 확인
+   11. 정답 확인
 ========================================================= */
 
 function checkAnswer(button, selectedOption) {
@@ -1149,8 +1256,23 @@ function checkAnswer(button, selectedOption) {
 
         feedbackTitle.textContent = "정답입니다!";
 
-        feedbackDescription.textContent =
-            question.explanation;
+        if (question.kind === "spelling") {
+
+            feedbackDescription.textContent =
+                `정답: ${question.answer}\n\n` +
+                question.explanation;
+
+        } else {
+
+            // 정답이어도 보기 전체 해설 표시
+            feedbackDescription.textContent =
+                createQuestionExplanation(
+                    question,
+                    null,
+                    true
+                );
+
+        }
 
     } else {
 
@@ -1171,11 +1293,12 @@ function checkAnswer(button, selectedOption) {
 
         } else {
 
-            // 선택한 오답의 뜻과 정답을 함께 표시
+            // 내가 선택한 답 + 보기 전체 해설 표시
             feedbackDescription.textContent =
-                createWrongAnswerExplanation(
+                createQuestionExplanation(
                     question,
-                    selectedOption
+                    selectedOption,
+                    false
                 );
 
         }
@@ -1188,7 +1311,7 @@ function checkAnswer(button, selectedOption) {
 
 
 /* =========================================================
-   11. 스펠링 정답 확인 버튼
+   12. 스펠링 정답 확인 버튼
 ========================================================= */
 
 function checkSpellingAnswer() {
@@ -1213,7 +1336,7 @@ function checkSpellingAnswer() {
 
 
 /* =========================================================
-   12. 다음 문제
+   13. 다음 문제
 ========================================================= */
 
 function goToNextQuestion() {
@@ -1236,7 +1359,7 @@ function goToNextQuestion() {
 
 
 /* =========================================================
-   13. 결과 화면
+   14. 결과 화면
 ========================================================= */
 
 function showResult() {
@@ -1271,7 +1394,7 @@ function showResult() {
 
 
 /* =========================================================
-   14. 버튼 이벤트
+   15. 버튼 이벤트
 ========================================================= */
 
 // 기본 퀴즈 다음 문제
@@ -1324,7 +1447,7 @@ spellingInput.addEventListener("keydown", event => {
 
 
 /* =========================================================
-   15. 최초 실행
+   16. 최초 실행
 ========================================================= */
 
 async function initializeQuiz() {

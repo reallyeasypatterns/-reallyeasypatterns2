@@ -574,3 +574,8 @@ button {
     }
 
 }
+
+#feedback-description,
+#question-guide {
+    white-space: pre-line;
+}

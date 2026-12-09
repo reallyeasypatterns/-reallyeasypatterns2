@@ -1,0 +1,213 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>자신의 생각이나 의견을 \n부정적으로 표현할 때 사용</color>하는 \n<color>I don't think</color> 패턴을 배워 보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요.",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I don't think ~",
+      "pattern_kr": "~라고 생각하지 않아요",
+      "pattern_highlight": "I don't think",
+      "sentences": [
+        {
+          "en": "I don't think so.",
+          "kr": "그렇게 생각하지 않아요.",
+          "pron": "아이 돈트 씽크 쏘우",
+          "keywords": ["think so 그렇게 생각하다"]
+        },
+        {
+          "en": "I don't think it's good.",
+          "kr": "그건 별로 좋지 않은 것 같아요.",
+          "pron": "아이 돈트 씽크 잇츠 굿",
+          "keywords": ["good 좋은"]
+        },
+        {
+          "en": "I don't think it's hard.",
+          "kr": "그렇게 어렵지 않은 것 같아요.",
+          "pron": "아이 돈트 씽크 잇츠 하드",
+          "keywords": ["hard 어려운"]
+        },
+        {
+          "en": "I don't think he is here.",
+          "kr": "그는 여기 없는 것 같아요.",
+          "pron": "아이 돈트 씽크 히 이즈 히어",
+          "keywords": ["here 여기에"]
+        },
+        {
+          "en": "I don't think she is angry.",
+          "kr": "그녀는 화나지 않은 것 같아요.",
+          "pron": "아이 돈트 씽크 쉬 이즈 앵그리",
+          "keywords": ["angry 화난"]
+        },
+        {
+          "en": "I don't think it's a good idea.",
+          "kr": "그건 좋은 생각이 아닌 것 같아요.",
+          "pron": "아이 돈트 씽크 잇츠 어 굿 아이디어",
+          "keywords": ["good idea 좋은 생각"]
+        },
+        {
+          "en": "I don't think I can go today.",
+          "kr": "오늘은 못 갈 것 같아요.",
+          "pron": "아이 돈트 씽크 아이 캔 고우 투데이",
+          "keywords": ["go 가다", "today 오늘"]
+        },
+        {
+          "en": "I don't think you're wrong.",
+          "kr": "당신이 틀렸다고 생각하지 않아요.",
+          "pron": "아이 돈트 씽크 유어 롱",
+          "keywords": ["wrong 틀린"]
+        },
+        {
+          "en": "I don't think it will rain tomorrow.",
+          "kr": "내일은 비가 안 올 것 같아요.",
+          "pron": "아이 돈트 씽크 잇 윌 레인 투마로우",
+          "keywords": ["rain 비가 오다", "tomorrow 내일"]
+        },
+        {
+          "en": "I don't think this is difficult.",
+          "kr": "이건 어렵지 않은 것 같아요.",
+          "pron": "아이 돈트 씽크 디스 이즈 디피컬트",
+          "keywords": ["difficult 어려운"]
+        },
+        {
+          "en": "I don't think he knows the answer.",
+          "kr": "그는 답을 모르는 것 같아요.",
+          "pron": "아이 돈트 씽크 히 노우즈 디 앤서",
+          "keywords": ["know 알다", "answer 답"]
+        },
+        {
+          "en": "I don't think we need more time.",
+          "kr": "우리에게 시간이 더 필요하진 않을 것 같아요.",
+          "pron": "아이 돈트 씽크 위 니드 모어 타임",
+          "keywords": ["need 필요하다", "more time 더 많은 시간"]
+        },
+        {
+          "en": "I don't think the store is open now.",
+          "kr": "지금은 가게가 문을 열지 않은 것 같아요.",
+          "pron": "아이 돈트 씽크 더 스토어 이즈 오픈 나우",
+          "keywords": ["store 가게", "open 문을 연"]
+        },
+        {
+          "en": "I don't think I have enough money.",
+          "kr": "돈이 충분하지 않은 것 같아요.",
+          "pron": "아이 돈트 씽크 아이 해브 이너프 머니",
+          "keywords": ["enough 충분한", "money 돈"]
+        },
+        {
+          "en": "I don't think she likes spicy food.",
+          "kr": "그녀는 매운 음식을 좋아하지 않는 것 같아요.",
+          "pron": "아이 돈트 씽크 쉬 라이크스 스파이시 푸드",
+          "keywords": ["like 좋아하다", "spicy food 매운 음식"]
+        },
+        {
+          "en": "I don't think they are at home.",
+          "kr": "그들은 집에 없는 것 같아요.",
+          "pron": "아이 돈트 씽크 데이 아 앳 홈",
+          "keywords": ["at home 집에"]
+        },
+        {
+          "en": "I don't think this bag is mine.",
+          "kr": "이 가방은 제 것이 아닌 것 같아요.",
+          "pron": "아이 돈트 씽크 디스 백 이즈 마인",
+          "keywords": ["bag 가방", "mine 내 것"]
+        },
+        {
+          "en": "I don't think the movie starts at six.",
+          "kr": "영화가 6시에 시작하는 것 같지 않아요.",
+          "pron": "아이 돈트 씽크 더 무비 스타츠 앳 식스",
+          "keywords": ["movie 영화", "start 시작하다"]
+        },
+        {
+          "en": "I don't think I can finish this by tonight.",
+          "kr": "오늘 밤까지 이걸 끝내기는 어려울 것 같아요.",
+          "pron": "아이 돈트 씽크 아이 캔 피니시 디스 바이 투나잇",
+          "keywords": ["finish 끝내다", "by tonight 오늘 밤까지"]
+        },
+        {
+          "en": "I don't think you should worry about it.",
+          "kr": "당신은 그것에 대해 걱정할 필요 없어요.",
+          "pron": "아이 돈트 씽크 유 슈드 워리 어바웃 잇",
+          "keywords": ["should ~해야 한다", "worry about ~에 대해 걱정하다"]
+        },
+        {
+          "en": "I don't think he will come to the party.",
+          "kr": "그는 파티에 오지 않을 것 같아요.",
+          "pron": "아이 돈트 씽크 히 윌 컴 투 더 파티",
+          "keywords": ["come to ~에 오다", "party 파티"]
+        },
+        {
+          "en": "I don't think this is the right way.",
+          "kr": "이 길이 맞는 것 같지 않아요.",
+          "pron": "아이 돈트 씽크 디스 이즈 더 라이트 웨이",
+          "keywords": ["right way 맞는 길"]
+        },
+        {
+          "en": "I don't think my phone is working properly.",
+          "kr": "제 휴대폰이 제대로 작동하지 않는 것 같아요.",
+          "pron": "아이 돈트 씽크 마이 폰 이즈 워킹 프로퍼리",
+          "keywords": ["work 작동하다", "properly 제대로"]
+        },
+        {
+          "en": "I don't think we have to leave right now.",
+          "kr": "우리가 지금 당장 떠날 필요는 없을 것 같아요.",
+          "pron": "아이 돈트 씽크 위 해브 투 리브 라이트 나우",
+          "keywords": ["have to ~해야 하다", "leave 떠나다", "right now 지금 당장"]
+        },
+        {
+          "en": "I don't think she understood what I said.",
+          "kr": "그녀가 제 말을 이해하지 못한 것 같아요.",
+          "pron": "아이 돈트 씽크 쉬 언더스투드 왓 아이 세드",
+          "keywords": ["understand 이해하다", "what I said 내가 한 말"]
+        },
+        {
+          "en": "I don't think it's a good time to talk about it.",
+          "kr": "그 얘기를 하기엔 좋은 때가 아닌 것 같아요.",
+          "pron": "아이 돈트 씽크 잇츠 어 굿 타임 투 토크 어바웃 잇",
+          "keywords": ["good time 좋은 때", "talk about ~에 대해 이야기하다"]
+        },
+        {
+          "en": "I don't think the meeting will end before noon.",
+          "kr": "회의가 정오 전에는 끝나지 않을 것 같아요.",
+          "pron": "아이 돈트 씽크 더 미팅 윌 엔드 비포어 눈",
+          "keywords": ["meeting 회의", "end 끝나다", "before noon 정오 전에"]
+        },
+        {
+          "en": "I don't think I've ever seen anything like this.",
+          "kr": "이런 건 한 번도 본 적이 없는 것 같아요.",
+          "pron": "아이 돈트 씽크 아이브 에버 씬 애니씽 라이크 디스",
+          "keywords": ["ever 한 번이라도", "see 보다", "anything like ~같은 것"]
+        },
+        {
+          "en": "I don't think you need to apologize for that.",
+          "kr": "당신이 그 일로 사과할 필요는 없다고 생각해요.",
+          "pron": "아이 돈트 씽크 유 니드 투 어폴러자이즈 포 댓",
+          "keywords": ["need to ~할 필요가 있다", "apologize for ~에 대해 사과하다"]
+        },
+        {
+          "en": "I don't think this plan will work as well as we expected.",
+          "kr": "이 계획이 우리가 기대한 만큼 잘 될 것 같지는 않아요.",
+          "pron": "아이 돈트 씽크 디스 플랜 윌 워크 애즈 웰 애즈 위 익스펙티드",
+          "keywords": ["plan 계획", "work 효과가 있다", "as well as ~만큼 잘", "expect 기대하다"]
+        }
+      ]
+    }
+  ]
+}
