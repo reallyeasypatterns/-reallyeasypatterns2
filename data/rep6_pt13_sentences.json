@@ -1,0 +1,293 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>실수나 잘못에 대함 사과를 할 때 사용</color>하는 \n<color>I'm sorry for</color> 패턴을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I'm sorry for ~",
+      "pattern_kr": "~해서 미안해요",
+      "pattern_highlight": "I'm sorry for",
+      "sentences": [
+        {
+          "en": "I'm sorry for being late.",
+          "kr": "늦어서 미안해요.",
+          "pron": "아임 쏘리 포 비잉 레이트",
+          "keywords": [
+            "be late 늦다"
+          ]
+        },
+        {
+          "en": "I'm sorry for the mistake.",
+          "kr": "실수해서 죄송해요.",
+          "pron": "아임 쏘리 포 더 미스테이크",
+          "keywords": [
+            "mistake 실수"
+          ]
+        },
+        {
+          "en": "I'm sorry for the trouble.",
+          "kr": "번거롭게 해서 죄송해요.",
+          "pron": "아임 쏘리 포 더 트러블",
+          "keywords": [
+            "trouble 문제"
+          ]
+        },
+        {
+          "en": "I'm sorry for the noise.",
+          "kr": "시끄럽게 해서 죄송해요.",
+          "pron": "아임 쏘리 포 더 노이즈",
+          "keywords": [
+            "noise 소음"
+          ]
+        },
+        {
+          "en": "I'm sorry for the mess.",
+          "kr": "어지럽혀서 미안해요.",
+          "pron": "아임 쏘리 포 더 메스",
+          "keywords": [
+            "mess 엉망"
+          ]
+        },
+        {
+          "en": "I'm sorry for talking back.",
+          "kr": "말대꾸해서 죄송해요.",
+          "pron": "아임 쏘리 포 토킹 백",
+          "keywords": [
+            "talk back 말대꾸하다"
+          ]
+        },
+        {
+          "en": "I'm sorry for the confusion.",
+          "kr": "혼란을 드려서 죄송해요.",
+          "pron": "아임 쏘리 포 더 컨퓨전",
+          "keywords": [
+            "confusion 혼란"
+          ]
+        },
+        {
+          "en": "I'm sorry for the long wait.",
+          "kr": "오래 기다리게 해서 미안해요.",
+          "pron": "아임 쏘리 포 더 롱 웨이트",
+          "keywords": [
+            "long wait 오랜 기다림"
+          ]
+        },
+        {
+          "en": "I'm sorry for calling so late.",
+          "kr": "너무 늦게 전화해서 죄송해요.",
+          "pron": "아임 쏘리 포 콜링 소 레이트",
+          "keywords": [
+            "call 전화하다",
+            "late 늦은"
+          ]
+        },
+        {
+          "en": "I'm sorry for forgetting your birthday.",
+          "kr": "당신의 생일을 잊어버려서 미안해요.",
+          "pron": "아임 쏘리 포 포게팅 유어 벌스데이",
+          "keywords": [
+            "forget 잊다",
+            "birthday 생일"
+          ]
+        },
+        {
+          "en": "I'm sorry for interrupting you.",
+          "kr": "말씀을 끊어서 죄송해요.",
+          "pron": "아임 쏘리 포 인터럽팅 유",
+          "keywords": [
+            "interrupt 말을 끊다"
+          ]
+        },
+        {
+          "en": "I'm sorry for missing your call.",
+          "kr": "전화를 못 받아서 미안해요.",
+          "pron": "아임 쏘리 포 미싱 유어 콜",
+          "keywords": [
+            "miss 전화를 놓치다",
+            "call 전화"
+          ]
+        },
+        {
+          "en": "I'm sorry for replying so late.",
+          "kr": "답장이 늦어서 죄송해요.",
+          "pron": "아임 쏘리 포 리플라잉 소 레이트",
+          "keywords": [
+            "reply 답장하다",
+            "late 늦은"
+          ]
+        },
+        {
+          "en": "I'm sorry for making you worry.",
+          "kr": "걱정시켜서 미안해요.",
+          "pron": "아임 쏘리 포 메이킹 유 워리",
+          "keywords": [
+            "make someone worry 누군가를 걱정시키다"
+          ]
+        },
+        {
+          "en": "I'm sorry for stepping on your foot.",
+          "kr": "발을 밟아서 죄송해요.",
+          "pron": "아임 쏘리 포 스테핑 온 유어 풋",
+          "keywords": [
+            "step on 밟다",
+            "foot 발"
+          ]
+        },
+        {
+          "en": "I'm sorry for getting angry in front of the kids.",
+          "kr": "아이들 앞에서 화내서 미안해요.",
+          "pron": "아임 쏘리 포 게팅 앵그리 인 프런트 오브 더 키즈",
+          "keywords": [
+            "get angry 화내다",
+            "in front of ~앞에서"
+          ]
+        },
+        {
+          "en": "I'm sorry for not understanding your feelings.",
+          "kr": "당신의 마음을 이해하지 못해서 미안해요.",
+          "pron": "아임 쏘리 포 낫 언더스탠딩 유어 필링즈",
+          "keywords": [
+            "understand 이해하다",
+            "feelings 감정"
+          ]
+        },
+        {
+          "en": "I'm sorry for bothering you so much.",
+          "kr": "너무 귀찮게 해서 미안해요.",
+          "pron": "아임 쏘리 포 바더링 유 소 머치",
+          "keywords": [
+            "bother 귀찮게 하다",
+            "so much 너무 많이"
+          ]
+        },
+        {
+          "en": "I'm sorry for what I said yesterday.",
+          "kr": "어제 한 말, 미안해요.",
+          "pron": "아임 쏘리 포 왓 아이 세드 예스터데이",
+          "keywords": [
+            "what I said 내가 한 말",
+            "yesterday 어제"
+          ]
+        },
+        {
+          "en": "I'm sorry for not helping with the housework.",
+          "kr": "집안일을 도와주지 못해서 미안해요.",
+          "pron": "아임 쏘리 포 낫 헬핑 윗 더 하우스워크",
+          "keywords": [
+            "help 돕다",
+            "housework 집안일"
+          ]
+        },
+        {
+          "en": "I'm sorry for taking so long to get ready.",
+          "kr": "준비하는 데 너무 오래 걸려서 미안해요.",
+          "pron": "아임 쏘리 포 테이킹 소 롱 투 겟 레디",
+          "keywords": [
+            "take so long 오래 걸리다",
+            "get ready 준비하다"
+          ]
+        },
+        {
+          "en": "I'm sorry for leaving my socks everywhere.",
+          "kr": "양말을 아무 데나 벗어 둬서 미안해요.",
+          "pron": "아임 쏘리 포 리빙 마이 삭스 에브리웨어",
+          "keywords": [
+            "leave 놓아두다",
+            "socks 양말",
+            "everywhere 어디에나"
+          ]
+        },
+        {
+          "en": "I'm sorry for snoring last night.",
+          "kr": "어젯밤에 코를 골아서 미안해요.",
+          "pron": "아임 쏘리 포 스노링 라스트 나잇",
+          "keywords": [
+            "snore 코를 골다",
+            "last night 어젯밤"
+          ]
+        },
+        {
+          "en": "I'm sorry for not keeping in touch more often.",
+          "kr": "자주 연락드리지 못해서 죄송해요.",
+          "pron": "아임 쏘리 포 낫 키핑 인 터치 모어 오픈",
+          "keywords": [
+            "keep in touch 연락하다",
+            "more often 더 자주"
+          ]
+        },
+        {
+          "en": "I'm sorry for stealing all the blankets.",
+          "kr": "이불을 혼자 다 끌어가서 미안해요.",
+          "pron": "아임 쏘리 포 스틸링 올 더 블랭킷츠",
+          "keywords": [
+            "steal 독차지하다",
+            "blankets 이불"
+          ]
+        },
+        {
+          "en": "I'm sorry for sending the email to the wrong person.",
+          "kr": "이메일을 엉뚱한 사람에게 보내서 죄송해요.",
+          "pron": "아임 쏘리 포 센딩 디 이메일 투 더 롱 퍼슨",
+          "keywords": [
+            "send 보내다",
+            "wrong person 엉뚱한 사람"
+          ]
+        },
+        {
+          "en": "I'm sorry for using your things without asking.",
+          "kr": "허락도 없이 당신 물건을 사용해서 미안해요.",
+          "pron": "아임 쏘리 포 유징 유어 띵즈 위다웃 애스킹",
+          "keywords": [
+            "use 사용하다",
+            "things 물건",
+            "without asking 허락 없이"
+          ]
+        },
+        {
+          "en": "I'm sorry for not believing you.",
+          "kr": "당신 말을 믿어 주지 못해서 미안해요.",
+          "pron": "아임 쏘리 포 낫 빌리빙 유",
+          "keywords": [
+            "believe 믿다"
+          ]
+        },
+        {
+          "en": "I'm sorry for spilling coffee on your keyboard.",
+          "kr": "당신의 키보드에 커피를 쏟아서 미안해요.",
+          "pron": "아임 쏘리 포 스필링 커피 온 유어 키보드",
+          "keywords": [
+            "spill 쏟다"
+          ]
+        },
+        {
+          "en": "I'm sorry for the problem I caused at the meeting.",
+          "kr": "회의에서 문제를 일으켜서 죄송해요.",
+          "pron": "아임 쏘리 포 더 프라블럼 아이 코즈드 앳 더 미팅",
+          "keywords": [
+            "problem 문제",
+            "cause 일으키다"
+          ]
+        }
+      ]
+    }
+  ]
+}
