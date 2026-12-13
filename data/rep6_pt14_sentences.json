@@ -1,0 +1,296 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>감사한 마음을 전할 때 사용</color>하는\n <color>Thank you for 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Thank you for ~",
+      "pattern_kr": "~해 주셔서 감사합니다",
+      "pattern_highlight": "Thank you for",
+      "sentences": [
+        {
+          "en": "Thank you for waiting.",
+          "kr": "기다려 주셔서 감사합니다.",
+          "pron": "땡큐 포 웨이팅",
+          "keywords": [
+            "waiting 기다리다"
+          ]
+        },
+        {
+          "en": "Thank you for helping me.",
+          "kr": "도와주셔서 감사합니다.",
+          "pron": "땡큐 포 헬핑 미",
+          "keywords": [
+            "help 돕다"
+          ]
+        },
+        {
+          "en": "Thank you for inviting me.",
+          "kr": "초대해 주셔서 감사합니다.",
+          "pron": "땡큐 포 인바이팅 미",
+          "keywords": [
+            "invite 초대하다"
+          ]
+        },
+        {
+          "en": "Thank you for coming over.",
+          "kr": "이렇게 와 줘서 고마워요.",
+          "pron": "땡큐 포 커밍 오버",
+          "keywords": [
+            "come over 방문하다"
+          ]
+        },
+        {
+          "en": "Thank you for believing in me.",
+          "kr": "저를 믿어 주셔서 감사합니다.",
+          "pron": "땡큐 포 빌리빙 인 미",
+          "keywords": [
+            "believe in ~을 믿다"
+          ]
+        },
+        {
+          "en": "Thank you for being my friend.",
+          "kr": "당신이 제 친구가 되어 줘서 고마워요.",
+          "pron": "땡큐 포 비잉 마이 프렌드",
+          "keywords": [
+            "be my friend 내 친구가 되어 주다"
+          ]
+        },
+        {
+          "en": "Thank you for taking me seriously.",
+          "kr": "제 말을 진지하게 들어 줘서 고마워요.",
+          "pron": "땡큐 포 테이킹 미 시리어슬리",
+          "keywords": [
+            "take seriously 진지하게 받아들이다"
+          ]
+        },
+        {
+          "en": "Thank you for staying until late.",
+          "kr": "늦게까지 함께해 주셔서 감사합니다.",
+          "pron": "땡큐 포 스테잉 언틸 레이트",
+          "keywords": [
+            "stay 머무르다",
+            "until late 늦게까지"
+          ]
+        },
+        {
+          "en": "Thank you for remembering my name.",
+          "kr": "제 이름을 기억해 주셔서 감사합니다.",
+          "pron": "땡큐 포 리멤버링 마이 네임",
+          "keywords": [
+            "remember 기억하다",
+            "name 이름"
+          ]
+        },
+        {
+          "en": "Thank you for taking the time.",
+          "kr": "시간을 내 주셔서 감사합니다.",
+          "pron": "땡큐 포 테이킹 더 타임",
+          "keywords": [
+            "take the time 시간을 내다"
+          ]
+        },
+        {
+          "en": "Thank you for doing me a favor.",
+          "kr": "부탁을 들어줘서 고마워요.",
+          "pron": "땡큐 포 두잉 미 어 페이버",
+          "keywords": [
+            "do someone a favor 부탁을 들어주다"
+          ]
+        },
+        {
+          "en": "Thank you for being my strength.",
+          "kr": "제 곁에서 힘이 되어 줘서 고마워요.",
+          "pron": "땡큐 포 비잉 마이 스트렝스",
+          "keywords": [
+            "strength 힘"
+          ]
+        },
+        {
+          "en": "Thank you for supporting my dream.",
+          "kr": "내 꿈을 응원해 줘서 고마워요.",
+          "pron": "땡큐 포 서포팅 마이 드림",
+          "keywords": [
+            "support 응원하다",
+            "dream 꿈"
+          ]
+        },
+        {
+          "en": "Thank you for giving up your seat.",
+          "kr": "자리를 양보해 주셔서 감사합니다.",
+          "pron": "땡큐 포 기빙 업 유어 시트",
+          "keywords": [
+            "give up 양보하다",
+            "seat 자리"
+          ]
+        },
+        {
+          "en": "Thank you for contacting me first.",
+          "kr": "먼저 연락해 줘서 고마워요.",
+          "pron": "땡큐 포 컨택팅 미 퍼스트",
+          "keywords": [
+            "contact 연락하다",
+            "first 먼저"
+          ]
+        },
+        {
+          "en": "Thank you for laughing at my joke.",
+          "kr": "제 농담에 웃어 줘서 고마워요.",
+          "pron": "땡큐 포 래핑 앳 마이 조크",
+          "keywords": [
+            "laugh at ~때문에 웃다",
+            "joke 농담"
+          ]
+        },
+        {
+          "en": "Thank you for being honest with me.",
+          "kr": "솔직하게 말해 줘서 고마워요.",
+          "pron": "땡큐 포 비잉 어니스트 윗 미",
+          "keywords": [
+            "honest 솔직한",
+            "with me 나에게"
+          ]
+        },
+        {
+          "en": "Thank you for remembering my birthday.",
+          "kr": "제 생일을 기억해 줘서 고마워요.",
+          "pron": "땡큐 포 리멤버링 마이 벌스데이",
+          "keywords": [
+            "remember 기억하다",
+            "birthday 생일"
+          ]
+        },
+        {
+          "en": "Thank you for telling me the good news.",
+          "kr": "좋은 소식을 알려 줘서 고마워요.",
+          "pron": "땡큐 포 텔링 미 더 굿 뉴스",
+          "keywords": [
+            "tell 말하다",
+            "good news 좋은 소식"
+          ]
+        },
+        {
+          "en": "Thank you for recommending a good book.",
+          "kr": "좋은 책을 추천해 주셔서 감사합니다.",
+          "pron": "땡큐 포 레커멘딩 어 굿 북",
+          "keywords": [
+            "recommend 추천하다",
+            "good book 좋은 책"
+          ]
+        },
+        {
+          "en": "Thank you for explaining it so kindly.",
+          "kr": "친절하게 설명해 주셔서 감사합니다.",
+          "pron": "땡큐 포 익스플레이닝 잇 소 카인들리",
+          "keywords": [
+            "explain 설명하다",
+            "kindly 친절하게"
+          ]
+        },
+        {
+          "en": "Thank you for treating me like family.",
+          "kr": "저를 가족처럼 대해 줘서 고마워요.",
+          "pron": "땡큐 포 트리팅 미 라이크 패밀리",
+          "keywords": [
+            "treat 대하다",
+            "like family 가족처럼"
+          ]
+        },
+        {
+          "en": "Thank you for saying such warm words.",
+          "kr": "따뜻한 말씀을 해 주셔서 감사합니다.",
+          "pron": "땡큐 포 세잉 서치 웜 워즈",
+          "keywords": [
+            "say 말하다",
+            "warm words 따뜻한 말"
+          ]
+        },
+        {
+          "en": "Thank you for preparing a delicious dinner.",
+          "kr": "맛있는 저녁을 준비해 주셔서 감사합니다.",
+          "pron": "땡큐 포 프리페어링 어 딜리셔스 디너",
+          "keywords": [
+            "prepare 준비하다",
+            "delicious dinner 맛있는 저녁"
+          ]
+        },
+        {
+          "en": "Thank you for sharing your valuable opinion.",
+          "kr": "소중한 의견을 나눠 주셔서 감사합니다.",
+          "pron": "땡큐 포 셰어링 유어 밸류어블 어피니언",
+          "keywords": [
+            "share 나누다",
+            "valuable opinion 소중한 의견"
+          ]
+        },
+        {
+          "en": "Thank you so much for coming here today.",
+          "kr": "이 자리에 와 주셔서 진심으로 감사합니다.",
+          "pron": "땡큐 소 머치 포 커밍 히어 투데이",
+          "keywords": [
+            "come here 여기에 오다",
+            "today 오늘"
+          ]
+        },
+        {
+          "en": "Thank you for always being on my side.",
+          "kr": "당신이 항상 내 편이 되어 줘서 고마워요.",
+          "pron": "땡큐 포 올웨이즈 비잉 온 마이 사이드",
+          "keywords": [
+            "always 항상",
+            "on my side 내 편인"
+          ]
+        },
+        {
+          "en": "Thank you for listening to my story until the end.",
+          "kr": "제 이야기를 끝까지 들어 줘서 고마워요.",
+          "pron": "땡큐 포 리스닝 투 마이 스토리 언틸 디 엔드",
+          "keywords": [
+            "listen 듣다",
+            "story 이야기",
+            "until the end 끝까지"
+          ]
+        },
+        {
+          "en": "Thank you for being there when things got hard.",
+          "kr": "힘들 때 곁에 있어 줘서 고마워요.",
+          "pron": "땡큐 포 비잉 데어 웬 띵즈 갓 하드",
+          "keywords": [
+            "be there 곁에 있다",
+            "things 일들",
+            "get hard 힘들어지다"
+          ]
+        },
+        {
+          "en": "Thank you for pretending not to notice my mistake.",
+          "kr": "내 실수를 못 본 척해 줘서 고마워요.",
+          "pron": "땡큐 포 프리텐딩 낫 투 노티스 마이 미스테이크",
+          "keywords": [
+            "pretend ~인 척하다",
+            "notice 알아차리다",
+            "mistake 실수"
+          ]
+        }
+      ]
+    }
+  ]
+}

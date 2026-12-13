@@ -1,0 +1,307 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>무언가를 잊지 말라고 당부할 때 사용</color>하는\n <color>Don't forget to 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Don't forget to ~",
+      "pattern_kr": "~하는 것을 잊지 마세요",
+      "pattern_highlight": "Don't forget to",
+      "sentences": [
+        {
+          "en": "Don't forget to take an umbrella.",
+          "kr": "우산 챙기는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 테이크 언 엄브렐러",
+          "keywords": [
+            "take 가지고 가다",
+            "umbrella 우산"
+          ]
+        },
+        {
+          "en": "Don't forget to take your wallet.",
+          "kr": "지갑 가져가는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 테이크 유어 월릿",
+          "keywords": [
+            "wallet 지갑"
+          ]
+        },
+        {
+          "en": "Don't forget to bring your passport.",
+          "kr": "여권 챙기는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 브링 유어 패스포트",
+          "keywords": [
+            "bring 가져오다",
+            "passport 여권"
+          ]
+        },
+        {
+          "en": "Don't forget to set the alarm.",
+          "kr": "알람 맞추는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 셋 디 얼람",
+          "keywords": [
+            "set 맞추다, 설정하다",
+            "alarm 알람"
+          ]
+        },
+        {
+          "en": "Don't forget to close the window.",
+          "kr": "창문 닫는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 클로즈 더 윈도우",
+          "keywords": [
+            "close 닫다",
+            "window 창문"
+          ]
+        },
+        {
+          "en": "Don't forget to take out the trash.",
+          "kr": "쓰레기 버리는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 테이크 아웃 더 트래쉬",
+          "keywords": [
+            "take out 꺼내다",
+            "trash 쓰레기"
+          ]
+        },
+        {
+          "en": "Don't forget to charge your phone.",
+          "kr": "휴대폰 충전하는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 차지 유어 폰",
+          "keywords": [
+            "charge 충전하다",
+            "phone 휴대폰"
+          ]
+        },
+        {
+          "en": "Don't forget to drink a lot of water.",
+          "kr": "물 많이 마시는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 드링크 어 랏 오브 워터",
+          "keywords": [
+            "drink 마시다",
+            "a lot of 많은 양의",
+            "water 물"
+          ]
+        },
+        {
+          "en": "Don't forget to take your receipt.",
+          "kr": "영수증 챙기는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 테이크 유어 리싯",
+          "keywords": [
+            "receipt 영수증"
+          ]
+        },
+        {
+          "en": "Don't forget to turn off the gas.",
+          "kr": "가스 불 끄는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 턴 오프 더 개스",
+          "keywords": [
+            "turn off 끄다",
+            "gas 가스"
+          ]
+        },
+        {
+          "en": "Don't forget to check your reservation.",
+          "kr": "예약 확인하는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 체크 유어 레저베이션",
+          "keywords": [
+            "check 확인하다",
+            "reservation 예약"
+          ]
+        },
+        {
+          "en": "Don't forget to brush your teeth before bed.",
+          "kr": "자기 전에 이 닦는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 브러쉬 유어 티스 비포어 베드",
+          "keywords": [
+            "brush 닦다",
+            "teeth 이",
+            "before bed 잠자리에 들기 전에"
+          ]
+        },
+        {
+          "en": "Don't forget to take your medicine after meals.",
+          "kr": "식사 후에 약 먹는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 테이크 유어 메디슨 애프터 밀즈",
+          "keywords": [
+            "medicine 약",
+            "after meals 식사 후에"
+          ]
+        },
+        {
+          "en": "Don't forget to get a health checkup.",
+          "kr": "건강검진 받는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 겟 어 헬스 체크업",
+          "keywords": [
+            "health checkup 건강검진"
+          ]
+        },
+        {
+          "en": "Don't forget to hold my hand.",
+          "kr": "내 손 잡아 주는 거 잊지 마.",
+          "pron": "돈트 포겟 투 홀드 마이 핸드",
+          "keywords": [
+            "hold 잡다",
+            "hand 손"
+          ]
+        },
+        {
+          "en": "Don't forget to take a break once in a while.",
+          "kr": "가끔은 쉬어 가는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 테이크 어 브레이크 원스 인 어 와일",
+          "keywords": [
+            "take a break 휴식을 취하다",
+            "once in a while 가끔"
+          ]
+        },
+        {
+          "en": "Don't forget to buy flowers on our anniversary.",
+          "kr": "결혼기념일에 꽃 사 오는 거 잊지 마.",
+          "pron": "돈트 포겟 투 바이 플라워즈 온 아워 애니버서리",
+          "keywords": [
+            "buy 사다",
+            "flowers 꽃",
+            "anniversary 기념일"
+          ]
+        },
+        {
+          "en": "Don't forget to call me when you get home.",
+          "kr": "집에 도착하면 전화하는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 콜 미 웬 유 겟 홈",
+          "keywords": [
+            "call 전화하다",
+            "get home 집에 도착하다"
+          ]
+        },
+        {
+          "en": "Don't forget to be on time for your appointment.",
+          "kr": "약속 시간에 맞춰 오는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 비 온 타임 포 유어 어포인트먼트",
+          "keywords": [
+            "be on time 시간을 지키다",
+            "appointment 약속, 예약"
+          ]
+        },
+        {
+          "en": "Don't forget to spend time with your family.",
+          "kr": "가족과 시간 보내는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 스펜드 타임 윗 유어 패밀리",
+          "keywords": [
+            "spend time 시간을 보내다",
+            "family 가족"
+          ]
+        },
+        {
+          "en": "Don't forget to buy chicken on your way home from work.",
+          "kr": "퇴근길에 치킨 사 오는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 바이 치킨 온 유어 웨이 홈 프럼 워크",
+          "keywords": [
+            "chicken 닭고기",
+            "on your way home 집에 가는 길에",
+            "from work 직장에서"
+          ]
+        },
+        {
+          "en": "Don't forget to keep your promise to your child.",
+          "kr": "아이와 한 약속 지키는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 킵 유어 프라미스 투 유어 차일드",
+          "keywords": [
+            "keep 지키다",
+            "promise 약속",
+            "child 아이"
+          ]
+        },
+        {
+          "en": "Don't forget to celebrate Mom's birthday.",
+          "kr": "엄마 생신 챙기는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 셀러브레이트 맘즈 벌스데이",
+          "keywords": [
+            "celebrate 축하하다",
+            "Mom's birthday 엄마의 생일"
+          ]
+        },
+        {
+          "en": "Don't forget to call your parents and check in.",
+          "kr": "부모님께 안부 전화 드리는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 콜 유어 페어런츠 앤 체크 인",
+          "keywords": [
+            "parents 부모님",
+            "check in 안부를 확인하다"
+          ]
+        },
+        {
+          "en": "Don't forget to write down the Wi-Fi password.",
+          "kr": "와이파이 비밀번호 적어 두는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 라이트 다운 더 와이파이 패스워드",
+          "keywords": [
+            "write down 적어 두다",
+            "Wi-Fi password 와이파이 비밀번호"
+          ]
+        },
+        {
+          "en": "Don't forget to treat yourself once in a while.",
+          "kr": "가끔 스스로에게 작은 선물 하는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 트릿 유어셀프 원스 인 어 와일",
+          "keywords": [
+            "treat yourself 자신에게 선물을 하다",
+            "once in a while 가끔"
+          ]
+        },
+        {
+          "en": "Don't forget to take a photo of the taxi's license plate.",
+          "kr": "택시 번호판 사진 찍어 두는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 테이크 어 포토 오브 더 택시즈 라이선스 플레이트",
+          "keywords": [
+            "photo 사진",
+            "taxi 택시",
+            "license plate 차량 번호판"
+          ]
+        },
+        {
+          "en": "Don't forget to tell me you love me today.",
+          "kr": "오늘도 나한테 사랑한다고 말해 주는 거 잊지 마.",
+          "pron": "돈트 포겟 투 텔 미 유 러브 미 투데이",
+          "keywords": [
+            "tell 말하다",
+            "love 사랑하다"
+          ]
+        },
+        {
+          "en": "Don't forget to review what you learned today.",
+          "kr": "오늘 배운 거 복습하는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 리뷰 왓 유 런드 투데이",
+          "keywords": [
+            "review 복습하다",
+            "learn 배우다"
+          ]
+        },
+        {
+          "en": "Don't forget to subscribe and hit the like button.",
+          "kr": "구독과 좋아요 누르는 거 잊지 마세요.",
+          "pron": "돈트 포겟 투 섭스크라이브 앤 힛 더 라이크 버튼",
+          "keywords": [
+            "subscribe 구독하다",
+            "hit 누르다",
+            "like button 좋아요 버튼"
+          ]
+        }
+      ]
+    }
+  ]
+}
