@@ -1,0 +1,305 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 무언가를 이루기 위해 노력하고 있을 때 사용하는 \n<color>I'm trying to 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I'm trying to ~",
+      "pattern_kr": "~하려고 노력하고 있어요",
+      "pattern_highlight": "trying to",
+      "sentences": [
+        {
+          "en": "I'm trying to quit smoking.",
+          "kr": "담배를 끊으려 노력 중이에요.",
+          "pron": "아임 트라잉 투 큇 스모킹",
+          "keywords": [
+            "quit 끊다",
+            "smoking 흡연"
+          ]
+        },
+        {
+          "en": "I'm trying to be a good mom.",
+          "kr": "좋은 엄마가 되려고 노력하고 있어요.",
+          "pron": "아임 트라잉 투 비 어 굿 맘",
+          "keywords": [
+            "good 좋은",
+            "mom 엄마"
+          ]
+        },
+        {
+          "en": "I'm trying to save money.",
+          "kr": "돈을 아껴 쓰려고 해요.",
+          "pron": "아임 트라잉 투 세이브 머니",
+          "keywords": [
+            "save 아끼다",
+            "money 돈"
+          ]
+        },
+        {
+          "en": "I'm trying to understand you.",
+          "kr": "당신의 말을 이해해 보려고 하는 중이에요.",
+          "pron": "아임 트라잉 투 언더스탠드 유",
+          "keywords": [
+            "understand 이해하다"
+          ]
+        },
+        {
+          "en": "I'm trying to solve this problem.",
+          "kr": "이 문제를 해결해 보려고 하는 중이에요.",
+          "pron": "아임 트라잉 투 솔브 디스 프라블럼",
+          "keywords": []
+        },
+        {
+          "en": "I'm just trying to help you.",
+          "kr": "당신을 도와주려고 하는 거예요.",
+          "pron": "아임 저스트 트라잉 투 헬프 유",
+          "keywords": [
+            "help 도와주다"
+          ]
+        },
+        {
+          "en": "I'm trying to focus right now.",
+          "kr": "지금 집중해 보려고 하는 중이에요.",
+          "pron": "아임 트라잉 투 포커스 라잇 나우",
+          "keywords": [
+            "focus 집중하다",
+            "right now 지금 당장"
+          ]
+        },
+        {
+          "en": "I'm trying to drink more water.",
+          "kr": "물을 더 많이 마시려고 해요.",
+          "pron": "아임 트라잉 투 드링크 모어 워터",
+          "keywords": [
+            "drink 마시다",
+            "more 더 많이",
+            "water 물"
+          ]
+        },
+        {
+          "en": "I'm trying to lose some weight.",
+          "kr": "살을 좀 빼기 위해 노력하고 있어요.",
+          "pron": "아임 트라잉 투 루즈 섬 웨이트",
+          "keywords": [
+            "lose weight 살을 빼다",
+            "some 약간의"
+          ]
+        },
+        {
+          "en": "I'm trying to exercise every day.",
+          "kr": "매일 운동하려고 해요.",
+          "pron": "아임 트라잉 투 엑서사이즈 에브리 데이",
+          "keywords": [
+            "exercise 운동하다",
+            "every day 매일"
+          ]
+        },
+        {
+          "en": "I'm trying to go to bed early.",
+          "kr": "일찍 자려고 해요.",
+          "pron": "아임 트라잉 투 고 투 베드 얼리",
+          "keywords": [
+            "go to bed 잠자리에 들다",
+            "early 일찍"
+          ]
+        },
+        {
+          "en": "I'm trying to wake up early these days.",
+          "kr": "요즘 일찍 일어나려고 해요.",
+          "pron": "아임 트라잉 투 웨이크 업 얼리 디즈 데이즈",
+          "keywords": [
+            "wake up 일어나다",
+            "these days 요즘"
+          ]
+        },
+        {
+          "en": "I'm trying to make new friends.",
+          "kr": "새로운 친구를 사귀어 보려고 해요.",
+          "pron": "아임 트라잉 투 메이크 뉴 프렌즈",
+          "keywords": [
+            "make 만들다",
+            "new friends 새로운 친구들"
+          ]
+        },
+        {
+          "en": "I'm trying to start a new hobby.",
+          "kr": "새로운 취미를 시작해 보려고 해요.",
+          "pron": "아임 트라잉 투 스타트 어 뉴 하비",
+          "keywords": [
+            "start 시작하다",
+            "new hobby 새로운 취미"
+          ]
+        },
+        {
+          "en": "I'm trying to learn a new language.",
+          "kr": "새로운 언어를 배워 보려고 해요.",
+          "pron": "아임 트라잉 투 런 어 뉴 랭귀지",
+          "keywords": [
+            "learn 배우다",
+            "new language 새로운 언어"
+          ]
+        },
+        {
+          "en": "I'm trying to eat healthy food.",
+          "kr": "건강한 음식을 먹으려고 해요.",
+          "pron": "아임 트라잉 투 잇 헬시 푸드",
+          "keywords": [
+            "eat 먹다",
+            "healthy 건강에 좋은",
+            "food 음식"
+          ]
+        },
+        {
+          "en": "I'm trying to think positively.",
+          "kr": "긍정적으로 생각하려고 해요.",
+          "pron": "아임 트라잉 투 씽크 파지티블리",
+          "keywords": [
+            "think 생각하다",
+            "positively 긍정적으로"
+          ]
+        },
+        {
+          "en": "I'm trying to improve my English.",
+          "kr": "영어를 잘하기 위해 노력하고 있어요.",
+          "pron": "아임 트라잉 투 임프루브 마이 잉글리시",
+          "keywords": [
+            "improve 향상시키다",
+            "English 영어"
+          ]
+        },
+        {
+          "en": "I'm trying to keep my house clean.",
+          "kr": "집을 깨끗하게 유지하려고 해요.",
+          "pron": "아임 트라잉 투 킵 마이 하우스 클린",
+          "keywords": [
+            "keep 유지하다",
+            "house 집",
+            "clean 깨끗한"
+          ]
+        },
+        {
+          "en": "I'm trying to make my wife smile.",
+          "kr": "아내를 웃게 해 주려고 해요.",
+          "pron": "아임 트라잉 투 메이크 마이 와이프 스마일",
+          "keywords": [
+            "wife 아내",
+            "smile 웃다"
+          ]
+        },
+        {
+          "en": "I'm trying to spend more time with you.",
+          "kr": "당신과 더 많은 시간을 보내려고 해요.",
+          "pron": "아임 트라잉 투 스펜드 모어 타임 위드 유",
+          "keywords": [
+            "spend time 시간을 보내다",
+            "with you 당신과"
+          ]
+        },
+        {
+          "en": "I'm trying to read one book a month.",
+          "kr": "한 달에 책 한 권씩 읽으려고 해요.",
+          "pron": "아임 트라잉 투 리드 원 북 어 먼쓰",
+          "keywords": [
+            "read 읽다",
+            "one 하나의",
+            "book 책",
+            "a month 한 달에"
+          ]
+        },
+        {
+          "en": "I'm trying to learn new recipes.",
+          "kr": "새로운 요리를 배워 보려고 해요.",
+          "pron": "아임 트라잉 투 런 뉴 레서피즈",
+          "keywords": [
+            "recipes 요리법"
+          ]
+        },
+        {
+          "en": "I'm trying to break my bad habits.",
+          "kr": "나쁜 습관을 고쳐 보려고 해요.",
+          "pron": "아임 트라잉 투 브레이크 마이 배드 해빗츠",
+          "keywords": [
+            "break 고치다",
+            "bad habits 나쁜 습관"
+          ]
+        },
+        {
+          "en": "I'm trying to cut down on my phone use.",
+          "kr": "휴대폰 사용 시간을 줄이려고 해요.",
+          "pron": "아임 트라잉 투 컷 다운 온 마이 폰 유스",
+          "keywords": [
+            "cut down on 줄이다",
+            "phone use 휴대폰 사용"
+          ]
+        },
+        {
+          "en": "I'm trying to balance work and life.",
+          "kr": "일과 삶의 균형을 맞춰 보려고 해요.",
+          "pron": "아임 트라잉 투 밸런스 워크 앤 라이프",
+          "keywords": [
+            "balance 균형을 맞추다",
+            "work 일",
+            "life 삶"
+          ]
+        },
+        {
+          "en": "I'm trying not to get angry.",
+          "kr": "화내지 않으려고 해요.",
+          "pron": "아임 트라잉 낫 투 겟 앵그리",
+          "keywords": [
+            "not ~하지 않다",
+            "get angry 화내다"
+          ]
+        },
+        {
+          "en": "I'm trying to eat less delivery food this month.",
+          "kr": "이번 달에는 배달 음식을 줄이려고 해요.",
+          "pron": "아임 트라잉 투 잇 레스 딜리버리 푸드 디스 먼쓰",
+          "keywords": [
+            "less 더 적은",
+            "delivery food 배달 음식",
+            "this month 이번 달"
+          ]
+        },
+        {
+          "en": "I'm trying to keep in touch with my parents often.",
+          "kr": "부모님께 자주 연락드리려고 해요.",
+          "pron": "아임 트라잉 투 킵 인 터치 위드 마이 페어런츠 오픈",
+          "keywords": [
+            "keep in touch 연락을 유지하다",
+            "parents 부모님",
+            "often 자주"
+          ]
+        },
+        {
+          "en": "I'm trying not to repeat the same mistakes.",
+          "kr": "같은 실수를 반복하지 않으려고 해요.",
+          "pron": "아임 트라잉 낫 투 리핏 더 세임 미스테이크스",
+          "keywords": [
+            "repeat 반복하다",
+            "same 같은",
+            "mistakes 실수"
+          ]
+        }
+      ]
+    }
+  ]
+}
