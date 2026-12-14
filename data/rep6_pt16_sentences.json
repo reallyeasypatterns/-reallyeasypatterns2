@@ -1,0 +1,305 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>무언가를 찾고 있을 때 사용</color>하는 \n<color>I'm looking for 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I'm looking for ~",
+      "pattern_kr": "~을 찾고 있어요",
+      "pattern_highlight": "looking for",
+      "sentences": [
+        {
+          "en": "I'm looking for a pharmacy.",
+          "kr": "약국을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 파머시",
+          "keywords": [
+            "pharmacy 약국"
+          ]
+        },
+        {
+          "en": "I'm looking for my wallet.",
+          "kr": "제 지갑을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 마이 월릿",
+          "keywords": [
+            "wallet 지갑"
+          ]
+        },
+        {
+          "en": "I'm looking for my car key.",
+          "kr": "차 키를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 마이 카 키",
+          "keywords": [
+            "car key 차 열쇠"
+          ]
+        },
+        {
+          "en": "I'm looking for my earphones.",
+          "kr": "제 이어폰을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 마이 이어폰즈",
+          "keywords": [
+            "earphones 이어폰"
+          ]
+        },
+        {
+          "en": "I'm looking for a new job.",
+          "kr": "새로운 일자리를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 뉴 잡",
+          "keywords": [
+            "new job 새로운 일자리"
+          ]
+        },
+        {
+          "en": "I'm looking for a new hobby.",
+          "kr": "새로운 취미를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 뉴 하비",
+          "keywords": [
+            "new hobby 새로운 취미"
+          ]
+        },
+        {
+          "en": "I'm looking for my phone charger.",
+          "kr": "제 휴대폰 충전기를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 마이 폰 차저",
+          "keywords": [
+            "phone charger 휴대폰 충전기"
+          ]
+        },
+        {
+          "en": "I'm looking for my missing sock.",
+          "kr": "잃어버린 양말 한 짝을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 마이 미싱 삭",
+          "keywords": [
+            "missing sock 잃어버린 양말"
+          ]
+        },
+        {
+          "en": "I'm looking for my other half.",
+          "kr": "제 인생의 반쪽을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 마이 어더 해프",
+          "keywords": [
+            "other half 인생의 반쪽"
+          ]
+        },
+        {
+          "en": "I'm looking for the fastest way.",
+          "kr": "가장 빠른 길을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 더 패스티스트 웨이",
+          "keywords": [
+            "fastest 가장 빠른",
+            "way 길"
+          ]
+        },
+        {
+          "en": "I'm looking for the nearest parking lot.",
+          "kr": "가장 가까운 주차장을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 더 니어리스트 파킹 랏",
+          "keywords": [
+            "nearest 가장 가까운",
+            "parking lot 주차장"
+          ]
+        },
+        {
+          "en": "I'm looking for a convenience store nearby.",
+          "kr": "근처에 있는 편의점을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 컨비니언스 스토어 니어바이",
+          "keywords": [
+            "convenience store 편의점",
+            "nearby 근처에"
+          ]
+        },
+        {
+          "en": "I'm looking for a quiet and clean room.",
+          "kr": "조용하고 깨끗한 방을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 콰이엇 앤 클린 룸",
+          "keywords": [
+            "quiet 조용한",
+            "clean 깨끗한",
+            "room 방"
+          ]
+        },
+        {
+          "en": "I'm looking for a good, cheap hotel.",
+          "kr": "저렴하고 좋은 호텔을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 굿 칩 호텔",
+          "keywords": [
+            "good 좋은",
+            "cheap 저렴한",
+            "hotel 호텔"
+          ]
+        },
+        {
+          "en": "I'm looking for a birthday present for my husband.",
+          "kr": "남편에게 줄 생일 선물을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 버스데이 프레전트 포어 마이 허즈번드",
+          "keywords": [
+            "birthday present 생일 선물",
+            "husband 남편"
+          ]
+        },
+        {
+          "en": "I'm looking for a cafe with good Wi-Fi.",
+          "kr": "와이파이가 잘 되는 카페를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 카페이 위드 굿 와이파이",
+          "keywords": [
+            "cafe 카페",
+            "good 좋은",
+            "Wi-Fi 와이파이"
+          ]
+        },
+        {
+          "en": "I'm looking for a light and sturdy travel bag.",
+          "kr": "가볍고 튼튼한 여행 가방을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 라이트 앤 스터디 트래블 백",
+          "keywords": [
+            "light 가벼운",
+            "sturdy 튼튼한",
+            "travel bag 여행 가방"
+          ]
+        },
+        {
+          "en": "I'm looking for free music for my video.",
+          "kr": "영상에 쓸 무료 음악을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 프리 뮤직 포어 마이 비디오",
+          "keywords": [
+            "free music 무료 음악",
+            "video 영상"
+          ]
+        },
+        {
+          "en": "I'm looking for the way to the subway station.",
+          "kr": "지하철역으로 가는 길을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 더 웨이 투 더 서브웨이 스테이션",
+          "keywords": [
+            "way 길",
+            "subway station 지하철역"
+          ]
+        },
+        {
+          "en": "I'm looking for a cozy cafe to go to with my wife.",
+          "kr": "아내와 함께 갈 분위기 좋은 카페를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 코지 카페이 투 고 투 위드 마이 와이프",
+          "keywords": [
+            "cozy 아늑한",
+            "cafe 카페",
+            "wife 아내"
+          ]
+        },
+        {
+          "en": "I'm looking for a fun movie to watch this weekend.",
+          "kr": "주말에 볼 재미있는 영화를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 펀 무비 투 와치 디스 위켄드",
+          "keywords": [
+            "fun 재미있는",
+            "movie 영화",
+            "this weekend 이번 주말"
+          ]
+        },
+        {
+          "en": "I'm looking for an easy English book to read.",
+          "kr": "읽기 쉬운 영어책을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 언 이지 잉글리시 북 투 리드",
+          "keywords": [
+            "easy 쉬운",
+            "book 책",
+            "read 읽다"
+          ]
+        },
+        {
+          "en": "I'm looking for a quiet place to rest for a moment.",
+          "kr": "잠깐 쉴 수 있는 조용한 장소를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 콰이엇 플레이스 투 레스트 포어 어 모먼트",
+          "keywords": [
+            "quiet 조용한",
+            "place 장소",
+            "rest 쉬다",
+            "for a moment 잠깐 동안"
+          ]
+        },
+        {
+          "en": "I'm looking for a toy my child will like.",
+          "kr": "아이가 좋아할 만한 장난감을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 토이 마이 차일드 윌 라이크",
+          "keywords": [
+            "toy 장난감",
+            "child 아이",
+            "like 좋아하다"
+          ]
+        },
+        {
+          "en": "I'm looking for a hospital I can trust.",
+          "kr": "믿을 수 있는 병원을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 하스피털 아이 캔 트러스트",
+          "keywords": [
+            "hospital 병원",
+            "trust 믿다"
+          ]
+        },
+        {
+          "en": "I'm looking for jeans that fit me.",
+          "kr": "제 사이즈에 맞는 청바지를 찾고 있어요.",
+          "pron": "아임 룩킹 포어 진즈 댓 핏 미",
+          "keywords": [
+            "jeans 청바지",
+            "fit 몸에 맞다"
+          ]
+        },
+        {
+          "en": "I'm looking for shoes that go well with this outfit.",
+          "kr": "이 옷과 어울리는 신발을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 슈즈 댓 고 웰 위드 디스 아웃핏",
+          "keywords": [
+            "shoes 신발",
+            "go well with ~와 잘 어울리다",
+            "outfit 옷차림"
+          ]
+        },
+        {
+          "en": "I'm looking for a restaurant that's open late.",
+          "kr": "밤늦게까지 하는 식당을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 레스터런트 댓츠 오픈 레이트",
+          "keywords": [
+            "restaurant 식당",
+            "open late 늦게까지 영업하는"
+          ]
+        },
+        {
+          "en": "I'm looking for a teacher who can teach English.",
+          "kr": "영어를 가르쳐 줄 선생님을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 티처 후 캔 티치 잉글리시",
+          "keywords": [
+            "teacher 선생님",
+            "teach English 영어를 가르치다"
+          ]
+        },
+        {
+          "en": "I'm looking for a pension where I can stay with my dog.",
+          "kr": "강아지와 함께 갈 수 있는 펜션을 찾고 있어요.",
+          "pron": "아임 룩킹 포어 어 펜션 웨어 아이 캔 스테이 위드 마이 도그",
+          "keywords": [
+            "pension 펜션",
+            "stay 머무르다",
+            "dog 개"
+          ]
+        }
+      ]
+    }
+  ]
+}
