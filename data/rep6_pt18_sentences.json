@@ -1,0 +1,309 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 상대방에게 의견을 묻거나 \n무언가를 제안할 때 사용하는 \n<color>How about 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "How about ~?",
+      "pattern_kr": "~은 어때요? / ~하는 건 어때요?",
+      "pattern_highlight": "How about",
+      "sentences": [
+        {
+          "en": "How about you?",
+          "kr": "당신은 어때요?",
+          "pron": "하우 어바웃 유?",
+          "keywords": [
+            "you 당신"
+          ]
+        },
+        {
+          "en": "How about this house?",
+          "kr": "이 집은 어때요?",
+          "pron": "하우 어바웃 디스 하우스?",
+          "keywords": [
+            "house 집"
+          ]
+        },
+        {
+          "en": "How about this song?",
+          "kr": "이 노래는 어때요?",
+          "pron": "하우 어바웃 디스 송?",
+          "keywords": [
+            "song 노래"
+          ]
+        },
+        {
+          "en": "How about this bag?",
+          "kr": "이 가방은 어때요?",
+          "pron": "하우 어바웃 디스 백?",
+          "keywords": [
+            "bag 가방"
+          ]
+        },
+        {
+          "en": "How about this blue shirt?",
+          "kr": "이 파란색 셔츠는 어때요?",
+          "pron": "하우 어바웃 디스 블루 셔트?",
+          "keywords": [
+            "blue 파란색",
+            "shirt 셔츠"
+          ]
+        },
+        {
+          "en": "How about a cup of coffee?",
+          "kr": "커피 한 잔 어때요?",
+          "pron": "하우 어바웃 어 컵 어브 커피?",
+          "keywords": [
+            "a cup of coffee 커피 한 잔"
+          ]
+        },
+        {
+          "en": "How about kimbap for lunch?",
+          "kr": "점심으로 김밥 어때요?",
+          "pron": "하우 어바웃 김밥 포 런치?",
+          "keywords": [
+            "kimbap 김밥",
+            "lunch 점심"
+          ]
+        },
+        {
+          "en": "How about chicken for dinner tonight?",
+          "kr": "오늘 저녁은 치킨 어때요?",
+          "pron": "하우 어바웃 치킨 포 디너 투나잇?",
+          "keywords": [
+            "chicken 치킨",
+            "dinner 저녁 식사",
+            "tonight 오늘 밤"
+          ]
+        },
+        {
+          "en": "How about I help you?",
+          "kr": "제가 도와드리는 건 어떨까요?",
+          "pron": "하우 어바웃 아이 헬프 유?",
+          "keywords": [
+            "help 돕다"
+          ]
+        },
+        {
+          "en": "How about taking a short break?",
+          "kr": "잠깐 쉬었다 가는 건 어때요?",
+          "pron": "하우 어바웃 테이킹 어 쇼트 브레이크?",
+          "keywords": [
+            "take a break 휴식을 취하다",
+            "short 짧은"
+          ]
+        },
+        {
+          "en": "How about working out together?",
+          "kr": "우리 같이 운동하는 건 어때요?",
+          "pron": "하우 어바웃 워킹 아웃 투게더?",
+          "keywords": [
+            "work out 운동하다",
+            "together 함께"
+          ]
+        },
+        {
+          "en": "How about starting a new hobby?",
+          "kr": "새로운 취미를 시작해 보는 건 어때요?",
+          "pron": "하우 어바웃 스타팅 어 뉴 하비?",
+          "keywords": [
+            "start 시작하다",
+            "new hobby 새로운 취미"
+          ]
+        },
+        {
+          "en": "How about starting right now?",
+          "kr": "지금 바로 시작해 보는 건 어때요?",
+          "pron": "하우 어바웃 스타팅 라이트 나우?",
+          "keywords": [
+            "right now 바로 지금"
+          ]
+        },
+        {
+          "en": "How about trying it first?",
+          "kr": "당신이 먼저 해 보는 건 어때요?",
+          "pron": "하우 어바웃 트라잉 잇 퍼스트?",
+          "keywords": [
+            "try 시도하다",
+            "first 먼저"
+          ]
+        },
+        {
+          "en": "How about waiting a little longer?",
+          "kr": "조금만 더 기다려 보는 건 어떨까요?",
+          "pron": "하우 어바웃 웨이팅 어 리틀 롱거?",
+          "keywords": [
+            "wait 기다리다",
+            "a little longer 조금 더 오래"
+          ]
+        },
+        {
+          "en": "How about doing nothing this weekend?",
+          "kr": "이번 주말에는 아무것도 안 하는 건 어때요?",
+          "pron": "하우 어바웃 두잉 낫씽 디스 위켄드?",
+          "keywords": [
+            "do nothing 아무것도 하지 않다",
+            "this weekend 이번 주말"
+          ]
+        },
+        {
+          "en": "How about watching a movie this weekend?",
+          "kr": "이번 주말에 영화 보는 건 어때요?",
+          "pron": "하우 어바웃 와칭 어 무비 디스 위켄드?",
+          "keywords": [
+            "watch a movie 영화를 보다",
+            "this weekend 이번 주말"
+          ]
+        },
+        {
+          "en": "How about meeting for lunch tomorrow?",
+          "kr": "내일 점심에 만나는 건 어때요?",
+          "pron": "하우 어바웃 미팅 포 런치 투모로우?",
+          "keywords": [
+            "meet 만나다",
+            "tomorrow 내일",
+            "lunch 점심"
+          ]
+        },
+        {
+          "en": "How about jogging together tomorrow morning?",
+          "kr": "내일 아침에 같이 조깅하는 건 어때요?",
+          "pron": "하우 어바웃 자깅 투게더 투모로우 모닝?",
+          "keywords": [
+            "jog 조깅하다",
+            "tomorrow morning 내일 아침"
+          ]
+        },
+        {
+          "en": "How about visiting your parents this Sunday?",
+          "kr": "이번 주 일요일에 부모님을 찾아뵙는 건 어떨까요?",
+          "pron": "하우 어바웃 비지팅 유어 페어런츠 디스 선데이?",
+          "keywords": [
+            "visit 방문하다",
+            "parents 부모님",
+            "this Sunday 이번 주 일요일"
+          ]
+        },
+        {
+          "en": "How about talking over a cup of tea?",
+          "kr": "차 한 잔 하면서 이야기하는 건 어때요?",
+          "pron": "하우 어바웃 토킹 오버 어 컵 어브 티?",
+          "keywords": [
+            "talk 이야기하다",
+            "over a cup of tea 차 한 잔을 마시며"
+          ]
+        },
+        {
+          "en": "How about trying a different way this time?",
+          "kr": "이번에는 다른 방법을 써 보는 건 어때요?",
+          "pron": "하우 어바웃 트라잉 어 디퍼런트 웨이 디스 타임?",
+          "keywords": [
+            "different 다른",
+            "way 방법",
+            "this time 이번에는"
+          ]
+        },
+        {
+          "en": "How about going to Jeju Island on this vacation?",
+          "kr": "이번 휴가에 제주도에 가는 건 어떨까요?",
+          "pron": "하우 어바웃 고잉 투 제주 아일랜드 온 디스 베이케이션?",
+          "keywords": [
+            "go to ~에 가다",
+            "vacation 휴가"
+          ]
+        },
+        {
+          "en": "How about memorizing this English sentence together?",
+          "kr": "이 영어 문장을 같이 외워 보는 건 어때요?",
+          "pron": "하우 어바웃 메머라이징 디스 잉글리시 센턴스 투게더?",
+          "keywords": [
+            "memorize 외우다",
+            "English sentence 영어 문장",
+            "together 함께"
+          ]
+        },
+        {
+          "en": "How about going camping with the family on the weekend?",
+          "kr": "주말에 가족끼리 캠핑 가는 건 어때요?",
+          "pron": "하우 어바웃 고잉 캠핑 위드 더 패밀리 온 더 위켄드?",
+          "keywords": [
+            "go camping 캠핑 가다",
+            "family 가족",
+            "on the weekend 주말에"
+          ]
+        },
+        {
+          "en": "How about reading one page of a book before bed?",
+          "kr": "잠들기 전에 책 한 페이지 읽는 건 어때요?",
+          "pron": "하우 어바웃 리딩 원 페이지 어브 어 북 비포어 베드?",
+          "keywords": [
+            "read 읽다",
+            "one page 한 페이지",
+            "book 책",
+            "before bed 잠들기 전에"
+          ]
+        },
+        {
+          "en": "How about having dinner just the two of us today?",
+          "kr": "오늘은 우리 둘이서만 식사하는 건 어때요?",
+          "pron": "하우 어바웃 해빙 디너 저스트 더 투 어브 어스 투데이?",
+          "keywords": [
+            "have dinner 저녁을 먹다",
+            "just the two of us 우리 둘이서만",
+            "today 오늘"
+          ]
+        },
+        {
+          "en": "How about going on a date for the first time in a while?",
+          "kr": "우리 오랜만에 데이트하는 건 어때요?",
+          "pron": "하우 어바웃 고잉 온 어 데이트 포 더 퍼스트 타임 인 어 와일?",
+          "keywords": [
+            "go on a date 데이트하다",
+            "for the first time in a while 오랜만에"
+          ]
+        },
+        {
+          "en": "How about ending the day with a warm cup of tea?",
+          "kr": "따뜻한 차 한 잔으로 하루를 마무리하는 건 어때요?",
+          "pron": "하우 어바웃 엔딩 더 데이 위드 어 웜 컵 어브 티?",
+          "keywords": [
+            "end the day 하루를 마무리하다",
+            "warm 따뜻한",
+            "a cup of tea 차 한 잔"
+          ]
+        },
+        {
+          "en": "How about cooking at home instead of ordering delivery today?",
+          "kr": "오늘은 배달 말고 집에서 요리해 보는 건 어때요?",
+          "pron": "하우 어바웃 쿠킹 앳 홈 인스테드 어브 오더링 딜리버리 투데이?",
+          "keywords": [
+            "cook 요리하다",
+            "at home 집에서",
+            "instead of ~대신에",
+            "order delivery 배달 음식을 주문하다",
+            "today 오늘"
+          ]
+        }
+      ]
+    }
+  ]
+}
