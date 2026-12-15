@@ -1,0 +1,282 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 상대방이 무엇을 하고 있는지 물어볼 때 사용하는 \n<color>What are you 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "What are you ~?",
+      "pattern_kr": "뭐 하고 있어요? / 무엇을 ~하고 있어요?",
+      "pattern_highlight": "What are you",
+      "sentences": [
+        {
+          "en": "What are you doing now?",
+          "kr": "지금 뭐 하고 있어요?",
+          "pron": "왓 아 유 두잉 나우?",
+          "keywords": [
+            "now 지금"
+          ]
+        },
+        {
+          "en": "What are you eating?",
+          "kr": "뭐 먹고 있어요?",
+          "pron": "왓 아 유 이팅?",
+          "keywords": [
+            "eat 먹다"
+          ]
+        },
+        {
+          "en": "What are you drinking?",
+          "kr": "뭐 마시고 있어요?",
+          "pron": "왓 아 유 드링킹?",
+          "keywords": [
+            "drink 마시다"
+          ]
+        },
+        {
+          "en": "What are you reading?",
+          "kr": "뭐 읽고 있어요?",
+          "pron": "왓 아 유 리딩?",
+          "keywords": [
+            "read 읽다"
+          ]
+        },
+        {
+          "en": "What are you cooking?",
+          "kr": "뭐 요리하고 있어요?",
+          "pron": "왓 아 유 쿠킹?",
+          "keywords": [
+            "cook 요리하다"
+          ]
+        },
+        {
+          "en": "What are you waiting for?",
+          "kr": "뭘 기다리고 있어요?",
+          "pron": "왓 아 유 웨이팅 포?",
+          "keywords": [
+            "wait for 무엇을 기다리다"
+          ]
+        },
+        {
+          "en": "What are you hiding?",
+          "kr": "뭘 그렇게 숨기고 있어요?",
+          "pron": "왓 아 유 하이딩?",
+          "keywords": [
+            "hide 숨기다"
+          ]
+        },
+        {
+          "en": "What are you looking for?",
+          "kr": "뭘 찾고 있어요?",
+          "pron": "왓 아 유 루킹 포?",
+          "keywords": [
+            "look for 무엇을 찾다"
+          ]
+        },
+        {
+          "en": "What are you studying these days?",
+          "kr": "요즘 뭐 공부하고 있어요?",
+          "pron": "왓 아 유 스터디잉 디즈 데이즈?",
+          "keywords": [
+            "study 공부하다",
+            "these days 요즘"
+          ]
+        },
+        {
+          "en": "What are you learning these days?",
+          "kr": "요즘 뭐 배우고 있어요?",
+          "pron": "왓 아 유 러닝 디즈 데이즈?",
+          "keywords": [
+            "learn 배우다"
+          ]
+        },
+        {
+          "en": "What are you thinking about right now?",
+          "kr": "지금 무슨 생각을 하고 있어요?",
+          "pron": "왓 아 유 띵킹 어바웃 라이트 나우?",
+          "keywords": [
+            "think about 무엇에 대해 생각하다",
+            "right now 지금 당장"
+          ]
+        },
+        {
+          "en": "What are you talking about?",
+          "kr": "무슨 얘기를 하고 있어요?",
+          "pron": "왓 아 유 토킹 어바웃?",
+          "keywords": [
+            "talk about 무엇에 대해 이야기하다"
+          ]
+        },
+        {
+          "en": "What are you doing with your child?",
+          "kr": "아이와 함께 뭐 하고 있어요?",
+          "pron": "왓 아 유 두잉 위드 유어 차일드?",
+          "keywords": [
+            "child 아이"
+          ]
+        },
+        {
+          "en": "What are you eating every morning?",
+          "kr": "아침마다 뭘 그렇게 챙겨 먹고 있어요?",
+          "pron": "왓 아 유 이팅 에브리 모닝?",
+          "keywords": [
+            "eat 먹다",
+            "every morning 아침마다"
+          ]
+        },
+        {
+          "en": "What are you going to wear today?",
+          "kr": "오늘 뭐 입을 거예요?",
+          "pron": "왓 아 유 고잉 투 웨어 투데이?",
+          "keywords": [
+            "wear 입다"
+          ]
+        },
+        {
+          "en": "What are you going to do this weekend?",
+          "kr": "주말에 뭐 할 거예요?",
+          "pron": "왓 아 유 고잉 투 두 디스 위켄드?",
+          "keywords": [
+            "this weekend 이번 주말"
+          ]
+        },
+        {
+          "en": "What are you going to eat for lunch?",
+          "kr": "점심으로 뭐 먹을 거예요?",
+          "pron": "왓 아 유 고잉 투 잇 포 런치?",
+          "keywords": [
+            "eat 먹다",
+            "lunch 점심"
+          ]
+        },
+        {
+          "en": "What are you going to watch tonight?",
+          "kr": "오늘 밤에 뭐 볼 거예요?",
+          "pron": "왓 아 유 고잉 투 와치 투나잇?",
+          "keywords": [
+            "watch 보다",
+            "tonight 오늘 밤"
+          ]
+        },
+        {
+          "en": "What are you going to get your wife?",
+          "kr": "아내에게 뭘 선물할 거예요?",
+          "pron": "왓 아 유 고잉 투 겟 유어 와이프?",
+          "keywords": [
+            "get 사 주다, 구하다",
+            "wife 아내"
+          ]
+        },
+        {
+          "en": "What are you going to get your parents?",
+          "kr": "부모님께 뭘 선물할 거예요?",
+          "pron": "왓 아 유 고잉 투 겟 유어 페어런츠?",
+          "keywords": [
+            "parents 부모님"
+          ]
+        },
+        {
+          "en": "What are you planning to do this vacation?",
+          "kr": "이번 휴가에 뭐 할 계획이에요?",
+          "pron": "왓 아 유 플래닝 투 두 디스 베이케이션?",
+          "keywords": [
+            "plan to 뭐뭐할 계획이다",
+            "vacation 휴가"
+          ]
+        },
+        {
+          "en": "What are you trying to do?",
+          "kr": "뭘 하려고 하는 거예요?",
+          "pron": "왓 아 유 트라잉 투 두?",
+          "keywords": [
+            "try to 뭐뭐하려고 하다"
+          ]
+        },
+        {
+          "en": "What are you laughing at?",
+          "kr": "뭘 그렇게 웃고 있어요?",
+          "pron": "왓 아 유 래핑 앳?",
+          "keywords": [
+            "laugh at 무엇을 보고 웃다"
+          ]
+        },
+        {
+          "en": "What are you whispering about?",
+          "kr": "뭘 그렇게 속닥거리고 있어요?",
+          "pron": "왓 아 유 위스퍼링 어바웃?",
+          "keywords": [
+            "whisper 속삭이다"
+          ]
+        },
+        {
+          "en": "What are you rushing for?",
+          "kr": "뭘 그렇게 서두르고 있어요?",
+          "pron": "왓 아 유 러싱 포?",
+          "keywords": [
+            "rush 서두르다"
+          ]
+        },
+        {
+          "en": "What are you so worried about?",
+          "kr": "뭐가 그렇게 걱정돼요?",
+          "pron": "왓 아 유 소 워리드 어바웃?",
+          "keywords": [
+            "so 그렇게",
+            "worried about 무엇을 걱정하는"
+          ]
+        },
+        {
+          "en": "What are you interested in these days?",
+          "kr": "요즘 뭐에 관심이 있어요?",
+          "pron": "왓 아 유 인터레스티드 인 디즈 데이즈?",
+          "keywords": [
+            "interested in 무엇에 관심 있는"
+          ]
+        },
+        {
+          "en": "What are you most looking forward to?",
+          "kr": "당신은 뭐가 제일 기대돼요?",
+          "pron": "왓 아 유 모스트 루킹 포워드 투?",
+          "keywords": [
+            "look forward to 무엇을 기대하다",
+            "most 가장, 제일"
+          ]
+        },
+        {
+          "en": "What are you going to do after work?",
+          "kr": "퇴근하고 집에 가서 뭐 할 거예요?",
+          "pron": "왓 아 유 고잉 투 두 애프터 워크?",
+          "keywords": [
+            "after work 퇴근 후에"
+          ]
+        },
+        {
+          "en": "What are you going to do when you get paid?",
+          "kr": "월급 받으면 뭐 할 거예요?",
+          "pron": "왓 아 유 고잉 투 두 웬 유 겟 페이드?",
+          "keywords": [
+            "when you get paid 월급을 받을 때"
+          ]
+        }
+      ]
+    }
+  ]
+}
