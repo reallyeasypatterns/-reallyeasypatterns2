@@ -1,0 +1,274 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>장소나 물건이 어디에 있는지 \n물어볼 때 사용</color>하는 \n<color>Where is 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Where is ~?",
+      "pattern_kr": "~은 어디예요? / ~은 어디에 있어요?",
+      "pattern_highlight": "Where is",
+      "sentences": [
+        {
+          "en": "Where is the bathroom?",
+          "kr": "화장실은 어디예요?",
+          "pron": "웨어 이즈 더 배스룸?",
+          "keywords": [
+            "bathroom 화장실"
+          ]
+        },
+        {
+          "en": "Where is the exit?",
+          "kr": "출구는 어디예요?",
+          "pron": "웨어 이즈 디 엑싯?",
+          "keywords": [
+            "exit 출구"
+          ]
+        },
+        {
+          "en": "Where is the bank?",
+          "kr": "은행은 어디에 있어요?",
+          "pron": "웨어 이즈 더 뱅크?",
+          "keywords": [
+            "bank 은행"
+          ]
+        },
+        {
+          "en": "Where is the elevator?",
+          "kr": "엘리베이터는 어디에 있어요?",
+          "pron": "웨어 이즈 디 엘리베이터?",
+          "keywords": [
+            "elevator 엘리베이터"
+          ]
+        },
+        {
+          "en": "Where is the post office?",
+          "kr": "우체국은 어디에 있어요?",
+          "pron": "웨어 이즈 더 포스트 오피스?",
+          "keywords": [
+            "post office 우체국"
+          ]
+        },
+        {
+          "en": "Where is my seat?",
+          "kr": "제 자리는 어디예요?",
+          "pron": "웨어 이즈 마이 싯?",
+          "keywords": [
+            "seat 좌석"
+          ]
+        },
+        {
+          "en": "Where is the remote control?",
+          "kr": "리모컨은 어디에 있어요?",
+          "pron": "웨어 이즈 더 리모트 컨트롤?",
+          "keywords": [
+            "remote control 리모컨"
+          ]
+        },
+        {
+          "en": "Where is the charger?",
+          "kr": "충전기는 어디에 있어요?",
+          "pron": "웨어 이즈 더 차저?",
+          "keywords": [
+            "charger 충전기"
+          ]
+        },
+        {
+          "en": "Where is the umbrella?",
+          "kr": "우산은 어디에 있어요?",
+          "pron": "웨어 이즈 디 엄브렐러?",
+          "keywords": [
+            "umbrella 우산"
+          ]
+        },
+        {
+          "en": "Where is my passport?",
+          "kr": "여권은 어디에 있어요?",
+          "pron": "웨어 이즈 마이 패스포트?",
+          "keywords": [
+            "passport 여권"
+          ]
+        },
+        {
+          "en": "Where is my glasses?",
+          "kr": "제 안경은 어디에 있어요?",
+          "pron": "웨어 이즈 마이 글래시즈?",
+          "keywords": [
+            "glasses 안경"
+          ]
+        },
+        {
+          "en": "Where is the parking lot?",
+          "kr": "주차장은 어디예요?",
+          "pron": "웨어 이즈 더 파킹 랏?",
+          "keywords": [
+            "parking lot 주차장"
+          ]
+        },
+        {
+          "en": "Where is the subway station?",
+          "kr": "지하철역은 어디예요?",
+          "pron": "웨어 이즈 더 서브웨이 스테이션?",
+          "keywords": [
+            "subway station 지하철역"
+          ]
+        },
+        {
+          "en": "Where is the bus stop?",
+          "kr": "버스 정류장은 어디예요?",
+          "pron": "웨어 이즈 더 버스 스탑?",
+          "keywords": [
+            "bus stop 버스 정류장"
+          ]
+        },
+        {
+          "en": "Where is the convenience store?",
+          "kr": "편의점은 어디에 있어요?",
+          "pron": "웨어 이즈 더 컨비니언스 스토어?",
+          "keywords": [
+            "convenience store 편의점"
+          ]
+        },
+        {
+          "en": "Where is the cashier?",
+          "kr": "계산대는 어디에 있어요?",
+          "pron": "웨어 이즈 더 캐셔?",
+          "keywords": [
+            "cashier 계산대"
+          ]
+        },
+        {
+          "en": "Where is the ramen?",
+          "kr": "라면이 어디에 있어요?",
+          "pron": "웨어 이즈 더 라멘?",
+          "keywords": [
+            "ramen 라면"
+          ]
+        },
+        {
+          "en": "Where is the ticket office?",
+          "kr": "매표소는 어디에 있어요?",
+          "pron": "웨어 이즈 더 티켓 오피스?",
+          "keywords": [
+            "ticket office 매표소"
+          ]
+        },
+        {
+          "en": "Where is the emergency exit?",
+          "kr": "비상구는 어디예요?",
+          "pron": "웨어 이즈 디 이머전시 엑싯?",
+          "keywords": [
+            "emergency exit 비상구"
+          ]
+        },
+        {
+          "en": "Where is the taxi stand?",
+          "kr": "택시 승강장은 어디예요?",
+          "pron": "웨어 이즈 더 택시 스탠드?",
+          "keywords": [
+            "taxi stand 택시 승강장"
+          ]
+        },
+        {
+          "en": "Where is the fitting room?",
+          "kr": "탈의실은 어디예요?",
+          "pron": "웨어 이즈 더 피팅 룸?",
+          "keywords": [
+            "fitting room 탈의실"
+          ]
+        },
+        {
+          "en": "Where is your office?",
+          "kr": "당신의 사무실은 어디예요?",
+          "pron": "웨어 이즈 유어 오피스?",
+          "keywords": [
+            "office 사무실"
+          ]
+        },
+        {
+          "en": "Where is the information desk?",
+          "kr": "안내 데스크는 어디예요?",
+          "pron": "웨어 이즈 디 인포메이션 데스크?",
+          "keywords": [
+            "information desk 안내 데스크"
+          ]
+        },
+        {
+          "en": "Where is the check-in counter?",
+          "kr": "체크인 카운터는 어디예요?",
+          "pron": "웨어 이즈 더 체크인 카운터?",
+          "keywords": [
+            "check-in counter 체크인 카운터"
+          ]
+        },
+        {
+          "en": "Where is the nearest pharmacy?",
+          "kr": "가장 가까운 약국은 어디예요?",
+          "pron": "웨어 이즈 더 니어리스트 파머시?",
+          "keywords": [
+            "nearest 가장 가까운",
+            "pharmacy 약국"
+          ]
+        },
+        {
+          "en": "Where is the meeting place today?",
+          "kr": "오늘 모임 장소는 어디예요?",
+          "pron": "웨어 이즈 더 미팅 플레이스 투데이?",
+          "keywords": [
+            "meeting place 모임 장소"
+          ]
+        },
+        {
+          "en": "Where is the baggage claim?",
+          "kr": "수하물 찾는 곳은 어디예요?",
+          "pron": "웨어 이즈 더 배기지 클레임?",
+          "keywords": [
+            "baggage claim 수하물 찾는 곳"
+          ]
+        },
+        {
+          "en": "Where is the produce section?",
+          "kr": "청과물 코너는 어디에 있어요?",
+          "pron": "웨어 이즈 더 프로듀스 섹션?",
+          "keywords": [
+            "produce section 청과물 코너"
+          ]
+        },
+        {
+          "en": "Where is the nearest subway exit?",
+          "kr": "제일 가까운 지하철 출구는 어디예요?",
+          "pron": "웨어 이즈 더 니어리스트 서브웨이 엑싯?",
+          "keywords": [
+            "subway exit 지하철 출구"
+          ]
+        },
+        {
+          "en": "Where is the outfit I'm going to wear today?",
+          "kr": "오늘 입을 의상은 어디에 있어요?",
+          "pron": "웨어 이즈 디 아웃핏 아임 고잉 투 웨어 투데이?",
+          "keywords": [
+            "outfit 옷차림",
+            "wear 입다"
+          ]
+        }
+      ]
+    }
+  ]
+}
