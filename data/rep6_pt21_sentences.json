@@ -1,0 +1,281 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>무언가를 \n언제 하는지 물어볼 때 사용</color>하는 \n<color>When do you 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "When do you ~?",
+      "pattern_kr": "언제 ~해요?",
+      "pattern_highlight": "When do you",
+      "sentences": [
+        {
+          "en": "When do you study?",
+          "kr": "언제 공부해요?",
+          "pron": "웬 두 유 스터디?",
+          "keywords": [
+            "study 공부하다"
+          ]
+        },
+        {
+          "en": "When do you cook?",
+          "kr": "언제 요리해요?",
+          "pron": "웬 두 유 쿡?",
+          "keywords": [
+            "cook 요리하다"
+          ]
+        },
+        {
+          "en": "When do you clean?",
+          "kr": "언제 청소해요?",
+          "pron": "웬 두 유 클린?",
+          "keywords": [
+            "clean 청소하다"
+          ]
+        },
+        {
+          "en": "When do you exercise?",
+          "kr": "언제 운동해요?",
+          "pron": "웬 두 유 엑서사이즈?",
+          "keywords": [
+            "exercise 운동하다"
+          ]
+        },
+        {
+          "en": "When do you reply?",
+          "kr": "언제 답장해요?",
+          "pron": "웬 두 유 리플라이?",
+          "keywords": [
+            "reply 답장하다"
+          ]
+        },
+        {
+          "en": "When do you arrive?",
+          "kr": "언제 도착해요?",
+          "pron": "웬 두 유 어라이브?",
+          "keywords": [
+            "arrive 도착하다"
+          ]
+        },
+        {
+          "en": "When do you read books?",
+          "kr": "언제 책을 읽어요?",
+          "pron": "웬 두 유 리드 북스?",
+          "keywords": [
+            "read 읽다",
+            "books 책들"
+          ]
+        },
+        {
+          "en": "When do you leave home?",
+          "kr": "언제 집을 나서요?",
+          "pron": "웬 두 유 리브 홈?",
+          "keywords": [
+            "leave home 집을 나서다"
+          ]
+        },
+        {
+          "en": "When do you eat breakfast?",
+          "kr": "언제 아침을 먹어요?",
+          "pron": "웬 두 유 잇 브렉퍼스트?",
+          "keywords": [
+            "eat 먹다",
+            "breakfast 아침 식사"
+          ]
+        },
+        {
+          "en": "When do you have lunch?",
+          "kr": "언제 점심을 먹어요?",
+          "pron": "웬 두 유 해브 런치?",
+          "keywords": [
+            "have lunch 점심을 먹다"
+          ]
+        },
+        {
+          "en": "When do you come back?",
+          "kr": "언제 돌아와요?",
+          "pron": "웬 두 유 컴 백?",
+          "keywords": [
+            "come back 돌아오다"
+          ]
+        },
+        {
+          "en": "When do you start work?",
+          "kr": "언제 일을 시작해요?",
+          "pron": "웬 두 유 스타트 워크?",
+          "keywords": [
+            "start work 일을 시작하다"
+          ]
+        },
+        {
+          "en": "When do you go to bed?",
+          "kr": "언제 잠자리에 들어요?",
+          "pron": "웬 두 유 고 투 베드?",
+          "keywords": [
+            "go to bed 잠자리에 들다"
+          ]
+        },
+        {
+          "en": "When do you go to work?",
+          "kr": "언제 출근해요?",
+          "pron": "웬 두 유 고 투 워크?",
+          "keywords": [
+            "go to work 출근하다"
+          ]
+        },
+        {
+          "en": "When do you need help?",
+          "kr": "언제 도움이 필요해요?",
+          "pron": "웬 두 유 니드 헬프?",
+          "keywords": [
+            "need help 도움이 필요하다"
+          ]
+        },
+        {
+          "en": "When do you have time?",
+          "kr": "언제 시간이 나요?",
+          "pron": "웬 두 유 해브 타임?",
+          "keywords": [
+            "have time 시간이 있다"
+          ]
+        },
+        {
+          "en": "When do you take a walk?",
+          "kr": "언제 산책해요?",
+          "pron": "웬 두 유 테이크 어 워크?",
+          "keywords": [
+            "take a walk 산책하다"
+          ]
+        },
+        {
+          "en": "When do you meet your friends?",
+          "kr": "언제 친구들을 만나요?",
+          "pron": "웬 두 유 미트 유어 프렌즈?",
+          "keywords": [
+            "meet 만나다",
+            "friends 친구들"
+          ]
+        },
+        {
+          "en": "When do you feel tired?",
+          "kr": "언제 피곤함을 느껴요?",
+          "pron": "웬 두 유 필 타이어드?",
+          "keywords": [
+            "feel tired 피곤함을 느끼다"
+          ]
+        },
+        {
+          "en": "When do you feel nervous?",
+          "kr": "언제 긴장돼요?",
+          "pron": "웬 두 유 필 너버스?",
+          "keywords": [
+            "feel nervous 긴장감을 느끼다"
+          ]
+        },
+        {
+          "en": "When do you feel relaxed?",
+          "kr": "언제 마음이 편안해져요?",
+          "pron": "웬 두 유 필 릴랙스트?",
+          "keywords": [
+            "feel relaxed 편안함을 느끼다"
+          ]
+        },
+        {
+          "en": "When do you go on vacation?",
+          "kr": "언제 휴가를 가요?",
+          "pron": "웬 두 유 고 온 베이케이션?",
+          "keywords": [
+            "go on vacation 휴가를 가다"
+          ]
+        },
+        {
+          "en": "When do you get off work?",
+          "kr": "언제 퇴근해요?",
+          "pron": "웬 두 유 겟 오프 워크?",
+          "keywords": [
+            "get off work 퇴근하다"
+          ]
+        },
+        {
+          "en": "When do you practice English?",
+          "kr": "언제 영어를 연습해요?",
+          "pron": "웬 두 유 프랙티스 잉글리시?",
+          "keywords": [
+            "practice 연습하다",
+            "English 영어"
+          ]
+        },
+        {
+          "en": "When do you finish your homework?",
+          "kr": "언제 숙제를 끝내요?",
+          "pron": "웬 두 유 피니시 유어 홈워크?",
+          "keywords": [
+            "finish 끝내다",
+            "homework 숙제"
+          ]
+        },
+        {
+          "en": "When do you go grocery shopping?",
+          "kr": "언제 장을 봐요?",
+          "pron": "웬 두 유 고 그로서리 쇼핑?",
+          "keywords": [
+            "go grocery shopping 장을 보다"
+          ]
+        },
+        {
+          "en": "When do you pick up your kids?",
+          "kr": "언제 아이들을 데리러 가요?",
+          "pron": "웬 두 유 픽 업 유어 키즈?",
+          "keywords": [
+            "pick up 데리러 가다",
+            "kids 아이들"
+          ]
+        },
+        {
+          "en": "When do you focus best?",
+          "kr": "언제 가장 집중이 잘돼요?",
+          "pron": "웬 두 유 포커스 베스트?",
+          "keywords": [
+            "focus 집중하다",
+            "best 가장 잘"
+          ]
+        },
+        {
+          "en": "When do you feel the happiest?",
+          "kr": "언제 가장 행복해요?",
+          "pron": "웬 두 유 필 더 해피어스트?",
+          "keywords": [
+            "feel the happiest 가장 행복하다고 느끼다"
+          ]
+        },
+        {
+          "en": "When do you usually get up?",
+          "kr": "보통 언제 일어나요?",
+          "pron": "웬 두 유 유주얼리 겟 업?",
+          "keywords": [
+            "usually 보통",
+            "get up 일어나다"
+          ]
+        }
+      ]
+    }
+  ]
+}

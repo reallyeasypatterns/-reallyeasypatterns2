@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>과거에 한 행동의 이유를 \n물어볼 때 사용</color>하는 \n<color>Why did you 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Why did you ~?",
+      "pattern_kr": "왜 ~했어요?",
+      "pattern_highlight": "Why did you",
+      "sentences": [
+        {
+          "en": "Why did you start studying English?",
+          "kr": "왜 영어 공부를 시작했어요?",
+          "pron": "와이 디드 유 스타트 스터딩 잉글리시?",
+          "keywords": ["start 시작하다", "study 공부하다", "English 영어"]
+        },
+        {
+          "en": "Why did you wake up so early?",
+          "kr": "왜 그렇게 일찍 일어났어요?",
+          "pron": "와이 디드 유 웨이크 업 쏘 얼리?",
+          "keywords": ["wake up 일어나다", "early 일찍"]
+        },
+        {
+          "en": "Why did you choose that book?",
+          "kr": "왜 그 책을 골랐어요?",
+          "pron": "와이 디드 유 추즈 댓 북?",
+          "keywords": ["choose 고르다", "book 책"]
+        },
+        {
+          "en": "Why did you decide to move?",
+          "kr": "왜 이사를 가기로 했어요?",
+          "pron": "와이 디드 유 디사이드 투 무브?",
+          "keywords": ["decide to ~하기로 결정하다", "move 이사하다"]
+        },
+        {
+          "en": "Why did you not come to the gathering yesterday?",
+          "kr": "왜 어제 모임에 오지 않았어요?",
+          "pron": "와이 디드 유 낫 컴 투 더 개더링 예스터데이?",
+          "keywords": ["come 오다", "gathering 모임", "yesterday 어제"]
+        },
+        {
+          "en": "Why did you say that?",
+          "kr": "왜 그렇게 말했어요?",
+          "pron": "와이 디드 유 세이 댓?",
+          "keywords": ["say 말하다"]
+        },
+        {
+          "en": "Why did you watch that movie again?",
+          "kr": "왜 그 영화를 다시 봤어요?",
+          "pron": "와이 디드 유 워치 댓 무비 어게인?",
+          "keywords": ["watch 보다", "movie 영화", "again 다시"]
+        },
+        {
+          "en": "Why did you arrive late?",
+          "kr": "왜 늦게 도착했어요?",
+          "pron": "와이 디드 유 어라이브 레이트?",
+          "keywords": ["arrive 도착하다", "late 늦게"]
+        },
+        {
+          "en": "Why did you ask that question?",
+          "kr": "왜 그런 질문을 했어요?",
+          "pron": "와이 디드 유 애스크 댓 퀘스천?",
+          "keywords": ["ask 묻다", "question 질문"]
+        },
+        {
+          "en": "Why did you change your plan?",
+          "kr": "왜 계획을 바꿨어요?",
+          "pron": "와이 디드 유 체인지 유어 플랜?",
+          "keywords": ["change 바꾸다", "plan 계획"]
+        },
+        {
+          "en": "Why did you cancel the appointment?",
+          "kr": "왜 약속을 취소했어요?",
+          "pron": "와이 디드 유 캔슬 디 어포인트먼트?",
+          "keywords": ["cancel 취소하다", "appointment 약속"]
+        },
+        {
+          "en": "Why did you recommend that restaurant?",
+          "kr": "왜 그 식당을 추천했어요?",
+          "pron": "와이 디드 유 레커멘드 댓 레스토랑?",
+          "keywords": ["recommend 추천하다", "restaurant 식당"]
+        },
+        {
+          "en": "Why did you not tell me the truth?",
+          "kr": "왜 그 사실을 알려 주지 않았어요?",
+          "pron": "와이 디드 유 낫 텔 미 더 트루스?",
+          "keywords": ["tell 말해 주다", "truth 사실"]
+        },
+        {
+          "en": "Why did you choose this color?",
+          "kr": "왜 이 색깔을 선택했어요?",
+          "pron": "와이 디드 유 추즈 디스 컬러?",
+          "keywords": ["choose 고르다", "color 색깔"]
+        },
+        {
+          "en": "Why did you start drawing?",
+          "kr": "왜 그림을 그리기 시작했어요?",
+          "pron": "와이 디드 유 스타트 드로잉?",
+          "keywords": ["start 시작하다", "draw 그리다"]
+        },
+        {
+          "en": "Why did you turn off the light?",
+          "kr": "왜 불을 껐어요?",
+          "pron": "와이 디드 유 턴 오프 더 라이트?",
+          "keywords": ["turn off 끄다", "light 불"]
+        },
+        {
+          "en": "Why did you take the bus instead of the train?",
+          "kr": "왜 기차 대신 버스를 탔어요?",
+          "pron": "와이 디드 유 테이크 더 버스 인스테드 오브 더 트레인?",
+          "keywords": ["take 타다", "bus 버스", "instead of ~ 대신에"]
+        },
+        {
+          "en": "Why did you cancel the trip?",
+          "kr": "왜 여행을 취소했어요?",
+          "pron": "와이 디드 유 캔슬 더 트립?",
+          "keywords": ["cancel 취소하다", "trip 여행"]
+        },
+        {
+          "en": "Why did you delete the photo?",
+          "kr": "왜 사진을 지웠어요?",
+          "pron": "와이 디드 유 딜리트 더 포토?",
+          "keywords": ["delete 지우다", "photo 사진"]
+        },
+        {
+          "en": "Why did you hang up the phone?",
+          "kr": "왜 전화를 끊었어요?",
+          "pron": "와이 디드 유 행 업 더 폰?",
+          "keywords": ["hang up 끊다", "phone 전화"]
+        },
+        {
+          "en": "Why did you not attend the meeting?",
+          "kr": "왜 회의에 참석하지 않았어요?",
+          "pron": "와이 디드 유 낫 어텐드 더 미팅?",
+          "keywords": ["attend 참석하다", "meeting 회의"]
+        },
+        {
+          "en": "Why did you pick that song?",
+          "kr": "왜 그 노래를 골랐어요?",
+          "pron": "와이 디드 유 픽 댓 쏭?",
+          "keywords": ["pick 고르다", "song 노래"]
+        },
+        {
+          "en": "Why did you use this method?",
+          "kr": "왜 이 방법을 사용했어요?",
+          "pron": "와이 디드 유 유즈 디스 메서드?",
+          "keywords": ["use 사용하다", "method 방법"]
+        },
+        {
+          "en": "Why did you work on the weekend?",
+          "kr": "왜 주말에 일했어요?",
+          "pron": "와이 디드 유 워크 온 더 위켄드?",
+          "keywords": ["work 일하다", "weekend 주말"]
+        },
+        {
+          "en": "Why did you apologize to your friend?",
+          "kr": "왜 친구에게 사과했어요?",
+          "pron": "와이 디드 유 어폴로자이즈 투 유어 프렌드?",
+          "keywords": ["apologize 사과하다", "friend 친구"]
+        },
+        {
+          "en": "Why did you start writing a diary every day?",
+          "kr": "왜 매일 일기를 쓰기 시작했어요?",
+          "pron": "와이 디드 유 스타트 라이팅 어 다이어리 에브리 데이?",
+          "keywords": ["write 쓰다", "diary 일기", "every day 매일"]
+        },
+        {
+          "en": "Why did you go up the stairs?",
+          "kr": "왜 계단으로 올라갔어요?",
+          "pron": "와이 디드 유 고 업 더 스테어즈?",
+          "keywords": ["go up 올라가다", "stairs 계단"]
+        },
+        {
+          "en": "Why did you drink tea instead of coffee?",
+          "kr": "왜 커피 대신 차를 마셨어요?",
+          "pron": "와이 디드 유 드링크 티 인스테드 오브 커피?",
+          "keywords": ["drink 마시다", "tea 차", "instead of ~ 대신에"]
+        },
+        {
+          "en": "Why did you give up on that?",
+          "kr": "왜 그 일을 포기했어요?",
+          "pron": "와이 디드 유 기브 업 온 댓?",
+          "keywords": ["give up 포기하다"]
+        },
+        {
+          "en": "Why did you leave that city?",
+          "kr": "왜 그 도시를 떠났어요?",
+          "pron": "와이 디드 유 리브 댓 시티?",
+          "keywords": ["leave 떠나다", "city 도시"]
+        }
+      ]
+    }
+  ]
+}
