@@ -35,12 +35,22 @@
         · 검색 결과 <strong id="resultCount">0</strong>개
       </p>
 
+      <!-- 로딩 상태 영역 추가 -->
+      <div id="loadingState" class="loading-state" hidden>
+        <div class="spinner" aria-hidden="true"></div>
+        <p id="loadingText" class="loading-text">학습 자료를 불러오는 중...</p>
+        <div class="progress-track">
+          <div id="loadingBar" class="progress-bar"></div>
+        </div>
+      </div>
+
       <div id="patternList" class="pattern-list"></div>
 
       <p id="emptyState" class="empty-state" hidden>
         등록된 학습 자료가 없거나 검색 결과가 없습니다.
       </p>
     </section>
+
 
   </main>
 
