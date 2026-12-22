@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>함께 무언가를 하자고 \n제안할 때 사용</color>하는 \n<color>Let's 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Let's ~",
+      "pattern_kr": "~해요",
+      "pattern_highlight": "Let's",
+      "sentences": [
+        {
+          "en": "Let's start together.",
+          "kr": "같이 시작해요.",
+          "pron": "렛츠 스타트 투게더",
+          "keywords": ["start 시작하다", "together 함께"]
+        },
+        {
+          "en": "Let's leave now.",
+          "kr": "이제 출발해요.",
+          "pron": "렛츠 리브 나우",
+          "keywords": ["leave 떠나다", "now 지금"]
+        },
+        {
+          "en": "Let's take a short break.",
+          "kr": "잠깐 쉬어요.",
+          "pron": "렛츠 테이크 어 쇼트 브레이크",
+          "keywords": ["take a break 잠깐 쉬다"]
+        },
+        {
+          "en": "Let's take a picture.",
+          "kr": "사진 찍어요.",
+          "pron": "렛츠 테이크 어 픽처",
+          "keywords": ["take a picture 사진을 찍다"]
+        },
+        {
+          "en": "Let's close the door.",
+          "kr": "문 닫아요.",
+          "pron": "렛츠 클로즈 더 도어",
+          "keywords": ["close 닫다", "door 문"]
+        },
+        {
+          "en": "Let's take a taxi.",
+          "kr": "택시 타요.",
+          "pron": "렛츠 테이크 어 택시",
+          "keywords": ["take 타다", "taxi 택시"]
+        },
+        {
+          "en": "Let's listen to music.",
+          "kr": "음악 들어요.",
+          "pron": "렛츠 리슨 투 뮤직",
+          "keywords": ["listen to ~을 듣다", "music 음악"]
+        },
+        {
+          "en": "Let's try again.",
+          "kr": "다시 해 봐요.",
+          "pron": "렛츠 트라이 어게인",
+          "keywords": ["try 시도하다", "again 다시"]
+        },
+        {
+          "en": "Let's wrap it up now.",
+          "kr": "이제 마무리해요.",
+          "pron": "렛츠 랩 잇 업 나우",
+          "keywords": ["wrap up 마무리하다", "now 지금"]
+        },
+        {
+          "en": "Let's walk slowly.",
+          "kr": "천천히 걸어요.",
+          "pron": "렛츠 워크 슬로울리",
+          "keywords": ["walk 걷다", "slowly 천천히"]
+        },
+        {
+          "en": "Let's go quickly.",
+          "kr": "빨리 가요.",
+          "pron": "렛츠 고 퀵클리",
+          "keywords": ["go 가다", "quickly 빨리"]
+        },
+        {
+          "en": "Let's sit down for a moment.",
+          "kr": "잠깐 앉아요.",
+          "pron": "렛츠 싯 다운 포 어 모먼트",
+          "keywords": ["sit down 앉다", "for a moment 잠깐 동안"]
+        },
+        {
+          "en": "Let's go to bed early.",
+          "kr": "일찍 자요.",
+          "pron": "렛츠 고 투 베드 얼리",
+          "keywords": ["go to bed 자러 가다", "early 일찍"]
+        },
+        {
+          "en": "Let's help each other.",
+          "kr": "서로 도와요.",
+          "pron": "렛츠 헬프 이치 아더",
+          "keywords": ["help 돕다", "each other 서로"]
+        },
+        {
+          "en": "Let's have lunch together.",
+          "kr": "같이 점심 먹어요.",
+          "pron": "렛츠 해브 런치 투게더",
+          "keywords": ["have lunch 점심을 먹다", "together 함께"]
+        },
+        {
+          "en": "Let's watch a movie.",
+          "kr": "영화 한 편 봐요.",
+          "pron": "렛츠 워치 어 무비",
+          "keywords": ["watch 보다", "movie 영화"]
+        },
+        {
+          "en": "Let's study English together.",
+          "kr": "같이 영어 공부해요.",
+          "pron": "렛츠 스터디 잉글리시 투게더",
+          "keywords": ["study 공부하다", "English 영어", "together 함께"]
+        },
+        {
+          "en": "Let's have a cup of coffee.",
+          "kr": "커피 한 잔 마셔요.",
+          "pron": "렛츠 해브 어 컵 오브 커피",
+          "keywords": ["a cup of ~ 한 잔", "coffee 커피"]
+        },
+        {
+          "en": "Let's meet here tomorrow.",
+          "kr": "내일 여기서 만나요.",
+          "pron": "렛츠 밋 히어 투머로우",
+          "keywords": ["meet 만나다", "here 여기서", "tomorrow 내일"]
+        },
+        {
+          "en": "Let's open the window and air out the room.",
+          "kr": "창문 열고 환기해요.",
+          "pron": "렛츠 오픈 더 윈도우 앤드 에어 아웃 더 룸",
+          "keywords": ["open 열다", "window 창문", "air out 환기하다"]
+        },
+        {
+          "en": "Let's cook dinner together.",
+          "kr": "같이 저녁 요리해요.",
+          "pron": "렛츠 쿡 디너 투게더",
+          "keywords": ["cook 요리하다", "dinner 저녁", "together 함께"]
+        },
+        {
+          "en": "Let's make a plan now.",
+          "kr": "지금 계획을 세워요.",
+          "pron": "렛츠 메이크 어 플랜 나우",
+          "keywords": ["make a plan 계획을 세우다", "now 지금"]
+        },
+        {
+          "en": "Let's go to the beach this weekend.",
+          "kr": "주말에 바다에 가요.",
+          "pron": "렛츠 고 투 더 비치 디스 위켄드",
+          "keywords": ["beach 해변", "this weekend 이번 주말"]
+        },
+        {
+          "en": "Let's finish our homework first.",
+          "kr": "숙제부터 끝내요.",
+          "pron": "렛츠 피니시 아워 홈워크 퍼스트",
+          "keywords": ["finish 끝내다", "homework 숙제", "first 먼저"]
+        },
+        {
+          "en": "Let's make a cake together.",
+          "kr": "같이 케이크 만들어요.",
+          "pron": "렛츠 메이크 어 케이크 투게더",
+          "keywords": ["make 만들다", "cake 케이크", "together 함께"]
+        },
+        {
+          "en": "Let's go by bus.",
+          "kr": "버스 타고 이동해요.",
+          "pron": "렛츠 고 바이 버스",
+          "keywords": ["go 가다", "by bus 버스로"]
+        },
+        {
+          "en": "Let's choose a gift together.",
+          "kr": "선물을 같이 골라요.",
+          "pron": "렛츠 추즈 어 기프트 투게더",
+          "keywords": ["choose 고르다", "gift 선물", "together 함께"]
+        },
+        {
+          "en": "Let's set a time for the appointment.",
+          "kr": "약속 시간을 정해요.",
+          "pron": "렛츠 셋 어 타임 포 디 어포인트먼트",
+          "keywords": ["set 정하다", "time 시간", "appointment 약속"]
+        },
+        {
+          "en": "Let's exercise together when we have time.",
+          "kr": "시간이 있을 때 같이 운동해요.",
+          "pron": "렛츠 엑서사이즈 투게더 웬 위 해브 타임",
+          "keywords": ["exercise 운동하다", "together 함께", "have time 시간이 있다"]
+        },
+        {
+          "en": "Let's not give up and try again, even if it's hard.",
+          "kr": "어려워도 포기하지 말고 다시 해 봐요.",
+          "pron": "렛츠 낫 기브 업 앤드 트라이 어게인 이븐 이프 잇츠 하드",
+          "keywords": ["give up 포기하다", "try again 다시 시도하다", "hard 어려운"]
+        }
+      ]
+    }
+  ]
+}
