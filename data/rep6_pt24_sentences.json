@@ -1,0 +1,213 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부하면</color> \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>일상 속 조언과 권유</color>를 \n<color>You should 패턴</color>으로 \n자연스럽게 표현하는 법을 알아볼게요.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "You should ~",
+      "pattern_kr": "~하세요",
+      "pattern_highlight": "You should",
+      "sentences": [
+        {
+          "en": "You should dress warmly.",
+          "kr": "따뜻하게 입으세요.",
+          "pron": "유 슈드 드레스 웜리",
+          "keywords": ["dress 옷을 입다", "warmly 따뜻하게"]
+        },
+        {
+          "en": "You should leave now.",
+          "kr": "지금 떠나야 해요.",
+          "pron": "유 슈드 리브 나우",
+          "keywords": ["leave 떠나다", "now 지금"]
+        },
+        {
+          "en": "You should call first.",
+          "kr": "먼저 전화해 보세요.",
+          "pron": "유 슈드 콜 퍼스트",
+          "keywords": ["call 전화하다", "first 먼저"]
+        },
+        {
+          "en": "You should eat breakfast.",
+          "kr": "아침은 꼭 챙겨 드세요.",
+          "pron": "유 슈드 잇 브렉퍼스트",
+          "keywords": ["eat 먹다", "breakfast 아침 식사"]
+        },
+        {
+          "en": "You should stay positive.",
+          "kr": "긍정적으로 지내세요.",
+          "pron": "유 슈드 스테이 파지티브",
+          "keywords": ["stay 지내다", "positive 긍정적인"]
+        },
+        {
+          "en": "You should exercise every day.",
+          "kr": "매일 운동하는 게 좋아요.",
+          "pron": "유 슈드 엑서사이즈 에브리 데이",
+          "keywords": ["exercise 운동하다", "every day 매일"]
+        },
+        {
+          "en": "You should bring an umbrella.",
+          "kr": "우산을 챙기세요.",
+          "pron": "유 슈드 브링 언 엄브렐라",
+          "keywords": ["bring 챙기다", "umbrella 우산"]
+        },
+        {
+          "en": "You should read this book.",
+          "kr": "이 책을 한번 읽어 보세요.",
+          "pron": "유 슈드 리드 디스 북",
+          "keywords": ["read 읽다", "book 책"]
+        },
+        {
+          "en": "You should watch this movie.",
+          "kr": "이 영화는 꼭 보세요.",
+          "pron": "유 슈드 와치 디스 무비",
+          "keywords": ["watch 보다", "movie 영화"]
+        },
+        {
+          "en": "You should leave a note.",
+          "kr": "메모를 남겨 두세요.",
+          "pron": "유 슈드 리브 어 노트",
+          "keywords": ["leave 남기다", "note 메모"]
+        },
+        {
+          "en": "You should keep your promises.",
+          "kr": "약속은 지키세요.",
+          "pron": "유 슈드 킵 유어 프라미시즈",
+          "keywords": ["keep 지키다", "promises 약속"]
+        },
+        {
+          "en": "You should write down your ideas.",
+          "kr": "생각을 글로 적어 보세요.",
+          "pron": "유 슈드 롸이트 다운 유어 아이디어즈",
+          "keywords": ["write down 적어 두다", "ideas 생각"]
+        },
+        {
+          "en": "You should meet new people.",
+          "kr": "새로운 사람들을 만나 보세요.",
+          "pron": "유 슈드 밋 뉴 피플",
+          "keywords": ["meet 만나다", "new people 새로운 사람들"]
+        },
+        {
+          "en": "You should get enough sleep.",
+          "kr": "충분히 자는 게 좋아요.",
+          "pron": "유 슈드 겟 이너프 슬립",
+          "keywords": ["get 취하다", "enough sleep 충분한 수면"]
+        },
+        {
+          "en": "You should ask your teacher.",
+          "kr": "선생님께 여쭤보세요.",
+          "pron": "유 슈드 애스크 유어 티처",
+          "keywords": ["ask 묻다", "teacher 선생님"]
+        },
+        {
+          "en": "You should read out loud.",
+          "kr": "소리 내어 읽어 보세요.",
+          "pron": "유 슈드 리드 아웃 라우드",
+          "keywords": ["read 읽다", "out loud 소리 내어"]
+        },
+        {
+          "en": "You should go to bed early.",
+          "kr": "일찍 자는 게 좋아요.",
+          "pron": "유 슈드 고우 투 베드 얼리",
+          "keywords": ["go to bed 잠자리에 들다", "early 일찍"]
+        },
+        {
+          "en": "You should take a short break.",
+          "kr": "잠깐 쉬세요.",
+          "pron": "유 슈드 테이크 어 쇼트 브레이크",
+          "keywords": ["take 취하다", "short break 짧은 휴식"]
+        },
+        {
+          "en": "You should practice English every day.",
+          "kr": "영어를 매일 연습하세요.",
+          "pron": "유 슈드 프랙티스 잉글리쉬 에브리 데이",
+          "keywords": ["practice 연습하다", "English 영어", "every day 매일"]
+        },
+        {
+          "en": "You should make a plan first.",
+          "kr": "계획부터 세우세요.",
+          "pron": "유 슈드 메이크 어 플랜 퍼스트",
+          "keywords": ["make 세우다", "plan 계획", "first 먼저"]
+        },
+        {
+          "en": "You should finish your homework first.",
+          "kr": "숙제부터 끝내세요.",
+          "pron": "유 슈드 피니쉬 유어 홈워크 퍼스트",
+          "keywords": ["finish 끝내다", "homework 숙제", "first 먼저"]
+        },
+        {
+          "en": "You should spend time with family.",
+          "kr": "가족과 시간을 보내세요.",
+          "pron": "유 슈드 스펜드 타임 위드 패밀리",
+          "keywords": ["spend 보내다", "time 시간", "family 가족"]
+        },
+        {
+          "en": "You should drink a lot of water.",
+          "kr": "물을 많이 마시는 게 좋아요.",
+          "pron": "유 슈드 드링크 어 랏 오브 워터",
+          "keywords": ["drink 마시다", "a lot of 많이", "water 물"]
+        },
+        {
+          "en": "You should ask your friend for help.",
+          "kr": "친구에게 도움을 청해 보세요.",
+          "pron": "유 슈드 애스크 유어 프렌드 포어 헬프",
+          "keywords": ["ask 묻다", "friend 친구", "ask for help 도움을 청하다"]
+        },
+        {
+          "en": "You should say what you really think.",
+          "kr": "생각을 솔직하게 말해 보세요.",
+          "pron": "유 슈드 세이 왓 유 리얼리 씽크",
+          "keywords": ["say 말하다", "really think 솔직한 생각"]
+        },
+        {
+          "en": "You should tell Santa your wish.",
+          "kr": "산타에게 소원을 빌어 보세요.",
+          "pron": "유 슈드 텔 샌터 유어 위시",
+          "keywords": ["tell 말하다", "Santa 산타", "wish 소원"]
+        },
+        {
+          "en": "You should prepare your Christmas gifts early.",
+          "kr": "크리스마스 선물을 미리 준비하세요.",
+          "pron": "유 슈드 프리페어 유어 크리스마스 기프트스 얼리",
+          "keywords": ["prepare 준비하다", "Christmas gifts 크리스마스 선물", "early 일찍"]
+        },
+        {
+          "en": "You should check the time before you leave.",
+          "kr": "출발하기 전에 시간을 확인하세요.",
+          "pron": "유 슈드 체크 더 타임 비포어 유 리브",
+          "keywords": ["check 확인하다", "time 시간", "before you leave 떠나기 전에"]
+        },
+        {
+          "en": "You should try again even if you fail.",
+          "kr": "실수해도 다시 도전해 보세요.",
+          "pron": "유 슈드 트라이 어겐 이븐 이프 유 페일",
+          "keywords": ["try 시도하다", "again 다시", "even if ~하더라도", "fail 실패하다"]
+        },
+        {
+          "en": "You should eat a lot of vegetables for your health.",
+          "kr": "건강을 위해 채소를 많이 드세요.",
+          "pron": "유 슈드 잇 어 랏 오브 베지터블즈 퍼 유어 헬스",
+          "keywords": ["eat 먹다", "a lot of 많이", "vegetables 채소", "for your health 건강을 위해"]
+        }
+      ]
+    }
+  ]
+}
