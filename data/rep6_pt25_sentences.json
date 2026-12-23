@@ -1,0 +1,289 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부하면</color> \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>상대방에게 정중하게 \n무언가를 권하거나 제안할 때 사용</color>하는 \n<color>Would you like 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Would you like ~?",
+      "pattern_kr": "~하시겠어요? / ~하실래요?",
+      "pattern_highlight": "Would you like",
+      "sentences": [
+        {
+          "en": "Would you like a cup of coffee?",
+          "kr": "커피 한 잔 하시겠어요?",
+          "pron": "우쥬 라이크 어 컵 오브 커피?",
+          "keywords": [
+            "a cup of coffee 커피 한 잔"
+          ]
+        },
+        {
+          "en": "Would you like a cup of tea?",
+          "kr": "차 한 잔 드시겠어요?",
+          "pron": "우쥬 라이크 어 컵 오브 티?",
+          "keywords": [
+            "a cup of tea 차 한 잔"
+          ]
+        },
+        {
+          "en": "Would you like some water?",
+          "kr": "물 좀 드시겠어요?",
+          "pron": "우쥬 라이크 썸 워터?",
+          "keywords": [
+            "some water 물"
+          ]
+        },
+        {
+          "en": "Would you like a piece of cake?",
+          "kr": "케이크 한 조각 드시겠어요?",
+          "pron": "우쥬 라이크 어 피스 오브 케이크?",
+          "keywords": [
+            "a piece of cake 케이크 한 조각"
+          ]
+        },
+        {
+          "en": "Would you like an apple?",
+          "kr": "사과 하나 드시겠어요?",
+          "pron": "우쥬 라이크 언 애플?",
+          "keywords": [
+            "an apple 사과"
+          ]
+        },
+        {
+          "en": "Would you like some warm soup?",
+          "kr": "따뜻한 수프를 드시겠어요?",
+          "pron": "우쥬 라이크 썸 웜 수프?",
+          "keywords": [
+            "warm soup 따뜻한 수프"
+          ]
+        },
+        {
+          "en": "Would you like to have lunch together?",
+          "kr": "점심 같이 드실래요?",
+          "pron": "우쥬 라이크 투 해브 런치 투게더?",
+          "keywords": [
+            "have lunch 점심을 먹다",
+            "together 함께"
+          ]
+        },
+        {
+          "en": "Would you like a sandwich?",
+          "kr": "샌드위치 하나 드시겠어요?",
+          "pron": "우쥬 라이크 어 샌드위치?",
+          "keywords": [
+            "a sandwich 샌드위치"
+          ]
+        },
+        {
+          "en": "Would you like some milk?",
+          "kr": "우유 좀 드시겠어요?",
+          "pron": "우쥬 라이크 썸 밀크?",
+          "keywords": [
+            "some milk 우유"
+          ]
+        },
+        {
+          "en": "Would you like noodles for dinner?",
+          "kr": "저녁 식사로 국수를 드시겠어요?",
+          "pron": "우쥬 라이크 누들즈 포 디너?",
+          "keywords": [
+            "noodles 국수",
+            "dinner 저녁 식사"
+          ]
+        },
+        {
+          "en": "Would you like to take a short break?",
+          "kr": "잠깐 쉬시겠어요?",
+          "pron": "우쥬 라이크 투 테이크 어 쇼트 브레이크?",
+          "keywords": [
+            "take a short break 잠깐 쉬다"
+          ]
+        },
+        {
+          "en": "Would you like to go for a walk?",
+          "kr": "산책하러 가실래요?",
+          "pron": "우쥬 라이크 투 고 포 어 워크?",
+          "keywords": [
+            "go for a walk 산책하러 가다"
+          ]
+        },
+        {
+          "en": "Would you like to watch a movie together?",
+          "kr": "같이 영화 보실래요?",
+          "pron": "우쥬 라이크 투 워치 어 무비 투게더?",
+          "keywords": [
+            "watch a movie 영화를 보다",
+            "together 함께"
+          ]
+        },
+        {
+          "en": "Would you like me to open the window?",
+          "kr": "창문을 열어 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 오픈 더 윈도우?",
+          "keywords": [
+            "open the window 창문을 열다"
+          ]
+        },
+        {
+          "en": "Would you like to listen to music?",
+          "kr": "음악을 들으시겠어요?",
+          "pron": "우쥬 라이크 투 리슨 투 뮤직?",
+          "keywords": [
+            "listen to music 음악을 듣다"
+          ]
+        },
+        {
+          "en": "Would you like to sit down for a moment?",
+          "kr": "잠깐 앉으시겠어요?",
+          "pron": "우쥬 라이크 투 싯 다운 포 어 모먼트?",
+          "keywords": [
+            "sit down 앉다",
+            "for a moment 잠시 동안"
+          ]
+        },
+        {
+          "en": "Would you like to go grocery shopping together?",
+          "kr": "함께 장보러 갈래요?",
+          "pron": "우쥬 라이크 투 고 그로서리 쇼핑 투게더?",
+          "keywords": [
+            "go grocery shopping 장보러 가다",
+            "together 함께"
+          ]
+        },
+        {
+          "en": "Would you like me to help you?",
+          "kr": "제가 도와드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 헬프 유?",
+          "keywords": [
+            "help 돕다"
+          ]
+        },
+        {
+          "en": "Would you like me to take a picture for you?",
+          "kr": "사진을 찍어 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 테이크 어 픽처 포 유?",
+          "keywords": [
+            "take a picture 사진을 찍다",
+            "for you 당신을 위해"
+          ]
+        },
+        {
+          "en": "Would you like me to drive you home?",
+          "kr": "집까지 태워 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 드라이브 유 홈?",
+          "keywords": [
+            "drive 차로 데려다주다",
+            "home 집"
+          ]
+        },
+        {
+          "en": "Would you like to read this book?",
+          "kr": "이 책을 읽어 보시겠어요?",
+          "pron": "우쥬 라이크 투 리드 디스 북?",
+          "keywords": [
+            "read 읽다"
+          ]
+        },
+        {
+          "en": "Would you like to try on these clothes?",
+          "kr": "이 옷을 입어 보시겠어요?",
+          "pron": "우쥬 라이크 투 트라이 온 디즈 클로우즈?",
+          "keywords": [
+            "try on 입어 보다",
+            "clothes 옷"
+          ]
+        },
+        {
+          "en": "Would you like me to show you another color?",
+          "kr": "다른 색상을 보여 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 쇼 유 어나더 컬러?",
+          "keywords": [
+            "show 보여 주다",
+            "another color 다른 색상"
+          ]
+        },
+        {
+          "en": "Would you like me to show you the menu?",
+          "kr": "메뉴를 보여 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 쇼 유 더 메뉴?",
+          "keywords": [
+            "show 보여 주다",
+            "menu 메뉴"
+          ]
+        },
+        {
+          "en": "Would you like me to wrap it up?",
+          "kr": "포장해 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 랩 잇 업?",
+          "keywords": [
+            "wrap up 포장하다"
+          ]
+        },
+        {
+          "en": "Would you like me to bring you a blanket?",
+          "kr": "담요를 가져다 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 브링 유 어 블랭킷?",
+          "keywords": [
+            "bring 가져오다",
+            "blanket 담요"
+          ]
+        },
+        {
+          "en": "Would you like me to carry your bags?",
+          "kr": "짐을 들어 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 캐리 유어 백즈?",
+          "keywords": [
+            "carry 들다",
+            "bags 가방들"
+          ]
+        },
+        {
+          "en": "Would you like me to call a taxi?",
+          "kr": "택시를 불러 드려도 될까요?",
+          "pron": "우쥬 라이크 미 투 콜 어 택시?",
+          "keywords": [
+            "call 부르다",
+            "taxi 택시"
+          ]
+        },
+        {
+          "en": "Would you like to come to the Christmas party?",
+          "kr": "크리스마스 파티에 오시겠어요?",
+          "pron": "우쥬 라이크 투 컴 투 더 크리스마스 파티?",
+          "keywords": [
+            "come to ~에 오다",
+            "Christmas party 크리스마스 파티"
+          ]
+        },
+        {
+          "en": "Would you like to spend time together this evening?",
+          "kr": "오늘 저녁에 함께 시간을 보내실래요?",
+          "pron": "우쥬 라이크 투 스펜드 타임 투게더 디스 이브닝?",
+          "keywords": [
+            "spend time 시간을 보내다",
+            "together 함께",
+            "this evening 오늘 저녁"
+          ]
+        }
+      ]
+    }
+  ]
+}
