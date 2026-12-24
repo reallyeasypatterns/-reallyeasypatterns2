@@ -1,0 +1,301 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>자신의 생각이나 판단을 \n말할 때 사용</color>하는 \n<color>I think I should 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I think I should ~",
+      "pattern_kr": "내 생각에는 ~해야 할 것 같아요",
+      "pattern_highlight": "I think I should",
+      "sentences": [
+        {
+          "en": "I think I should go to bed early tonight.",
+          "kr": "오늘은 일찍 자야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 고우 투 베드 얼리 투나잇.",
+          "keywords": [
+            "go to bed 잠자리에 들다",
+            "early 일찍",
+            "tonight 오늘 밤"
+          ]
+        },
+        {
+          "en": "I think I should eat breakfast.",
+          "kr": "아침을 먹어야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 잇 브렉퍼스트.",
+          "keywords": [
+            "eat breakfast 아침을 먹다"
+          ]
+        },
+        {
+          "en": "I think I should drink more water.",
+          "kr": "물을 좀 더 마셔야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 드링크 모어 워터.",
+          "keywords": [
+            "drink 마시다",
+            "more 더",
+            "water 물"
+          ]
+        },
+        {
+          "en": "I think I should cut down on coffee.",
+          "kr": "커피를 줄여야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 컷 다운 온 커피.",
+          "keywords": [
+            "cut down on 줄이다",
+            "coffee 커피"
+          ]
+        },
+        {
+          "en": "I think I should start exercising.",
+          "kr": "운동을 시작해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 스타트 엑서사이징.",
+          "keywords": [
+            "start 시작하다",
+            "exercising 운동하다"
+          ]
+        },
+        {
+          "en": "I think I should take a short break.",
+          "kr": "조금 쉬어야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 테이크 어 쇼트 브레이크.",
+          "keywords": [
+            "take 취하다",
+            "a short break 잠깐 쉬다"
+          ]
+        },
+        {
+          "en": "I think I should take better care of my health.",
+          "kr": "건강을 더 챙겨야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 테이크 베터 케어 오브 마이 헬스.",
+          "keywords": [
+            "take care of 돌보다, 챙기다",
+            "health 건강"
+          ]
+        },
+        {
+          "en": "I think I should do the laundry.",
+          "kr": "빨래를 해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 두 더 론드리.",
+          "keywords": [
+            "do the laundry 빨래하다"
+          ]
+        },
+        {
+          "en": "I think I should clean the refrigerator.",
+          "kr": "냉장고를 청소해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 클린 더 리프리저레이터.",
+          "keywords": [
+            "clean 청소하다",
+            "refrigerator 냉장고"
+          ]
+        },
+        {
+          "en": "I think I should go grocery shopping.",
+          "kr": "장을 보러 가야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 고우 그로서리 쇼핑.",
+          "keywords": [
+            "go grocery shopping 장을 보러 가다"
+          ]
+        },
+        {
+          "en": "I think I should open the window.",
+          "kr": "창문을 열어야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 오픈 더 윈도우.",
+          "keywords": [
+            "open 열다",
+            "window 창문"
+          ]
+        },
+        {
+          "en": "I think I should water the plants.",
+          "kr": "화분에 물을 줘야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 워터 더 플랜츠.",
+          "keywords": [
+            "water 물을 주다",
+            "plants 식물, 화초"
+          ]
+        },
+        {
+          "en": "I think I should listen to other people's opinions.",
+          "kr": "다른 사람의 의견을 들어야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 리슨 투 아더 피플즈 어피니언즈.",
+          "keywords": [
+            "listen to 듣다",
+            "other people's 다른 사람들의",
+            "opinion 의견"
+          ]
+        },
+        {
+          "en": "I think I should read more books.",
+          "kr": "책을 더 많이 읽어야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 리드 모어 북스.",
+          "keywords": [
+            "read 읽다",
+            "more 더",
+            "books 책"
+          ]
+        },
+        {
+          "en": "I think I should learn something new.",
+          "kr": "새로운 것을 배워야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 런 썸씽 뉴.",
+          "keywords": [
+            "learn 배우다",
+            "something new 새로운 것"
+          ]
+        },
+        {
+          "en": "I think I should learn how to use a computer.",
+          "kr": "컴퓨터 사용법을 익혀야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 런 하우 투 유즈 어 컴퓨터.",
+          "keywords": [
+            "how to use 사용하는 방법",
+            "computer 컴퓨터"
+          ]
+        },
+        {
+          "en": "I think I should take notes.",
+          "kr": "메모를 해 두어야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 테이크 노츠.",
+          "keywords": [
+            "take notes 메모하다"
+          ]
+        },
+        {
+          "en": "I think I should make a plan.",
+          "kr": "계획을 세워야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 메이크 어 플랜.",
+          "keywords": [
+            "make a plan 계획을 세우다"
+          ]
+        },
+        {
+          "en": "I think I should manage my time well.",
+          "kr": "시간을 잘 관리해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 매니지 마이 타임 웰.",
+          "keywords": [
+            "manage 관리하다",
+            "time 시간",
+            "well 잘"
+          ]
+        },
+        {
+          "en": "I think I should think more carefully.",
+          "kr": "더 신중하게 생각해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 씽크 모어 케어풀리.",
+          "keywords": [
+            "carefully 신중하게"
+          ]
+        },
+        {
+          "en": "I think I should leave now.",
+          "kr": "지금 출발해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 리브 나우.",
+          "keywords": [
+            "leave 출발하다",
+            "now 지금"
+          ]
+        },
+        {
+          "en": "I think I should call a taxi.",
+          "kr": "택시를 불러야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 콜 어 택시.",
+          "keywords": [
+            "call a taxi 택시를 부르다"
+          ]
+        },
+        {
+          "en": "I think I should check the directions.",
+          "kr": "길을 확인해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 체크 더 다이렉션즈.",
+          "keywords": [
+            "check 확인하다",
+            "directions 길 안내, 방향"
+          ]
+        },
+        {
+          "en": "I think I should bring an umbrella.",
+          "kr": "우산을 가져가야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 브링 언 엄브렐러.",
+          "keywords": [
+            "bring 가져가다",
+            "umbrella 우산"
+          ]
+        },
+        {
+          "en": "I think I should save money.",
+          "kr": "돈을 아껴 써야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 세이브 머니.",
+          "keywords": [
+            "save money 돈을 절약하다"
+          ]
+        },
+        {
+          "en": "I think I should reduce my spending.",
+          "kr": "지출을 줄여야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 리듀스 마이 스펜딩.",
+          "keywords": [
+            "reduce 줄이다",
+            "spending 지출"
+          ]
+        },
+        {
+          "en": "I think I should save up for retirement.",
+          "kr": "은퇴를 위해 돈을 모아야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 세이브 업 포어 리타이어먼트.",
+          "keywords": [
+            "save up 돈을 모으다, 저축하다",
+            "for ~을 위해",
+            "retirement 은퇴, 퇴직"
+          ]
+        },
+        {
+          "en": "I think I should compare prices.",
+          "kr": "가격을 비교해 봐야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 컴페어 프라이시즈.",
+          "keywords": [
+            "compare 비교하다",
+            "prices 가격"
+          ]
+        },
+        {
+          "en": "I think I should get rid of old things.",
+          "kr": "오래된 물건을 정리해야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 겟 리드 오브 올드 씽즈.",
+          "keywords": [
+            "get rid of 없애다, 처분하다",
+            "old things 오래된 물건"
+          ]
+        },
+        {
+          "en": "I think I should change my password.",
+          "kr": "비밀번호를 바꿔야 할 것 같아요.",
+          "pron": "아이 씽크 아이 슈드 체인지 마이 패스워드.",
+          "keywords": [
+            "change 바꾸다",
+            "password 비밀번호"
+          ]
+        }
+      ]
+    }
+  ]
+}
