@@ -1,0 +1,286 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>자신이 잘하는 일이나 \n능력을 말할 때 사용</color>하는 \n<color>I'm good at 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I'm good at ~",
+      "pattern_kr": "~을 잘해요",
+      "pattern_highlight": "I'm good at",
+      "sentences": [
+        {
+          "en": "I'm good at cooking.",
+          "kr": "요리를 잘해요.",
+          "pron": "아임 굿 앳 쿠킹",
+          "keywords": [
+            "cook 요리하다"
+          ]
+        },
+        {
+          "en": "I'm good at swimming.",
+          "kr": "수영을 잘해요.",
+          "pron": "아임 굿 앳 스위밍",
+          "keywords": [
+            "swim 수영하다"
+          ]
+        },
+        {
+          "en": "I'm good at singing.",
+          "kr": "노래를 잘해요.",
+          "pron": "아임 굿 앳 싱잉",
+          "keywords": [
+            "sing 노래하다"
+          ]
+        },
+        {
+          "en": "I'm good at drawing.",
+          "kr": "그림을 잘 그려요.",
+          "pron": "아임 굿 앳 드로잉",
+          "keywords": [
+            "draw 그리다"
+          ]
+        },
+        {
+          "en": "I'm good at fishing.",
+          "kr": "낚시를 잘해요.",
+          "pron": "아임 굿 앳 피싱",
+          "keywords": [
+            "fish 낚시하다"
+          ]
+        },
+        {
+          "en": "I'm good at games.",
+          "kr": "게임을 잘해요.",
+          "pron": "아임 굿 앳 게임즈",
+          "keywords": [
+            "games 게임"
+          ]
+        },
+        {
+          "en": "I'm good at jumping rope.",
+          "kr": "줄넘기를 잘해요.",
+          "pron": "아임 굿 앳 점핑 로프",
+          "keywords": [
+            "jump rope 줄넘기를 하다"
+          ]
+        },
+        {
+          "en": "I'm good at riding a bike.",
+          "kr": "자전거를 잘 타요.",
+          "pron": "아임 굿 앳 라이딩 어 바이크",
+          "keywords": [
+            "ride a bike 자전거를 타다"
+          ]
+        },
+        {
+          "en": "I'm good at playing the guitar.",
+          "kr": "기타를 잘 쳐요.",
+          "pron": "아임 굿 앳 플레이잉 더 기타",
+          "keywords": [
+            "play the guitar 기타를 치다"
+          ]
+        },
+        {
+          "en": "I'm good at taking photos.",
+          "kr": "사진을 잘 찍어요.",
+          "pron": "아임 굿 앳 테이킹 포토즈",
+          "keywords": [
+            "take photos 사진을 찍다"
+          ]
+        },
+        {
+          "en": "I'm good at washing dishes.",
+          "kr": "설거지를 잘해요.",
+          "pron": "아임 굿 앳 워싱 디시즈",
+          "keywords": [
+            "wash dishes 설거지하다"
+          ]
+        },
+        {
+          "en": "I'm good at making sandwiches.",
+          "kr": "샌드위치를 잘 만들어요.",
+          "pron": "아임 굿 앳 메이킹 샌드위치즈",
+          "keywords": [
+            "make 만들다",
+            "sandwiches 샌드위치"
+          ]
+        },
+        {
+          "en": "I'm good at baking cakes.",
+          "kr": "케이크를 잘 구워요.",
+          "pron": "아임 굿 앳 베이킹 케이크스",
+          "keywords": [
+            "bake 굽다",
+            "cakes 케이크"
+          ]
+        },
+        {
+          "en": "I'm good at finding my way.",
+          "kr": "길을 잘 찾아요.",
+          "pron": "아임 굿 앳 파인딩 마이 웨이",
+          "keywords": [
+            "find my way 길을 찾다"
+          ]
+        },
+        {
+          "en": "I'm good at memorizing words.",
+          "kr": "단어를 잘 외워요.",
+          "pron": "아임 굿 앳 메머라이징 워즈",
+          "keywords": [
+            "memorize 외우다",
+            "words 단어"
+          ]
+        },
+        {
+          "en": "I'm good at making plans.",
+          "kr": "계획을 잘 세워요.",
+          "pron": "아임 굿 앳 메이킹 플랜즈",
+          "keywords": [
+            "make plans 계획을 세우다"
+          ]
+        },
+        {
+          "en": "I'm good at doing math.",
+          "kr": "수학을 잘해요.",
+          "pron": "아임 굿 앳 두잉 매쓰",
+          "keywords": [
+            "math 수학"
+          ]
+        },
+        {
+          "en": "I'm good at packing.",
+          "kr": "짐을 잘 싸요.",
+          "pron": "아임 굿 앳 패킹",
+          "keywords": [
+            "packing 짐 싸기"
+          ]
+        },
+        {
+          "en": "I'm good at growing plants.",
+          "kr": "화분을 잘 키워요.",
+          "pron": "아임 굿 앳 그로잉 플랜츠",
+          "keywords": [
+            "grow 키우다",
+            "plants 화분"
+          ]
+        },
+        {
+          "en": "I'm good at doing impressions.",
+          "kr": "성대모사를 잘해요.",
+          "pron": "아임 굿 앳 두잉 임프레션즈",
+          "keywords": [
+            "impressions 성대모사"
+          ]
+        },
+        {
+          "en": "I'm good at writing neatly.",
+          "kr": "글씨를 깔끔하게 써요.",
+          "pron": "아임 굿 앳 라이팅 니틀리",
+          "keywords": [
+            "write 쓰다",
+            "neatly 깔끔하게"
+          ]
+        },
+        {
+          "en": "I'm good at organizing my room.",
+          "kr": "방을 잘 정리해요.",
+          "pron": "아임 굿 앳 오거나이징 마이 룸",
+          "keywords": [
+            "organize 정리하다",
+            "room 방"
+          ]
+        },
+        {
+          "en": "I'm good at taking care of kids.",
+          "kr": "아이들을 잘 돌봐요.",
+          "pron": "아임 굿 앳 테이킹 케어 어브 키즈",
+          "keywords": [
+            "take care of 돌보다",
+            "kids 아이들"
+          ]
+        },
+        {
+          "en": "I'm good at listening to others.",
+          "kr": "다른 사람의 이야기를 잘 들어줘요.",
+          "pron": "아임 굿 앳 리스닝 투 아더즈",
+          "keywords": [
+            "listen to ~을 듣다",
+            "others 다른 사람들"
+          ]
+        },
+        {
+          "en": "I'm good at making new friends.",
+          "kr": "새로운 친구를 잘 사귀어요.",
+          "pron": "아임 굿 앳 메이킹 뉴 프렌즈",
+          "keywords": [
+            "make 사귀다",
+            "new friends 새로운 친구"
+          ]
+        },
+        {
+          "en": "I'm good at fixing anything.",
+          "kr": "고장 난 걸 뭐든 잘 고쳐요.",
+          "pron": "아임 굿 앳 픽싱 애니씽",
+          "keywords": [
+            "fix 고치다",
+            "anything 무엇이든"
+          ]
+        },
+        {
+          "en": "I'm good at lifting heavy things.",
+          "kr": "무거운 걸 잘 들어요.",
+          "pron": "아임 굿 앳 리프팅 헤비 씽즈",
+          "keywords": [
+            "lift 들다",
+            "heavy things 무거운 것"
+          ]
+        },
+        {
+          "en": "I'm good at explaining what I learned.",
+          "kr": "배운 내용을 쉽게 설명해요.",
+          "pron": "아임 굿 앳 익스플레이닝 왓 아이 런드",
+          "keywords": [
+            "explain 설명하다",
+            "learn 배우다"
+          ]
+        },
+        {
+          "en": "I'm good at persuading people.",
+          "kr": "사람을 잘 설득해요.",
+          "pron": "아임 굿 앳 퍼스웨이딩 피플",
+          "keywords": [
+            "persuade 설득하다"
+          ]
+        },
+        {
+          "en": "I'm good at using my time efficiently.",
+          "kr": "시간을 효율적으로 써요.",
+          "pron": "아임 굿 앳 유징 마이 타임 이피션틀리",
+          "keywords": [
+            "use 사용하다",
+            "time 시간",
+            "efficiently 효율적으로"
+          ]
+        }
+      ]
+    }
+  ]
+}
