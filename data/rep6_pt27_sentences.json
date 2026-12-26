@@ -1,0 +1,333 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>과거에 반복적으로 했던 일이나 \n예전의 습관을 말할 때 사용</color>하는 \n<color>I used to 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I used to ~",
+      "pattern_kr": "예전에는 ~하곤 했어요",
+      "pattern_highlight": "I used to",
+      "sentences": [
+        {
+          "en": "I used to wait in line at payphones.",
+          "kr": "예전에는 공중전화 앞에서 줄을 서곤 했어.",
+          "pron": "아이 유스트 투 웨이트 인 라인 앳 페이폰즈",
+          "keywords": [
+            "wait in line 줄을 서다",
+            "payphones 공중전화"
+          ]
+        },
+        {
+          "en": "I used to listen to music on cassette tapes.",
+          "kr": "예전에는 카세트테이프로 음악을 들었어.",
+          "pron": "아이 유스트 투 리슨 투 뮤직 온 카세트 테입스",
+          "keywords": [
+            "listen to music 음악을 듣다",
+            "cassette tapes 카세트테이프"
+          ]
+        },
+        {
+          "en": "I used to fall asleep listening to the radio every night.",
+          "kr": "예전에는 밤마다 라디오를 들으며 잠들었어.",
+          "pron": "아이 유스트 투 폴 어슬립 리스닝 투 더 레이디오 에브리 나이트",
+          "keywords": [
+            "fall asleep 잠들다",
+            "listening to 듣다",
+            "the radio 라디오",
+            "every night 매일 밤"
+          ]
+        },
+        {
+          "en": "I used to memorize all my friends' phone numbers.",
+          "kr": "예전에는 친구 전화번호를 다 외웠어.",
+          "pron": "아이 유스트 투 메머라이즈 올 마이 프렌즈 폰 넘버즈",
+          "keywords": [
+            "memorize 외우다",
+            "all my friends' 내 모든 친구들의",
+            "phone numbers 전화번호"
+          ]
+        },
+        {
+          "en": "I used to take pictures with a film camera.",
+          "kr": "예전에는 필름 카메라로 사진을 찍었어.",
+          "pron": "아이 유스트 투 테이크 픽처즈 위드 어 필름 캐머라",
+          "keywords": [
+            "take pictures 사진을 찍다",
+            "film camera 필름 카메라"
+          ]
+        },
+        {
+          "en": "I used to write handwritten letters on holidays.",
+          "kr": "예전에는 명절마다 손 편지를 썼어.",
+          "pron": "아이 유스트 투 라이트 핸드리튼 레터즈 온 할러데이즈",
+          "keywords": [
+            "write 쓰다",
+            "handwritten letters 손 편지",
+            "on holidays 명절마다"
+          ]
+        },
+        {
+          "en": "I used to play in the alley until sunset.",
+          "kr": "예전에는 골목에서 해 질 때까지 놀았어.",
+          "pron": "아이 유스트 투 플레이 인 디 앨리 언틸 선셋",
+          "keywords": [
+            "play 놀다",
+            "in the alley 골목에서",
+            "until sunset 해 질 때까지"
+          ]
+        },
+        {
+          "en": "I used to read the newspaper every morning.",
+          "kr": "예전에는 매일 아침 종이신문을 읽었어.",
+          "pron": "아이 유스트 투 리드 더 뉴스페이퍼 에브리 모닝",
+          "keywords": [
+            "read 읽다",
+            "the newspaper 신문",
+            "every morning 매일 아침"
+          ]
+        },
+        {
+          "en": "I used to pack gimbap for every school picnic.",
+          "kr": "예전에는 소풍 날마다 김밥을 싸 갔어.",
+          "pron": "아이 유스트 투 팩 김밥 포어 에브리 스쿨 피크닉",
+          "keywords": [
+            "pack 싸다",
+            "for every 매번 ~을 위해",
+            "school picnic 학교 소풍"
+          ]
+        },
+        {
+          "en": "I used to go to the corner store a lot.",
+          "kr": "예전에는 집 앞 구멍가게에 자주 갔어.",
+          "pron": "아이 유스트 투 고 투 더 코너 스토어 어 랏",
+          "keywords": [
+            "go to ~에 가다",
+            "corner store 구멍가게",
+            "a lot 자주, 많이"
+          ]
+        },
+        {
+          "en": "I used to skip breakfast all the time.",
+          "kr": "예전에는 아침을 꼭 거르곤 했어.",
+          "pron": "아이 유스트 투 스킵 브렉퍼스트 올 더 타임",
+          "keywords": [
+            "skip 거르다",
+            "breakfast 아침 식사",
+            "all the time 항상, 늘"
+          ]
+        },
+        {
+          "en": "I used to drink three cups of coffee a day.",
+          "kr": "예전에는 커피를 하루에 세 잔씩 마셨어.",
+          "pron": "아이 유스트 투 드링크 쓰리 컵스 어브 커피 어 데이",
+          "keywords": [
+            "drink 마시다",
+            "three cups of 세 잔의",
+            "coffee 커피",
+            "a day 하루에"
+          ]
+        },
+        {
+          "en": "I used to play games until late at night.",
+          "kr": "예전에는 밤늦게까지 게임을 하곤 했어.",
+          "pron": "아이 유스트 투 플레이 게임즈 언틸 레이트 앳 나이트",
+          "keywords": [
+            "play games 게임을 하다",
+            "until late at night 밤늦게까지"
+          ]
+        },
+        {
+          "en": "I used to sleep in every weekend.",
+          "kr": "예전에는 주말마다 늦잠을 자곤 했어.",
+          "pron": "아이 유스트 투 슬립 인 에브리 위켄드",
+          "keywords": [
+            "sleep in 늦잠을 자다",
+            "every weekend 주말마다"
+          ]
+        },
+        {
+          "en": "I used to write in my diary every day.",
+          "kr": "예전에는 일기를 매일 썼어.",
+          "pron": "아이 유스트 투 라이트 인 마이 다이어리 에브리 데이",
+          "keywords": [
+            "write in ~에 쓰다",
+            "my diary 내 일기",
+            "every day 매일"
+          ]
+        },
+        {
+          "en": "I used to drink soda like water.",
+          "kr": "예전에는 탄산음료를 물처럼 마셨어.",
+          "pron": "아이 유스트 투 드링크 소다 라이크 워터",
+          "keywords": [
+            "drink 마시다",
+            "soda 탄산음료",
+            "like water 물처럼"
+          ]
+        },
+        {
+          "en": "I used to forget to bring an umbrella when going out.",
+          "kr": "예전에는 외출할 때 우산을 잘 안 챙겼어.",
+          "pron": "아이 유스트 투 퍼겟 투 브링 언 엄브렐러 웬 고잉 아웃",
+          "keywords": [
+            "forget 잊다",
+            "bring 가져가다, 챙기다",
+            "an umbrella 우산",
+            "when going out 외출할 때"
+          ]
+        },
+        {
+          "en": "I used to eat lunch at a convenience store a lot.",
+          "kr": "예전에는 점심을 편의점에서 자주 때웠어.",
+          "pron": "아이 유스트 투 잇 런치 앳 어 컨비니언스 스토어 어 랏",
+          "keywords": [
+            "eat lunch 점심을 먹다",
+            "convenience store 편의점",
+            "a lot 자주, 많이"
+          ]
+        },
+        {
+          "en": "I used to feel like the walk to school was so far.",
+          "kr": "어릴 때는 학교 가는 길이 멀게 느껴졌어.",
+          "pron": "아이 유스트 투 필 라이크 더 워크 투 스쿨 워즈 소 파",
+          "keywords": [
+            "feel like ~처럼 느끼다",
+            "the walk 걷는 길",
+            "to school 학교까지",
+            "so far 너무 멀게"
+          ]
+        },
+        {
+          "en": "I used to be really bad at math when I was young.",
+          "kr": "어릴 때는 수학을 정말 못했어.",
+          "pron": "아이 유스트 투 비 리얼리 배드 앳 매쓰 웬 아이 워즈 영",
+          "keywords": [
+            "really 정말",
+            "bad at math 수학을 못하는",
+            "when I was young 어렸을 때"
+          ]
+        },
+        {
+          "en": "I used to do my vacation homework on the last day.",
+          "kr": "예전에는 방학 숙제를 마지막 날에 했어.",
+          "pron": "아이 유스트 투 두 마이 베이케이션 홈워크 온 더 라스트 데이",
+          "keywords": [
+            "vacation homework 방학 숙제",
+            "on the last day 마지막 날에"
+          ]
+        },
+        {
+          "en": "I used to rent comic books a lot when I was a kid.",
+          "kr": "어릴 때는 만화책을 자주 빌려 봤어.",
+          "pron": "아이 유스트 투 렌트 코믹 북스 어 랏 웬 아이 워즈 어 키드",
+          "keywords": [
+            "rent 빌리다",
+            "comic books 만화책",
+            "a lot 자주, 많이",
+            "when I was a kid 어렸을 때"
+          ]
+        },
+        {
+          "en": "I used to cram the night before a test.",
+          "kr": "예전에는 시험 전날에 벼락치기를 했어.",
+          "pron": "아이 유스트 투 크램 더 나이트 비포어 어 테스트",
+          "keywords": [
+            "cram 벼락치기를 하다",
+            "the night before ~전날 밤",
+            "a test 시험"
+          ]
+        },
+        {
+          "en": "I used to be scared of speaking in front of people.",
+          "kr": "어릴 때는 사람들 앞에서 말하는 게 무서웠어.",
+          "pron": "아이 유스트 투 비 스케어드 어브 스피킹 인 프런트 어브 피플",
+          "keywords": [
+            "scared of ~을 무서워하는",
+            "speaking 말하기",
+            "in front of ~앞에서",
+            "people 사람들"
+          ]
+        },
+        {
+          "en": "I used to listen to music on CDs a lot.",
+          "kr": "예전에는 CD로 음악을 자주 들었어.",
+          "pron": "아이 유스트 투 리슨 투 뮤직 온 씨디즈 어 랏",
+          "keywords": [
+            "listen to music 음악을 듣다",
+            "a lot 자주, 많이"
+          ]
+        },
+        {
+          "en": "I used to go to the movies alone a lot.",
+          "kr": "예전에는 영화를 극장에서 혼자 자주 봤어.",
+          "pron": "아이 유스트 투 고 투 더 무비즈 얼론 어 랏",
+          "keywords": [
+            "go to the movies 영화관에 가다",
+            "alone 혼자",
+            "a lot 자주, 많이"
+          ]
+        },
+        {
+          "en": "I used to stop by a bookstore every weekend.",
+          "kr": "예전에는 주말마다 서점에 들르곤 했어.",
+          "pron": "아이 유스트 투 스탑 바이 어 북스토어 에브리 위켄드",
+          "keywords": [
+            "stop by 잠깐 들르다",
+            "bookstore 서점",
+            "every weekend 주말마다"
+          ]
+        },
+        {
+          "en": "I used to live in a much quieter neighborhood.",
+          "kr": "예전에는 이 동네가 훨씬 조용했어.",
+          "pron": "아이 유스트 투 리브 인 어 머치 콰이어터 네이버후드",
+          "keywords": [
+            "live 살다",
+            "much 훨씬",
+            "quieter 더 조용한",
+            "neighborhood 동네"
+          ]
+        },
+        {
+          "en": "I used to push myself too hard because I couldn't say no.",
+          "kr": "예전에는 거절을 잘 못 해서 무리했어.",
+          "pron": "아이 유스트 투 푸시 마이셀프 투 하드 비커즈 아이 쿠든트 세이 노",
+          "keywords": [
+            "push myself 자신을 몰아붙이다",
+            "too hard 너무 무리하게",
+            "because 왜냐하면",
+            "couldn't say no 거절하지 못했다"
+          ]
+        },
+        {
+          "en": "I used to be much less organized than I am now.",
+          "kr": "예전에는 지금보다 훨씬 덜 계획적이었어.",
+          "pron": "아이 유스트 투 비 머치 레스 오거나이즈드 댄 아이 앰 나우",
+          "keywords": [
+            "much 훨씬",
+            "less organized 덜 계획적인",
+            "than I am now 지금의 나보다"
+          ]
+        }
+      ]
+    }
+  ]
+}
