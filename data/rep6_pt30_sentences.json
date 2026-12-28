@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>무언가를 할 준비가 되었다고\n 말할 때 사용</color>하는 \n<color>I'm ready to 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I'm ready to ~",
+      "pattern_kr": "~할 준비됐어요",
+      "pattern_highlight": "I'm ready to",
+      "sentences": [
+        {
+          "en": "I'm ready to start.",
+          "kr": "시작할 준비됐어요.",
+          "pron": "아임 레디 투 스타트",
+          "keywords": ["start 시작하다"]
+        },
+        {
+          "en": "I'm ready to eat.",
+          "kr": "먹을 준비됐어요.",
+          "pron": "아임 레디 투 잇",
+          "keywords": ["eat 먹다"]
+        },
+        {
+          "en": "I'm ready to run.",
+          "kr": "달릴 준비됐어요.",
+          "pron": "아임 레디 투 런",
+          "keywords": ["run 달리다"]
+        },
+        {
+          "en": "I'm ready to learn.",
+          "kr": "배울 준비됐어요.",
+          "pron": "아임 레디 투 런",
+          "keywords": ["learn 배우다"]
+        },
+        {
+          "en": "I'm ready to work.",
+          "kr": "일할 준비됐어요.",
+          "pron": "아임 레디 투 워크",
+          "keywords": ["work 일하다"]
+        },
+        {
+          "en": "I'm ready to sleep.",
+          "kr": "잠잘 준비가 됐어요.",
+          "pron": "아임 레디 투 슬립",
+          "keywords": ["sleep 잠자다"]
+        },
+        {
+          "en": "I'm ready to help.",
+          "kr": "도울 준비가 됐어요.",
+          "pron": "아임 레디 투 헬프",
+          "keywords": ["help 돕다"]
+        },
+        {
+          "en": "I'm ready to meet.",
+          "kr": "만날 준비가 됐어요.",
+          "pron": "아임 레디 투 밋",
+          "keywords": ["meet 만나다"]
+        },
+        {
+          "en": "I'm ready to cook.",
+          "kr": "요리할 준비됐어요.",
+          "pron": "아임 레디 투 쿡",
+          "keywords": ["cook 요리하다"]
+        },
+        {
+          "en": "I'm ready to go in.",
+          "kr": "들어갈 준비됐어요.",
+          "pron": "아임 레디 투 고 인",
+          "keywords": ["go in 들어가다"]
+        },
+        {
+          "en": "I'm ready to go to work.",
+          "kr": "출근할 준비됐어요.",
+          "pron": "아임 레디 투 고 투 워크",
+          "keywords": ["go to work 출근하다"]
+        },
+        {
+          "en": "I'm ready to go out.",
+          "kr": "외출할 준비가 됐어요.",
+          "pron": "아임 레디 투 고 아웃",
+          "keywords": ["go out 외출하다"]
+        },
+        {
+          "en": "I'm ready to have dinner.",
+          "kr": "저녁 먹을 준비됐어요.",
+          "pron": "아임 레디 투 해브 디너",
+          "keywords": ["have dinner 저녁을 먹다"]
+        },
+        {
+          "en": "I'm ready to take a photo.",
+          "kr": "사진 찍을 준비됐어요.",
+          "pron": "아임 레디 투 테이크 어 포토",
+          "keywords": ["take a photo 사진을 찍다"]
+        },
+        {
+          "en": "I'm ready to answer.",
+          "kr": "질문에 답할 준비됐어요.",
+          "pron": "아임 레디 투 앤서",
+          "keywords": ["answer 대답하다"]
+        },
+        {
+          "en": "I'm ready to give a presentation.",
+          "kr": "발표할 준비가 됐어요.",
+          "pron": "아임 레디 투 기브 어 프레젠테이션",
+          "keywords": ["give a presentation 발표하다"]
+        },
+        {
+          "en": "I'm ready to take a test.",
+          "kr": "시험 볼 준비됐어요.",
+          "pron": "아임 레디 투 테이크 어 테스트",
+          "keywords": ["take a test 시험을 보다"]
+        },
+        {
+          "en": "I'm ready to cut the cake.",
+          "kr": "케이크 자를 준비됐어요.",
+          "pron": "아임 레디 투 컷 더 케이크",
+          "keywords": ["cut 자르다", "cake 케이크"]
+        },
+        {
+          "en": "I'm ready to go camping.",
+          "kr": "캠핑하러 갈 준비됐어요.",
+          "pron": "아임 레디 투 고 캠핑",
+          "keywords": ["go camping 캠핑하러 가다"]
+        },
+        {
+          "en": "I'm ready to go hiking.",
+          "kr": "등산할 준비가 됐어요.",
+          "pron": "아임 레디 투 고 하이킹",
+          "keywords": ["go hiking 등산하다"]
+        },
+        {
+          "en": "I'm ready to listen to you.",
+          "kr": "이야기를 들을 준비됐어요.",
+          "pron": "아임 레디 투 리슨 투 유",
+          "keywords": ["listen to ~을 듣다"]
+        },
+        {
+          "en": "I'm ready to join the game.",
+          "kr": "게임에 참여할 준비가 됐어요.",
+          "pron": "아임 레디 투 조인 더 게임",
+          "keywords": ["join 참여하다", "game 게임"]
+        },
+        {
+          "en": "I'm ready to get married.",
+          "kr": "결혼할 준비가 됐어요.",
+          "pron": "아임 레디 투 겟 메리드",
+          "keywords": ["get married 결혼하다"]
+        },
+        {
+          "en": "I'm ready to start exercising.",
+          "kr": "운동을 시작할 준비가 됐어요.",
+          "pron": "아임 레디 투 스타트 엑서사이징",
+          "keywords": ["start 시작하다", "exercising 운동하다"]
+        },
+        {
+          "en": "I'm ready to welcome the new year.",
+          "kr": "새해를 맞이할 준비가 됐어요.",
+          "pron": "아임 레디 투 웰컴 더 뉴 이어",
+          "keywords": ["welcome 맞이하다", "new year 새해"]
+        },
+        {
+          "en": "I'm ready to go on a trip.",
+          "kr": "여행을 떠날 준비가 됐어요.",
+          "pron": "아임 레디 투 고 온 어 트립",
+          "keywords": ["go on a trip 여행을 떠나다"]
+        },
+        {
+          "en": "I'm ready to take on a new job.",
+          "kr": "새로운 일에 도전할 준비됐어요.",
+          "pron": "아임 레디 투 테이크 온 어 뉴 잡",
+          "keywords": ["take on 맡다", "new job 새로운 일"]
+        },
+        {
+          "en": "I'm ready to accept change.",
+          "kr": "변화를 받아들일 준비가 됐어요.",
+          "pron": "아임 레디 투 억셉트 체인지",
+          "keywords": ["accept 받아들이다", "change 변화"]
+        },
+        {
+          "en": "I'm ready to speak my mind.",
+          "kr": "내 생각을 솔직하게 말할 준비가 됐어요.",
+          "pron": "아임 레디 투 스피크 마이 마인드",
+          "keywords": ["speak my mind 솔직하게 말하다"]
+        },
+        {
+          "en": "I'm ready to go on a pilgrimage.",
+          "kr": "순례를 떠날 준비가 됐어요.",
+          "pron": "아임 레디 투 고 온 어 필그리미지",
+          "keywords": ["go on 떠나다", "pilgrimage 순례"]
+        }
+      ]
+    }
+  ]
+}
