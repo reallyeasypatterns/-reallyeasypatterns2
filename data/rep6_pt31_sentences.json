@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>상대방에게 \n 허락을 구할 때 사용</color>하는 \n<color>Is it okay if I 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "Is it okay if I ~?",
+      "pattern_kr": "~해도 될까요?",
+      "pattern_highlight": "Is it okay if I",
+      "sentences": [
+        {
+          "en": "Is it okay if I use it?",
+          "kr": "써도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 유즈 잇",
+          "keywords": ["use 사용하다"]
+        },
+        {
+          "en": "Is it okay if I come in?",
+          "kr": "들어가도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 컴 인",
+          "keywords": ["come in 들어오다"]
+        },
+        {
+          "en": "Is it okay if I go first?",
+          "kr": "먼저 가도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 고 퍼스트",
+          "keywords": ["go first 먼저 가다"]
+        },
+        {
+          "en": "Is it okay if I ask?",
+          "kr": "물어봐도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 애스크",
+          "keywords": ["ask 묻다"]
+        },
+        {
+          "en": "Is it okay if I help you?",
+          "kr": "도와드려도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 헬프 유",
+          "keywords": ["help 돕다"]
+        },
+        {
+          "en": "Is it okay if I drink this?",
+          "kr": "마셔도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 드링크 디스",
+          "keywords": ["drink 마시다"]
+        },
+        {
+          "en": "Is it okay if I try it?",
+          "kr": "먹어 봐도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 트라이 잇",
+          "keywords": ["try 먹어 보다"]
+        },
+        {
+          "en": "Is it okay if I come with you?",
+          "kr": "같이 가도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 컴 윗 유",
+          "keywords": ["come with 함께 가다"]
+        },
+        {
+          "en": "Is it okay if I touch it?",
+          "kr": "만져 봐도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 터치 잇",
+          "keywords": ["touch 만지다"]
+        },
+        {
+          "en": "Is it okay if I try it on?",
+          "kr": "입어 봐도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 트라이 잇 온",
+          "keywords": ["try on 입어 보다"]
+        },
+        {
+          "en": "Is it okay if I take a photo?",
+          "kr": "사진 찍어도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 테이크 어 포토",
+          "keywords": ["take a photo 사진을 찍다"]
+        },
+        {
+          "en": "Is it okay if I take it?",
+          "kr": "가져가도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 테이크 잇",
+          "keywords": ["take 가져가다"]
+        },
+        {
+          "en": "Is it okay if I go out?",
+          "kr": "나가도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 고 아웃",
+          "keywords": ["go out 나가다"]
+        },
+        {
+          "en": "Is it okay if I open the window?",
+          "kr": "창문을 열어도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 오픈 더 윈도우",
+          "keywords": ["open 열다", "window 창문"]
+        },
+        {
+          "en": "Is it okay if I close the door?",
+          "kr": "문을 닫아도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 클로즈 더 도어",
+          "keywords": ["close 닫다", "door 문"]
+        },
+        {
+          "en": "Is it okay if I answer the phone?",
+          "kr": "전화를 받아도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 앤서 더 폰",
+          "keywords": ["answer 받다", "phone 전화"]
+        },
+        {
+          "en": "Is it okay if I turn off the light?",
+          "kr": "불을 꺼도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 턴 오프 더 라이트",
+          "keywords": ["turn off 끄다", "light 불"]
+        },
+        {
+          "en": "Is it okay if I turn on the air conditioner?",
+          "kr": "에어컨을 켜도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 턴 온 디 에어 컨디셔너",
+          "keywords": ["turn on 켜다", "air conditioner 에어컨"]
+        },
+        {
+          "en": "Is it okay if I borrow your pen?",
+          "kr": "펜을 빌려도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 바로우 유어 펜",
+          "keywords": ["borrow 빌리다", "pen 펜"]
+        },
+        {
+          "en": "Is it okay if I listen to music?",
+          "kr": "음악을 들어도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 리슨 투 뮤직",
+          "keywords": ["listen to ~을 듣다", "music 음악"]
+        },
+        {
+          "en": "Is it okay if I go to the restroom?",
+          "kr": "화장실에 다녀와도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 고 투 더 레스트룸",
+          "keywords": ["go to ~에 가다", "restroom 화장실"]
+        },
+        {
+          "en": "Is it okay if I ask a question?",
+          "kr": "질문 하나 해도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 애스크 어 퀘스천",
+          "keywords": ["ask 묻다", "question 질문"]
+        },
+        {
+          "en": "Is it okay if I come back tomorrow?",
+          "kr": "내일 다시 와도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 컴 백 투머로우",
+          "keywords": ["come back 돌아오다", "tomorrow 내일"]
+        },
+        {
+          "en": "Is it okay if I sit next to you?",
+          "kr": "당신 옆에 앉아도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 싯 넥스트 투 유",
+          "keywords": ["sit 앉다", "next to ~ 옆에"]
+        },
+        {
+          "en": "Is it okay if I put my bag here?",
+          "kr": "가방을 여기에 둬도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 풋 마이 백 히어",
+          "keywords": ["put 두다", "bag 가방"]
+        },
+        {
+          "en": "Is it okay if I have lunch with you?",
+          "kr": "같이 점심 먹어도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 해브 런치 윗 유",
+          "keywords": ["have lunch 점심을 먹다"]
+        },
+        {
+          "en": "Is it okay if I leave work early today?",
+          "kr": "오늘은 일찍 퇴근해도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 리브 워크 얼리 투데이",
+          "keywords": ["leave work 퇴근하다", "early 일찍"]
+        },
+        {
+          "en": "Is it okay if I take a day off tomorrow?",
+          "kr": "내일 휴가를 사용해도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 테이크 어 데이 오프 투머로우",
+          "keywords": ["take a day off 하루 쉬다", "tomorrow 내일"]
+        },
+        {
+          "en": "Is it okay if I skip the team dinner?",
+          "kr": "회식에 빠져도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 스킵 더 팀 디너",
+          "keywords": ["skip 빠지다", "team dinner 회식"]
+        },
+        {
+          "en": "Is it okay if I share my opinion?",
+          "kr": "제 생각을 말씀드려도 될까요?",
+          "pron": "이즈 잇 오케이 이프 아이 셰어 마이 오피니언",
+          "keywords": ["share 공유하다", "opinion 의견"]
+        }
+      ]
+    }
+  ]
+}
