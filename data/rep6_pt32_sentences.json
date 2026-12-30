@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>눈에 보이는 상황을 보고 \n추측해서 말할 때 사용</color>하는 \n<color>It looks like 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "It looks like ~",
+      "pattern_kr": "~인 것 같아요",
+      "pattern_highlight": "It looks like",
+      "sentences": [
+        {
+          "en": "It looks like snow.",
+          "kr": "눈이 올 것 같아요.",
+          "pron": "잇 룩스 라이크 스노우",
+          "keywords": ["snow 눈"]
+        },
+        {
+          "en": "It looks like rain.",
+          "kr": "비가 올 것 같아요.",
+          "pron": "잇 룩스 라이크 레인",
+          "keywords": ["rain 비"]
+        },
+        {
+          "en": "It looks delicious.",
+          "kr": "맛있을 것 같아요.",
+          "pron": "잇 룩스 딜리셔스",
+          "keywords": ["delicious 맛있는"]
+        },
+        {
+          "en": "It looks fun.",
+          "kr": "재미있을 것 같아요.",
+          "pron": "잇 룩스 펀",
+          "keywords": ["fun 재미있는"]
+        },
+        {
+          "en": "It looks difficult.",
+          "kr": "어려울 것 같아요.",
+          "pron": "잇 룩스 디피컬트",
+          "keywords": ["difficult 어려운"]
+        },
+        {
+          "en": "It looks expensive.",
+          "kr": "비싸 보여요.",
+          "pron": "잇 룩스 익스펜시브",
+          "keywords": ["expensive 비싼"]
+        },
+        {
+          "en": "It looks like you're tired.",
+          "kr": "피곤해 보여요.",
+          "pron": "잇 룩스 라이크 유어 타이어드",
+          "keywords": ["tired 피곤한"]
+        },
+        {
+          "en": "It looks like a good idea.",
+          "kr": "좋은 생각 같아요.",
+          "pron": "잇 룩스 라이크 어 굿 아이디어",
+          "keywords": ["good idea 좋은 생각"]
+        },
+        {
+          "en": "It looks like it's broken.",
+          "kr": "고장 난 것 같아요.",
+          "pron": "잇 룩스 라이크 잇츠 브로큰",
+          "keywords": ["broken 고장 난"]
+        },
+        {
+          "en": "It looks like someone is here.",
+          "kr": "누가 온 것 같아요.",
+          "pron": "잇 룩스 라이크 썸원 이즈 히어",
+          "keywords": ["someone 누군가"]
+        },
+        {
+          "en": "It looks like the weather will be nice.",
+          "kr": "날씨가 좋을 것 같아요.",
+          "pron": "잇 룩스 라이크 더 웨더 윌 비 나이스",
+          "keywords": ["weather 날씨", "nice 좋은"]
+        },
+        {
+          "en": "It looks like time is up.",
+          "kr": "시간이 다 된 것 같아요.",
+          "pron": "잇 룩스 라이크 타임 이즈 업",
+          "keywords": ["time is up 시간이 다 되다"]
+        },
+        {
+          "en": "It looks like the bus is coming soon.",
+          "kr": "버스가 곧 올 것 같아요.",
+          "pron": "잇 룩스 라이크 더 버스 이즈 커밍 순",
+          "keywords": ["bus 버스", "coming soon 곧 오다"]
+        },
+        {
+          "en": "It looks like the child fell asleep.",
+          "kr": "아이가 잠든 것 같아요.",
+          "pron": "잇 룩스 라이크 더 차일드 펠 어슬립",
+          "keywords": ["fell asleep 잠들었다"]
+        },
+        {
+          "en": "It looks like it's crowded today.",
+          "kr": "오늘 사람이 많은 것 같아요.",
+          "pron": "잇 룩스 라이크 잇츠 크라우디드 투데이",
+          "keywords": ["crowded 붐비는"]
+        },
+        {
+          "en": "It looks like a guest has arrived.",
+          "kr": "손님이 도착한 것 같아요.",
+          "pron": "잇 룩스 라이크 어 게스트 해즈 어라이브드",
+          "keywords": ["guest 손님", "arrived 도착했다"]
+        },
+        {
+          "en": "It looks like we're almost done.",
+          "kr": "거의 다 끝난 것 같아요.",
+          "pron": "잇 룩스 라이크 위어 올모스트 던",
+          "keywords": ["almost done 거의 끝난"]
+        },
+        {
+          "en": "It looks like the phone is turned off.",
+          "kr": "전화가 꺼져 있는 것 같아요.",
+          "pron": "잇 룩스 라이크 더 폰 이즈 턴드 오프",
+          "keywords": ["phone 전화", "turned off 꺼진"]
+        },
+        {
+          "en": "It looks like the restaurant is closed.",
+          "kr": "식당이 문을 닫은 것 같아요.",
+          "pron": "잇 룩스 라이크 더 레스토랑 이즈 클로즈드",
+          "keywords": ["restaurant 식당", "closed 닫은"]
+        },
+        {
+          "en": "It looks like this is the right way.",
+          "kr": "이 길이 맞는 것 같아요.",
+          "pron": "잇 룩스 라이크 디스 이즈 더 라이트 웨이",
+          "keywords": ["right way 맞는 길"]
+        },
+        {
+          "en": "It looks like there's a traffic jam.",
+          "kr": "길이 막히는 것 같아요.",
+          "pron": "잇 룩스 라이크 데어즈 어 트래픽 잼",
+          "keywords": ["traffic jam 교통 체증"]
+        },
+        {
+          "en": "It looks like we took the wrong way.",
+          "kr": "길을 잘못 든 것 같아요.",
+          "pron": "잇 룩스 라이크 위 툭 더 롱 웨이",
+          "keywords": ["wrong way 잘못된 길"]
+        },
+        {
+          "en": "It looks like I forgot an important appointment.",
+          "kr": "중요한 약속을 잊은 것 같아요.",
+          "pron": "잇 룩스 라이크 아이 포갓 언 임포턴트 어포인트먼트",
+          "keywords": ["forgot 잊었다", "important 중요한", "appointment 약속"]
+        },
+        {
+          "en": "It looks like this hat will suit you.",
+          "kr": "이 모자가 당신에게 잘 어울릴 것 같아요.",
+          "pron": "잇 룩스 라이크 디스 햇 윌 수트 유",
+          "keywords": ["suit 어울리다"]
+        },
+        {
+          "en": "It looks like you'll do well on this.",
+          "kr": "당신이 이 일을 잘 해낼 것 같아요.",
+          "pron": "잇 룩스 라이크 유윌 두 웰 온 디스",
+          "keywords": ["do well 잘 해내다"]
+        },
+        {
+          "en": "It looks like the meeting will take longer than expected.",
+          "kr": "회의가 생각보다 오래 걸릴 것 같아요.",
+          "pron": "잇 룩스 라이크 더 미팅 윌 테이크 롱거 댄 익스펙티드",
+          "keywords": ["meeting 회의", "take longer 더 오래 걸리다", "expected 예상한"]
+        },
+        {
+          "en": "It looks like your English has improved a lot.",
+          "kr": "영어 실력이 많이 좋아진 것 같아요.",
+          "pron": "잇 룩스 라이크 유어 잉글리시 해즈 임프루브드 어 랏",
+          "keywords": ["improved 좋아지다", "a lot 많이"]
+        },
+        {
+          "en": "It looks like the kids will love the gifts.",
+          "kr": "아이들이 선물을 정말 좋아할 것 같아요.",
+          "pron": "잇 룩스 라이크 더 키즈 윌 러브 더 기프츠",
+          "keywords": ["kids 아이들", "love 아주 좋아하다", "gifts 선물"]
+        },
+        {
+          "en": "It looks like it will get much colder from tomorrow.",
+          "kr": "내일부터는 날씨가 많이 추워질 것 같아요.",
+          "pron": "잇 룩스 라이크 잇 윌 겟 머치 콜더 프롬 투머로우",
+          "keywords": ["colder 더 추운", "tomorrow 내일"]
+        },
+        {
+          "en": "It looks like many good things will happen in the new year.",
+          "kr": "새해에는 좋은 일이 많이 생길 것 같아요.",
+          "pron": "잇 룩스 라이크 매니 굿 씽즈 윌 해픈 인 더 뉴 이어",
+          "keywords": ["new year 새해", "good things 좋은 일", "happen 일어나다"]
+        }
+      ]
+    }
+  ]
+}

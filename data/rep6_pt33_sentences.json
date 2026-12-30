@@ -1,0 +1,212 @@
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>어떤 일이 틀림없이 일어날 거라고 \n확신해서 말할 때 사용</color>하는 \n<color>I'm bound to 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I'm bound to ~",
+      "pattern_kr": "분명 ~할 거예요",
+      "pattern_highlight": "I'm bound to",
+      "sentences": [
+        {
+          "en": "I'm bound to win.",
+          "kr": "분명 이길 거예요.",
+          "pron": "아임 바운드 투 윈",
+          "keywords": ["win 이기다"]
+        },
+        {
+          "en": "I'm bound to succeed.",
+          "kr": "분명 성공할 거예요.",
+          "pron": "아임 바운드 투 석시드",
+          "keywords": ["succeed 성공하다"]
+        },
+        {
+          "en": "I'm bound to get hungry.",
+          "kr": "분명 배고플 거예요.",
+          "pron": "아임 바운드 투 겟 헝그리",
+          "keywords": ["get hungry 배고파지다"]
+        },
+        {
+          "en": "I'm bound to get sleepy.",
+          "kr": "분명 졸릴 거예요.",
+          "pron": "아임 바운드 투 겟 슬리피",
+          "keywords": ["get sleepy 졸려지다"]
+        },
+        {
+          "en": "I'm bound to get tired.",
+          "kr": "분명 피곤할 거예요.",
+          "pron": "아임 바운드 투 겟 타이어드",
+          "keywords": ["get tired 피곤해지다"]
+        },
+        {
+          "en": "I'm bound to be surprised.",
+          "kr": "분명 놀랄 거예요.",
+          "pron": "아임 바운드 투 비 서프라이즈드",
+          "keywords": ["surprised 놀란"]
+        },
+        {
+          "en": "I'm bound to find out.",
+          "kr": "분명 알게 될 거예요.",
+          "pron": "아임 바운드 투 파인드 아웃",
+          "keywords": ["find out 알게 되다"]
+        },
+        {
+          "en": "I'm bound to regret it.",
+          "kr": "분명 후회할 거예요.",
+          "pron": "아임 바운드 투 리그렛 잇",
+          "keywords": ["regret 후회하다"]
+        },
+        {
+          "en": "I'm bound to like it.",
+          "kr": "분명 좋아할 거예요.",
+          "pron": "아임 바운드 투 라이크 잇",
+          "keywords": ["like 좋아하다"]
+        },
+        {
+          "en": "I'm bound to get sick.",
+          "kr": "분명 아플 거예요.",
+          "pron": "아임 바운드 투 겟 식",
+          "keywords": ["get sick 아프다"]
+        },
+        {
+          "en": "I'm bound to cry.",
+          "kr": "분명 울 거예요.",
+          "pron": "아임 바운드 투 크라이",
+          "keywords": ["cry 울다"]
+        },
+        {
+          "en": "I'm bound to make it.",
+          "kr": "분명 해낼 거예요.",
+          "pron": "아임 바운드 투 메이크 잇",
+          "keywords": ["make it 해내다"]
+        },
+        {
+          "en": "I'm bound to find it.",
+          "kr": "분명 찾을 거예요.",
+          "pron": "아임 바운드 투 파인드 잇",
+          "keywords": ["find 찾다"]
+        },
+        {
+          "en": "I'm bound to get better.",
+          "kr": "분명 좋아질 거예요.",
+          "pron": "아임 바운드 투 겟 베러",
+          "keywords": ["get better 좋아지다"]
+        },
+        {
+          "en": "I'm bound to get caught in the rain.",
+          "kr": "분명 비를 맞을 거예요.",
+          "pron": "아임 바운드 투 겟 컷 인 더 레인",
+          "keywords": ["get caught in the rain 비를 맞다"]
+        },
+        {
+          "en": "I'm bound to catch a cold.",
+          "kr": "분명 감기에 걸릴 거예요.",
+          "pron": "아임 바운드 투 캐치 어 콜드",
+          "keywords": ["catch a cold 감기에 걸리다"]
+        },
+        {
+          "en": "I'm bound to forget the appointment.",
+          "kr": "분명 약속을 잊을 거예요.",
+          "pron": "아임 바운드 투 포겟 디 어포인트먼트",
+          "keywords": ["forget 잊다", "appointment 약속"]
+        },
+        {
+          "en": "I'm bound to pass the exam.",
+          "kr": "분명 시험에 붙을 거예요.",
+          "pron": "아임 바운드 투 패스 디 이그잼",
+          "keywords": ["pass 합격하다", "exam 시험"]
+        },
+        {
+          "en": "I'm bound to find the answer.",
+          "kr": "분명 답을 찾을 거예요.",
+          "pron": "아임 바운드 투 파인드 디 앤서",
+          "keywords": ["find 찾다", "answer 답"]
+        },
+        {
+          "en": "I'm bound to miss the bus.",
+          "kr": "분명 버스를 놓칠 거예요.",
+          "pron": "아임 바운드 투 미스 더 버스",
+          "keywords": ["miss 놓치다", "bus 버스"]
+        },
+        {
+          "en": "I'm bound to improve my English.",
+          "kr": "분명 영어 실력이 좋아질 거예요.",
+          "pron": "아임 바운드 투 임프루브 마이 잉글리시",
+          "keywords": ["improve 향상시키다", "English 영어"]
+        },
+        {
+          "en": "I'm bound to like this song.",
+          "kr": "분명 이 노래를 좋아할 거예요.",
+          "pron": "아임 바운드 투 라이크 디스 송",
+          "keywords": ["like 좋아하다", "song 노래"]
+        },
+        {
+          "en": "I'm bound to get hungry in the evening.",
+          "kr": "분명 저녁에 배가 고플 거예요.",
+          "pron": "아임 바운드 투 겟 헝그리 인 디 이브닝",
+          "keywords": ["get hungry 배고파지다", "in the evening 저녁에"]
+        },
+        {
+          "en": "I'm bound to oversleep tomorrow.",
+          "kr": "분명 내일 늦잠을 잘 거예요.",
+          "pron": "아임 바운드 투 오버스립 투머로우",
+          "keywords": ["oversleep 늦잠 자다", "tomorrow 내일"]
+        },
+        {
+          "en": "I'm bound to recognize him.",
+          "kr": "분명 그 사람을 알아볼 거예요.",
+          "pron": "아임 바운드 투 레커그나이즈 힘",
+          "keywords": ["recognize 알아보다"]
+        },
+        {
+          "en": "If I go to bed this late, I'm bound to be tired tomorrow.",
+          "kr": "이렇게 늦게 자면 분명 내일 피곤할 거예요.",
+          "pron": "이프 아이 고 투 베드 디스 레이트 아임 바운드 투 비 타이어드 투머로우",
+          "keywords": ["go to bed 자러 가다", "this late 이렇게 늦게", "tired 피곤한", "tomorrow 내일"]
+        },
+        {
+          "en": "If I don't leave now, I'm bound to be late.",
+          "kr": "지금 출발하지 않으면 분명 늦을 거예요.",
+          "pron": "이프 아이 돈 리브 나우 아임 바운드 투 비 레이트",
+          "keywords": ["leave 떠나다", "now 지금", "late 늦은"]
+        },
+        {
+          "en": "If I work this hard, I'm bound to pass.",
+          "kr": "이렇게 열심히 하면 분명 합격할 거예요.",
+          "pron": "이프 아이 워크 디스 하드 아임 바운드 투 패스",
+          "keywords": ["work hard 열심히 일하다", "pass 합격하다"]
+        },
+        {
+          "en": "If I go there, I'm bound to like it.",
+          "kr": "그곳에 가 보면 분명 마음에 들 거예요.",
+          "pron": "이프 아이 고 데어 아임 바운드 투 라이크 잇",
+          "keywords": ["go there 거기에 가다", "like 좋아하다"]
+        },
+        {
+          "en": "I'm bound to have good things happen to me in the new year.",
+          "kr": "새해에는 분명 좋은 일이 생길 거예요.",
+          "pron": "아임 바운드 투 해브 굿 씽즈 해픈 투 미 인 더 뉴 이어",
+          "keywords": ["good things 좋은 일들", "happen to 생기다", "new year 새해"]
+        }
+      ]
+    }
+  ]
+}
