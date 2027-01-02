@@ -38,28 +38,28 @@
           "pron": "잇 룩스 라이크 레인",
           "keywords": ["rain 비"]
         },
-        {
-          "en": "It looks delicious.",
+    	{
+          "en": "It looks like it's delicious.",
           "kr": "맛있을 것 같아요.",
-          "pron": "잇 룩스 딜리셔스",
+          "pron": "잇 룩스 라이크 잇츠 딜리셔스",
           "keywords": ["delicious 맛있는"]
         },
         {
-          "en": "It looks fun.",
+          "en": "It looks like it's fun.",
           "kr": "재미있을 것 같아요.",
-          "pron": "잇 룩스 펀",
+          "pron": "잇 룩스 라이크 잇츠 펀",
           "keywords": ["fun 재미있는"]
         },
         {
-          "en": "It looks difficult.",
+          "en": "It looks like it's difficult.",
           "kr": "어려울 것 같아요.",
-          "pron": "잇 룩스 디피컬트",
+          "pron": "잇 룩스 라이크 잇츠 디피컬트",
           "keywords": ["difficult 어려운"]
         },
         {
-          "en": "It looks expensive.",
+          "en": "It looks like it's expensive.",
           "kr": "비싸 보여요.",
-          "pron": "잇 룩스 익스펜시브",
+          "pron": "잇 룩스 라이크 잇츠 익스펜시브",
           "keywords": ["expensive 비싼"]
         },
         {

@@ -1,0 +1,213 @@
+
+{
+  "video_intro": [
+    "<color>패턴으로 영어를 공부</color>하면 \n단어만 바꿔서 다양한 영어 문장을 \n쉽게 만들 수 있습니다.",
+    "오늘은 <color>어떤 일을 빨리 하고 싶거나 \n기대하고 있을 때 주로 사용</color>하는 \n<color>I can't wait to 패턴</color>을 배워보겠습니다.",
+    "도움이 되신다면 \n<color>좋아요</color>와 <color>구독</color>으로 응원해 주세요.",
+    "그럼 바로 시작하겠습니다."
+  ],
+  "video_mid": [
+    "전체 문장을 다 들으셨네요",
+    "정말 훌륭해요!",
+    "이번에는 키워드 없이 \n문장만 한번 더 들어볼까요?",
+    "영어는 <color>반복학습</color>이 가장 중요합니다."
+  ],
+  "video_ending": [
+    "",
+    "오늘 배운 문장들을 잘 기억하셨나요?",
+    "영상에 나온 내용으로 \n간단한 <color>영어 퀴즈 다섯 문제</color>를 \n준비했습니다.",
+    "영상 아래 <color>상세 설명에 있는 링크</color>를 눌러 \n퀴즈를 풀어 보세요!",
+    "오늘도 공부하느라 \n정말 수고 많으셨습니다.",
+    "다음 영상에서 다시 만나요!",
+    ""
+  ],
+  "patterns": [
+    {
+      "pattern_en": "I can't wait to ~",
+      "pattern_kr": "빨리 ~하고 싶어요",
+      "pattern_highlight": "I can't wait to",
+      "sentences": [
+        {
+          "en": "I can't wait to see you.",
+          "kr": "당신을 빨리 만나고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 씨 유",
+          "keywords": ["see 만나다"]
+        },
+        {
+          "en": "I can't wait to eat.",
+          "kr": "빨리 먹고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 잇",
+          "keywords": ["eat 먹다"]
+        },
+        {
+          "en": "I can't wait to go home.",
+          "kr": "빨리 집에 가고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 고 홈",
+          "keywords": ["go home 집에 가다"]
+        },
+        {
+          "en": "I can't wait to sleep.",
+          "kr": "빨리 자고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 슬립",
+          "keywords": ["sleep 자다"]
+        },
+        {
+          "en": "I can't wait to play.",
+          "kr": "빨리 놀고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 플레이",
+          "keywords": ["play 놀다"]
+        },
+        {
+          "en": "I can't wait to try it.",
+          "kr": "빨리 해 보고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 트라이 잇",
+          "keywords": ["try 해 보다"]
+        },
+        {
+          "en": "I can't wait to meet her.",
+          "kr": "빨리 그녀를 만나고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 밋 허",
+          "keywords": ["meet 만나다"]
+        },
+        {
+          "en": "I can't wait to drink coffee.",
+          "kr": "빨리 커피를 마시고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 드링크 커피",
+          "keywords": ["drink coffee 커피를 마시다"]
+        },
+        {
+          "en": "I can't wait to open it.",
+          "kr": "빨리 열어 보고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 오픈 잇",
+          "keywords": ["open 열다"]
+        },
+        {
+          "en": "I can't wait to read this book.",
+          "kr": "빨리 이 책을 읽고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 리드 디스 북",
+          "keywords": ["read 읽다", "book 책"]
+        },
+        {
+          "en": "I can't wait to go to school.",
+          "kr": "빨리 학교에 가고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 고 투 스쿨",
+          "keywords": ["go to school 학교에 가다"]
+        },
+        {
+          "en": "I can't wait to play soccer.",
+          "kr": "빨리 축구를 하고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 플레이 사커",
+          "keywords": ["play soccer 축구를 하다"]
+        },
+        {
+          "en": "I can't wait to go outside.",
+          "kr": "빨리 밖에 나가고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 고 아웃사이드",
+          "keywords": ["go outside 밖에 나가다"]
+        },
+        {
+          "en": "I can't wait to take a shower.",
+          "kr": "빨리 샤워하고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 테이크 어 샤워",
+          "keywords": ["take a shower 샤워하다"]
+        },
+        {
+          "en": "I can't wait to go on a trip.",
+          "kr": "빨리 여행을 가고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 고 온 어 트립",
+          "keywords": ["go on a trip 여행을 가다"]
+        },
+        {
+          "en": "I can't wait to open my present.",
+          "kr": "빨리 선물을 열어 보고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 오픈 마이 프레즌트",
+          "keywords": ["open 열다", "present 선물"]
+        },
+        {
+          "en": "I can't wait to try this new restaurant.",
+          "kr": "빨리 이 새 식당에 가 보고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 트라이 디스 뉴 레스토랑",
+          "keywords": ["try 가 보다", "new 새로운", "restaurant 식당"]
+        },
+        {
+          "en": "I can't wait to wear my new shoes.",
+          "kr": "빨리 새 신발을 신고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 웨어 마이 뉴 슈즈",
+          "keywords": ["wear 신다", "new shoes 새 신발"]
+        },
+        {
+          "en": "I can't wait to start my new job.",
+          "kr": "빨리 새 일을 시작하고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 스타트 마이 뉴 잡",
+          "keywords": ["start 시작하다", "new job 새 일"]
+        },
+        {
+          "en": "I can't wait to meet your family.",
+          "kr": "빨리 당신의 가족을 만나고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 밋 유어 패밀리",
+          "keywords": ["meet 만나다", "family 가족"]
+        },
+        {
+          "en": "I can't wait to see the ocean.",
+          "kr": "빨리 바다를 보고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 씨 디 오션",
+          "keywords": ["see 보다", "ocean 바다"]
+        },
+        {
+          "en": "I can't wait to hear your story.",
+          "kr": "빨리 당신의 이야기를 듣고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 히어 유어 스토리",
+          "keywords": ["hear 듣다", "story 이야기"]
+        },
+        {
+          "en": "I can't wait to go camping this weekend.",
+          "kr": "이번 주말에 캠핑 갈 날이 너무 기다려져요.",
+          "pron": "아이 캔트 웨이트 투 고 캠핑 디스 위켄드",
+          "keywords": ["go camping 캠핑을 가다", "this weekend 이번 주말"]
+        },
+        {
+          "en": "I can't wait to move into our new house.",
+          "kr": "우리 새집으로 이사할 날이 너무 기다려져요.",
+          "pron": "아이 캔트 웨이트 투 무브 인투 아워 뉴 하우스",
+          "keywords": ["move into 이사 들어가다", "new house 새집"]
+        },
+        {
+          "en": "I can't wait to get off work today.",
+          "kr": "오늘은 빨리 퇴근하고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 겟 오프 워크 투데이",
+          "keywords": ["get off work 퇴근하다", "today 오늘"]
+        },
+        {
+          "en": "I can't wait to start summer vacation.",
+          "kr": "여름 방학이 빨리 시작되면 좋겠어요.",
+          "pron": "아이 캔트 웨이트 투 스타트 서머 베케이션",
+          "keywords": ["start 시작하다", "summer vacation 여름 방학"]
+        },
+        {
+          "en": "I can't wait to see what happens next.",
+          "kr": "다음에 무슨 일이 일어날지 너무 궁금해요.",
+          "pron": "아이 캔트 웨이트 투 씨 왓 해픈즈 넥스트",
+          "keywords": ["see 알게 되다", "happen 일어나다", "next 다음에"]
+        },
+        {
+          "en": "I can't wait to share the good news with my parents.",
+          "kr": "부모님께 이 좋은 소식을 빨리 전하고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 쉐어 더 굿 뉴스 위드 마이 페어런츠",
+          "keywords": ["share 나누다", "good news 좋은 소식", "parents 부모님"]
+        },
+        {
+          "en": "I can't wait to put what I've learned into practice.",
+          "kr": "배운 것을 빨리 실제로 써먹어 보고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 풋 왓 아이브 런드 인투 프랙티스",
+          "keywords": ["learn 배우다", "put into practice 실제로 적용하다"]
+        },
+        {
+          "en": "I can't wait to be able to speak English confidently.",
+          "kr": "빨리 자신 있게 영어로 말할 수 있게 되고 싶어요.",
+          "pron": "아이 캔트 웨이트 투 비 에이블 투 스피크 잉글리시 컨피던틀리",
+          "keywords": ["be able to 할 수 있게 되다", "speak English 영어로 말하다", "confidently 자신 있게"]
+        }
+      ]
+    }
+  ]
+}
